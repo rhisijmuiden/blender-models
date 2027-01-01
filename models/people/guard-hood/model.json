@@ -1,0 +1,13 @@
+{
+  "name": "Guard, hood",
+  "description": "Masked guard in a brown hooded jacket with chest pouches, a backpack and a carbine, with a skeleton. The Weapon is a separate object in the right hand. Animations: aim, die, down_call, down_idle, hit, idle, idle_sit, look_around, run, shoot, walk. Body shape based on the CC0 base mesh of MakeHuman.",
+  "tags": [
+    "person",
+    "rigged",
+    "animated",
+    "guard",
+    "post-apocalyptic"
+  ],
+  "project": "Quiet Ridge",
+  "script": "scripts/people/figures/build.py"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Zombie, long hair",
+  "description": "Walking dead woman with long hair, a torn shirt and one shoe, with a skeleton. Animations: attack, chase, crawl, die, hit, idle, limp, walk. Body shape based on the CC0 base mesh of MakeHuman.",
+  "tags": [
+    "zombie",
+    "rigged",
+    "animated",
+    "post-apocalyptic"
+  ],
+  "project": "Quiet Ridge",
+  "script": "scripts/people/figures/build.py"
+}

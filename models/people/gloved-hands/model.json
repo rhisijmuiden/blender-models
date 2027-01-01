@@ -1,0 +1,11 @@
+{
+  "name": "Gloved hands",
+  "description": "Two gloved hands with forearms for a first-person view, HandL and HandR, holding a rifle. Morph targets: open, pinch. Body shape based on the CC0 base mesh of MakeHuman.",
+  "tags": [
+    "person",
+    "hands",
+    "first-person"
+  ],
+  "project": "Quiet Ridge",
+  "script": "scripts/people/figures/build.py"
+}

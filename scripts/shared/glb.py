@@ -7,6 +7,12 @@ class Glb:
     def __init__(s,p):
         b=open(p,'rb').read(); n=struct.unpack('<I',b[12:16])[0]; s.j=json.loads(b[20:20+n]); raw=b[28+n:]
         s.bv=[(v,raw[v.get('byteOffset',0):v.get('byteOffset',0)+v['byteLength']]) for v in s.j['bufferViews']]; s.img={}; s.tex={}
+        for a in s.j['accessors']:      # sparse accessors (morph targets) become ordinary ones
+            if 'sparse' not in a and 'bufferView' in a: continue
+            c=NC[a['type']]; x=np.zeros((a['count'],c),CT[a['componentType']]); p=a.pop('sparse',None)
+            if 'bufferView' in a: x[:]=s.get(s.j['accessors'].index(a))
+            if p: I,W=p['indices'],p['values']; f=lambda o,t,n:np.frombuffer(s.bv[o['bufferView']][1],t,n,o.get('byteOffset',0)); x[f(I,CT[I['componentType']],p['count']).astype('i8')]=f(W,CT[a['componentType']],p['count']*c).reshape(-1,c)
+            a['bufferView']=s.view(x.tobytes()); a.pop('byteOffset',None)
     def view(s,data,**k): s.bv.append((dict(buffer=0,**k),data)); return len(s.bv)-1
     def get(s,i):
         a=s.j['accessors'][i]; v,d=s.bv[a['bufferView']]; c=NC[a['type']]; assert 'byteStride' not in v

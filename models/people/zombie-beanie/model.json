@@ -1,0 +1,12 @@
+{
+  "name": "Zombie, beanie",
+  "description": "Walking dead man in a beanie and a torn green jacket, with a skeleton. Animations: attack, chase, crawl, die, hit, idle, limp, walk. Body shape based on the CC0 base mesh of MakeHuman.",
+  "tags": [
+    "zombie",
+    "rigged",
+    "animated",
+    "post-apocalyptic"
+  ],
+  "project": "Quiet Ridge",
+  "script": "scripts/people/figures/build.py"
+}

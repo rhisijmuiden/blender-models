@@ -1,0 +1,12 @@
+{
+  "name": "Zombie, plaid shirt",
+  "description": "Walking dead man in a torn plaid shirt and jeans, with a skeleton. Animations: attack, chase, crawl, die, hit, idle, limp, walk. Body shape based on the CC0 base mesh of MakeHuman.",
+  "tags": [
+    "zombie",
+    "rigged",
+    "animated",
+    "post-apocalyptic"
+  ],
+  "project": "Quiet Ridge",
+  "script": "scripts/people/figures/build.py"
+}

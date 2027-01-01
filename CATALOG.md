@@ -1,6 +1,6 @@
 # Catalogue
 
-77 models. Written by `tools/check.py`, do not edit by hand. Size is width x height x depth in metres.
+85 models. Written by `tools/check.py`, do not edit by hand. Size is width x height x depth in metres.
 
 ## antennas
 
@@ -43,7 +43,15 @@
 
 | | Model | Size | Triangles | File | Made for |
 |---|---|---|---|---|---|
+| <img src="models/people/gloved-hands/gloved-hands.png" width="96" alt=""> | [**Gloved hands**](models/people/gloved-hands)<br>Two gloved hands with forearms for a first-person view, HandL and HandR, holding a rifle. Morph targets: open, pinch. Body shape based on the CC0 base mesh of MakeHuman. | 0.51 x 0.40 x 0.53 | 7,106 | 4.3 MB | Quiet Ridge |
+| <img src="models/people/guard-beanie/guard-beanie.png" width="96" alt=""> | [**Guard, beanie**](models/people/guard-beanie)<br>Masked guard in dark clothes with a beanie, chest pouches and a carbine, with a skeleton. The Weapon is a separate object in the right hand. Animations: aim, die, down_call, down_idle, hit, idle, idle_sit, look_around, run, shoot, walk. Body shape based on the CC0 base mesh of MakeHuman. | 1.30 x 1.82 x 1.20 | 16,719 | 6.5 MB | Quiet Ridge |
+| <img src="models/people/guard-hood/guard-hood.png" width="96" alt=""> | [**Guard, hood**](models/people/guard-hood)<br>Masked guard in a brown hooded jacket with chest pouches, a backpack and a carbine, with a skeleton. The Weapon is a separate object in the right hand. Animations: aim, die, down_call, down_idle, hit, idle, idle_sit, look_around, run, shoot, walk. Body shape based on the CC0 base mesh of MakeHuman. | 1.32 x 1.88 x 1.36 | 17,583 | 6.5 MB | Quiet Ridge |
 | <img src="models/people/seated-operator/seated-operator.png" width="96" alt=""> | [**Seated operator**](models/people/seated-operator)<br>Machine operator with hard hat, ear defenders and high-visibility vest, seated with the hands out to levers or a wheel. Rigged: spine, chest, head, arms, hands and legs. Coloured per vertex, no textures. The hips are 0.41 m above the floor. | 0.60 x 1.26 x 0.94 | 8,168 | 0.4 MB | Goldfield Architect |
+| <img src="models/people/survivor-man/survivor-man.png" width="96" alt=""> | [**Survivor, man**](models/people/survivor-man)<br>Grey-haired man in a long coat and plaid shirt with a carbine, with a skeleton. The Weapon is a separate object in the right hand. Animations: aim, die, down_call, down_idle, hit, idle, idle_sit, look_around, run, shoot, walk. Body shape based on the CC0 base mesh of MakeHuman. | 1.26 x 1.79 x 1.20 | 17,595 | 9.1 MB | Quiet Ridge |
+| <img src="models/people/survivor-woman/survivor-woman.png" width="96" alt=""> | [**Survivor, woman**](models/people/survivor-woman)<br>Woman in a knitted sweater, padded vest and jeans with a carbine, with a skeleton. The Weapon is a separate object in the right hand. Animations: aim, die, down_call, down_idle, hit, idle, idle_sit, look_around, run, shoot, walk. Body shape based on the CC0 base mesh of MakeHuman. | 1.18 x 1.71 x 1.19 | 17,715 | 9.7 MB | Quiet Ridge |
+| <img src="models/people/zombie-beanie/zombie-beanie.png" width="96" alt=""> | [**Zombie, beanie**](models/people/zombie-beanie)<br>Walking dead man in a beanie and a torn green jacket, with a skeleton. Animations: attack, chase, crawl, die, hit, idle, limp, walk. Body shape based on the CC0 base mesh of MakeHuman. | 1.12 x 1.86 x 0.54 | 13,819 | 8.2 MB | Quiet Ridge |
+| <img src="models/people/zombie-long-hair/zombie-long-hair.png" width="96" alt=""> | [**Zombie, long hair**](models/people/zombie-long-hair)<br>Walking dead woman with long hair, a torn shirt and one shoe, with a skeleton. Animations: attack, chase, crawl, die, hit, idle, limp, walk. Body shape based on the CC0 base mesh of MakeHuman. | 1.04 x 1.71 x 0.44 | 13,524 | 8.2 MB | Quiet Ridge |
+| <img src="models/people/zombie-plaid-shirt/zombie-plaid-shirt.png" width="96" alt=""> | [**Zombie, plaid shirt**](models/people/zombie-plaid-shirt)<br>Walking dead man in a torn plaid shirt and jeans, with a skeleton. Animations: attack, chase, crawl, die, hit, idle, limp, walk. Body shape based on the CC0 base mesh of MakeHuman. | 1.13 x 1.81 x 0.54 | 13,966 | 8.2 MB | Quiet Ridge |
 
 ## radio-studio
 
