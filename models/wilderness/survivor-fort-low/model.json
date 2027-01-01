@@ -1,0 +1,13 @@
+{
+  "name": "Survivor fort, low detail",
+  "description": "Light version of the survivor fort, for seeing it from far away.",
+  "tags": [
+    "building",
+    "wood",
+    "fort",
+    "post-apocalyptic",
+    "low-poly"
+  ],
+  "project": "Quiet Ridge",
+  "script": "scripts/wilderness/build.py"
+}

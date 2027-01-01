@@ -1,0 +1,10 @@
+{
+  "name": "Undergrowth",
+  "description": "Small ground plant of pine-like twigs.",
+  "tags": [
+    "plant",
+    "forest"
+  ],
+  "project": "Quiet Ridge",
+  "script": "scripts/wilderness/build.py"
+}

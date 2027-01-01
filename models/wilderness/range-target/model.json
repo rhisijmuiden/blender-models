@@ -1,0 +1,10 @@
+{
+  "name": "Range target",
+  "description": "Steel silhouette target in a wooden frame.",
+  "tags": [
+    "shooting",
+    "target"
+  ],
+  "project": "Quiet Ridge",
+  "script": "scripts/wilderness/build.py"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Tall grass",
+  "description": "Patch of dry grass up to the waist.",
+  "tags": [
+    "plant",
+    "field",
+    "cover"
+  ],
+  "project": "Quiet Ridge",
+  "script": "scripts/wilderness/build.py"
+}

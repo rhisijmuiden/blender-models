@@ -1,0 +1,10 @@
+{
+  "name": "Pine, tall",
+  "description": "Pine of 16 m with a bare lower trunk and a few dead branches.",
+  "tags": [
+    "tree",
+    "forest"
+  ],
+  "project": "Quiet Ridge",
+  "script": "scripts/wilderness/build.py"
+}

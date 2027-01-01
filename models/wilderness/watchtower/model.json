@@ -1,0 +1,11 @@
+{
+  "name": "Watchtower",
+  "description": "Wooden watchtower with a roof and a ladder, platform at eight metres.",
+  "tags": [
+    "building",
+    "wood",
+    "fort"
+  ],
+  "project": "Quiet Ridge",
+  "script": "scripts/wilderness/build.py"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Fallen log",
+  "description": "Sawn trunk of five metres on the ground.",
+  "tags": [
+    "wood",
+    "forest",
+    "cover"
+  ],
+  "project": "Quiet Ridge",
+  "script": "scripts/wilderness/build.py"
+}

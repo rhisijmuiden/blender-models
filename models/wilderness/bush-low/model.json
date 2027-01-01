@@ -1,0 +1,11 @@
+{
+  "name": "Bush, low",
+  "description": "Low, wide leafy bush.",
+  "tags": [
+    "plant",
+    "forest",
+    "cover"
+  ],
+  "project": "Quiet Ridge",
+  "script": "scripts/wilderness/build.py"
+}

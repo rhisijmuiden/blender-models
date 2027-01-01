@@ -1,0 +1,10 @@
+{
+  "name": "Rock, long",
+  "description": "Long, low boulder.",
+  "tags": [
+    "rock",
+    "terrain"
+  ],
+  "project": "Quiet Ridge",
+  "script": "scripts/wilderness/build.py"
+}

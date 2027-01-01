@@ -1,0 +1,12 @@
+{
+  "name": "Survivor fort",
+  "description": "Palisade with huts, sheds, two watchtowers, a truck and a yard. The gate leaves GateLeft and GateRight turn on their hinges.",
+  "tags": [
+    "building",
+    "wood",
+    "fort",
+    "post-apocalyptic"
+  ],
+  "project": "Quiet Ridge",
+  "script": "scripts/wilderness/build.py"
+}

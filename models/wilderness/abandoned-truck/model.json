@@ -1,0 +1,10 @@
+{
+  "name": "Abandoned truck",
+  "description": "Old truck with a canvas cover, left behind for years.",
+  "tags": [
+    "vehicle",
+    "post-apocalyptic"
+  ],
+  "project": "Quiet Ridge",
+  "script": "scripts/wilderness/build.py"
+}

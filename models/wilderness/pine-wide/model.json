@@ -1,0 +1,10 @@
+{
+  "name": "Pine, wide",
+  "description": "Dense, wide pine of 16 m.",
+  "tags": [
+    "tree",
+    "forest"
+  ],
+  "project": "Quiet Ridge",
+  "script": "scripts/wilderness/build.py"
+}

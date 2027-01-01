@@ -1,0 +1,11 @@
+{
+  "name": "Treehouse",
+  "description": "Cabin with an open deck, bunk, lantern and ladder, eight metres up in a pine.",
+  "tags": [
+    "building",
+    "wood",
+    "forest"
+  ],
+  "project": "Quiet Ridge",
+  "script": "scripts/wilderness/build.py"
+}

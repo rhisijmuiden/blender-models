@@ -1,0 +1,10 @@
+{
+  "name": "Rock slab",
+  "description": "Large flat rock to lie on, such as a lookout.",
+  "tags": [
+    "rock",
+    "terrain"
+  ],
+  "project": "Quiet Ridge",
+  "script": "scripts/wilderness/build.py"
+}

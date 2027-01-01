@@ -1,0 +1,11 @@
+{
+  "name": "Pine, tall, low detail",
+  "description": "Light version of the tall pine, for trees further away.",
+  "tags": [
+    "tree",
+    "forest",
+    "low-poly"
+  ],
+  "project": "Quiet Ridge",
+  "script": "scripts/wilderness/build.py"
+}
