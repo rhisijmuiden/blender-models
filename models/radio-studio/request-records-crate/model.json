@@ -1,0 +1,17 @@
+{
+  "name": "Crate with request records",
+  "description": "Birch crate full of records, with request cards pinned to the front.",
+  "tags": [
+    "records",
+    "vinyl",
+    "crate",
+    "music",
+    "radio"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/contact.py",
+  "source_key": "contact_requests",
+  "materials": [],
+  "parts": [],
+  "places": {}
+}

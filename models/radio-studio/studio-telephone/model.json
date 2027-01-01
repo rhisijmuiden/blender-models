@@ -1,0 +1,20 @@
+{
+  "name": "Studio telephone",
+  "description": "Sloping desk telephone for a radio studio, with a display with waiting callers and lit line buttons.",
+  "tags": [
+    "telephone",
+    "phone",
+    "radio",
+    "studio",
+    "callers"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/contact.py",
+  "source_key": "contact_phone",
+  "materials": [
+    "Screen",
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

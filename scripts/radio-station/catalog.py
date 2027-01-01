@@ -151,6 +151,13 @@ _add('newsgear.py', 'newsroom', [
     ('news_correspondent', 'Press card and notebook', 'Press card on a ribbon, on a notebook with a pen.', 'press card notebook news', (0.5, 0.5), 'press-card-and-notebook', dict(icon='news_correspondent', view=(18, 52))),
     ('news_election', 'Results board', 'Large screen with bars on a stand, with a ballot box and a red pencil in front.', 'elections news screen ballot', (1.6, 1.2), 'election-results-board', dict(icon='news_election', view=(28, 12))),
 ])
+_add('contact.py', 'radio-studio', [
+    ('contact_phone', 'Studio telephone', 'Sloping desk telephone for a radio studio, with a display with waiting callers and lit line buttons.', 'telephone phone radio studio callers', (0.6, 0.5), 'studio-telephone', dict(icon='contact_phone', view=(26, 34))),
+    ('contact_requests', 'Crate with request records', 'Birch crate full of records, with request cards pinned to the front.', 'records vinyl crate music radio', (0.6, 0.6), 'request-records-crate', dict(icon='contact_requests', view=(26, 22))),
+    ('contact_chart', 'Chart trophy', 'Golden record with a laurel on a stand, with three steps in front.', 'trophy record chart music award', (0.5, 0.4), 'chart-trophy', dict(icon='contact_chart', view=(22, 12))),
+    ('contact_delay', 'Delay button', 'Large red button on a yellow box, with the seconds on a display.', 'button radio studio delay', (0.4, 0.4), 'delay-button', dict(icon='contact_delay', view=(26, 30))),
+    ('rival_station', 'Lighthouse radio station', 'Red and white lighthouse that sends radio waves, on a rock with a small studio and a dish.', 'lighthouse radio station building', (0.6, 0.6), 'lighthouse-radio-station', dict(icon='rival_station', view=(26, 12))),
+])
 _add('software.py', 'tech', [
     ('devdesk', 'Desk for two developers', 'Long adjustable desk with four screens full of code, two lit computers, a whiteboard with cards, two chairs and a rubber duck.', 'office desk computer developer code', (2, 2), 'developer-desk', dict(icon='devdesk', view=(28, 24), places=['place_seat1', 'place_seat2'])),
     ('soft_shop', 'Software boxes', 'Three boxes of software on a small stand: radio, television and an app.', 'software shop boxes', (0.7, 0.5), 'software-boxes', dict(icon='soft_shop', view=(22, 16))),

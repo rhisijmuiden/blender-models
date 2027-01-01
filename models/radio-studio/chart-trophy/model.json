@@ -1,0 +1,19 @@
+{
+  "name": "Chart trophy",
+  "description": "Golden record with a laurel on a stand, with three steps in front.",
+  "tags": [
+    "trophy",
+    "record",
+    "chart",
+    "music",
+    "award"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/contact.py",
+  "source_key": "contact_chart",
+  "materials": [
+    "Glow"
+  ],
+  "parts": [],
+  "places": {}
+}

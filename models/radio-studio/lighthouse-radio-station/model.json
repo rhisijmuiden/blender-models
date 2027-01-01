@@ -1,0 +1,19 @@
+{
+  "name": "Lighthouse radio station",
+  "description": "Red and white lighthouse that sends radio waves, on a rock with a small studio and a dish.",
+  "tags": [
+    "lighthouse",
+    "radio",
+    "station",
+    "building"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/contact.py",
+  "source_key": "rival_station",
+  "materials": [
+    "Led",
+    "Glow"
+  ],
+  "parts": [],
+  "places": {}
+}

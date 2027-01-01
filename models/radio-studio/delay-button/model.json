@@ -1,0 +1,18 @@
+{
+  "name": "Delay button",
+  "description": "Large red button on a yellow box, with the seconds on a display.",
+  "tags": [
+    "button",
+    "radio",
+    "studio",
+    "delay"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/contact.py",
+  "source_key": "contact_delay",
+  "materials": [
+    "Screen"
+  ],
+  "parts": [],
+  "places": {}
+}
