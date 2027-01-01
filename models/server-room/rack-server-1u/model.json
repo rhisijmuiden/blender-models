@@ -1,0 +1,17 @@
+{
+  "name": "Rack server 1U",
+  "description": "Flat rack server with ten small drive bays and a status display.",
+  "tags": [
+    "rack",
+    "server"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/server.py",
+  "source_key": "server_1",
+  "materials": [
+    "Screen",
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

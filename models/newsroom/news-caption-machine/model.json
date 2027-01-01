@@ -1,0 +1,20 @@
+{
+  "name": "Caption machine",
+  "description": "Wheeled machine for news captions: a wide screen with a news bar, caption keys, a jog wheel and two small displays.",
+  "tags": [
+    "news",
+    "television",
+    "caption",
+    "screen"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/newsroom.py",
+  "source_key": "ticker",
+  "materials": [
+    "Screen",
+    "Led",
+    "Glow"
+  ],
+  "parts": [],
+  "places": {}
+}

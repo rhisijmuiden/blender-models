@@ -1,0 +1,31 @@
+{
+  "name": "Newsroom island",
+  "description": "Desk for two reporters who face each other, with two screens each, phones, lamps, papers and chairs.",
+  "tags": [
+    "news",
+    "office",
+    "desk",
+    "furniture"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/newsroom.py",
+  "source_key": "newsdesk",
+  "materials": [
+    "Screen",
+    "Led",
+    "Glow"
+  ],
+  "parts": [],
+  "places": {
+    "place_seat1": [
+      0.02,
+      0,
+      0.68
+    ],
+    "place_seat2": [
+      -0.02,
+      0,
+      -0.68
+    ]
+  }
+}

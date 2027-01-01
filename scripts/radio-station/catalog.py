@@ -79,3 +79,39 @@ _add('signal_parts.py', 'antennas', [
     ('antenna_beam', 'FM beam antenna', 'Directional antenna with five elements. The origin is the middle of the mast.', 'antenna radio fm directional', (1, 1), 'fm-beam-antenna', dict(icon='antenna_beam', view=(50, 22))),
     ('dish', 'Microwave dish', 'Dish with a cover, a radio unit and a bracket for a mast. The origin is the middle of the mast.', 'antenna microwave link dish', (1, 1), 'microwave-link-dish', dict(icon='dish', view=(40, 12))),
 ])
+
+# phase 3: servers and network, newsroom, research and events
+_srv = lambda k: dict(icon=k, view=(28, 18), close=(-.08, -.2, .05, .30, 18, 14))
+_add('server.py', 'server-room', [
+    ('serverrack', 'Server cabinet', 'Tall 19 inch cabinet with two glass doors, a patch panel, cable guides, power strips, emergency power and light strips. Four places for units up to 4U.', 'rack server network', (1, 1), 'server-cabinet', dict(icon='serverrack', view=(26, 16), places=['slot_1', 'slot_2', 'slot_3', 'slot_4'], close=(0, -.2, 1.62, .75, 16, 12))),
+    ('server_1', 'Rack server 1U', 'Flat rack server with ten small drive bays and a status display.', 'rack server', (.5, .8), 'rack-server-1u', _srv('server_1')),
+    ('server_2', 'Rack server 2U', 'Rack server with sixteen upright drive bays and a display in the middle.', 'rack server storage', (.5, .8), 'rack-server-2u', _srv('server_2')),
+    ('server_3', 'Rack server 4U', 'Large rack server with twelve wide drive bays and three lit fans.', 'rack server storage', (.5, .8), 'rack-server-4u', _srv('server_3')),
+    ('kit_switch', 'Fibre network switch', 'Rack switch for sound over the network: two cards with fibre ports and orange and aqua cables.', 'rack network audio fibre', (.5, .5), 'fibre-network-switch', _unit('kit_switch')),
+    ('kit_firewall', 'Firewall', 'Security box with a lit shield on a brick wall, a traffic display and network ports.', 'rack network security', (.5, .5), 'network-firewall', _unit('kit_firewall')),
+    ('kit_nas', 'Backup storage', 'Rack storage with sixteen drive trays and a display that shows how full it is.', 'rack storage server', (.5, .5), 'backup-storage', _unit('kit_nas')),
+    ('generator', 'Silent diesel generator', 'Generator in a soundproof case with a control panel, gauges, louvres, a fuel filler and an exhaust.', 'power generator diesel', (2, 1), 'silent-diesel-generator', dict(icon='generator', view=(28, 20), close=(.66, -.4, .92, .75, 14, 10))),
+])
+_add('server.py', 'radio-studio', [
+    ('kit_dab', 'Digital radio encoder', 'Violet rack unit that packs stations into one digital signal, with a spectrum display and a jog wheel.', 'rack radio audio digital', (.5, .5), 'digital-radio-encoder', _unit('kit_dab')),
+    ('kit_stream', 'Stream encoder', 'White rack unit for internet radio with a wide level display.', 'rack radio audio stream', (.5, .5), 'stream-encoder', _unit('kit_stream')),
+])
+_add('newsroom.py', 'newsroom', [
+    ('newsdesk', 'Newsroom island', 'Desk for two reporters who face each other, with two screens each, phones, lamps, papers and chairs.', 'news office desk furniture', (2, 2), 'newsroom-island', dict(icon='newsdesk', view=(28, 28), places=['place_seat1', 'place_seat2'], close=(-.45, -.3, .85, .95, 20, 34))),
+    ('newswall', 'News wall', 'Six screens on a slim wheeled frame, with three world clocks above and a running news strip below.', 'news screen clock', (2, 1), 'news-wall', dict(icon='newswall', view=(24, 12), close=(.45, -.05, 1.55, 1.0, 14, 8))),
+    ('planboard', 'Planning board', 'Wheeled whiteboard with a week plan drawn by hand, sticky notes, magnets and photos.', 'news office planning', (2, 1), 'planning-board', dict(icon='planboard', view=(26, 12), close=(.4, 0, 1.2, .9, 15, 10))),
+    ('phonebooth', 'Interview booth', 'Soundproof booth for one person with a glass door, a bench, a microphone and a lamp. The roof has a glass middle.', 'news office acoustics interview', (1, 1), 'interview-booth', dict(icon='phonebooth', view=(28, 14), places=['place_seat1'], close=(.05, 0, 1.1, 1.1, 8, 14))),
+    ('ticker', 'Caption machine', 'Wheeled machine for news captions: a wide screen with a news bar, caption keys, a jog wheel and two small displays.', 'news television caption screen', (1, 1), 'news-caption-machine', dict(icon='ticker', view=(28, 20), close=(0, -.2, .98, .95, 12, 36))),
+])
+_add('newsroom.py', 'radio-studio', [
+    ('podcast', 'Podcast table', 'Round table with four microphones on arms, headphones, a recorder, a lamp and four chairs on a rug.', 'podcast radio audio furniture', (2, 2), 'podcast-table', dict(icon='podcast', view=(20, 30), places=['place_seat1', 'place_seat2', 'place_seat3', 'place_seat4'], close=(0, 0, .85, 1.1, 10, 30))),
+])
+_add('office.py', 'furniture', [
+    ('meeting', 'Meeting table with six chairs', 'Oak meeting table with six round chairs, a laptop, a water jug, a conference phone and a screen on a wheeled stand.', 'office furniture meeting', (3, 2), 'meeting-table', dict(icon='meeting', view=(-24, 28), places=['place_seat%d' % i for i in range(1, 7)], close=(-.1, 0, .85, 1.3, -15, 32))),
+    ('printer', 'Office printer', 'Large printer and copier with four paper drawers, a feeder, a touch panel and packs of paper.', 'office printer', (1, 1), 'office-printer', dict(icon='printer', view=(30, 22), close=(0, -.2, .95, .75, 18, 30))),
+    ('watercooler', 'Water cooler', 'Water cooler with a large bottle, two taps, cups, a bin and a rack with spare bottles.', 'office canteen water', (1, 1), 'water-cooler', dict(icon='watercooler', view=(28, 16), close=(-.18, 0, .85, .7, 20, 14))),
+    ('trophies', 'Award cabinet', 'Walnut and glass cabinet with lit shelves full of radio awards: a golden microphone, cups, a gold record and more.', 'office award trophy storage radio', (1, 1), 'award-cabinet', dict(icon='trophies', view=(24, 10), close=(0, 0, 1.32, .95, 12, 8))),
+])
+_add('office.py', 'radio-studio', [
+    ('mobilestudio', 'Mobile radio studio', 'Show trailer with an open hatch and a counter, a radio desk with two microphones, a live lamp, loudspeakers, a telescopic mast and a blank plate for a name.', 'radio event trailer vehicle', (5.5, 2.4), 'mobile-radio-studio', dict(icon='mobilestudio', view=(26, 14), places=['place_host', 'slot_name', 'slot_name_back'], close=(-.28, -.4, 1.75, 2.1, 12, 14))),
+])

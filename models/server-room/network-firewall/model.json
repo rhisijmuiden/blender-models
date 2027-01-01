@@ -1,0 +1,18 @@
+{
+  "name": "Firewall",
+  "description": "Security box with a lit shield on a brick wall, a traffic display and network ports.",
+  "tags": [
+    "rack",
+    "network",
+    "security"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/server.py",
+  "source_key": "kit_firewall",
+  "materials": [
+    "Screen",
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

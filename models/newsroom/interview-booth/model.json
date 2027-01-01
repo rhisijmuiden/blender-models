@@ -1,0 +1,27 @@
+{
+  "name": "Interview booth",
+  "description": "Soundproof booth for one person with a glass door, a bench, a microphone and a lamp. The roof has a glass middle.",
+  "tags": [
+    "news",
+    "office",
+    "acoustics",
+    "interview"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/newsroom.py",
+  "source_key": "phonebooth",
+  "materials": [
+    "Screen",
+    "Led",
+    "Glow",
+    "Glass"
+  ],
+  "parts": [],
+  "places": {
+    "place_seat1": [
+      0,
+      0.092,
+      -0.155
+    ]
+  }
+}

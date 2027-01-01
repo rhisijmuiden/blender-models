@@ -1,0 +1,20 @@
+{
+  "name": "Award cabinet",
+  "description": "Walnut and glass cabinet with lit shelves full of radio awards: a golden microphone, cups, a gold record and more.",
+  "tags": [
+    "office",
+    "award",
+    "trophy",
+    "storage",
+    "radio"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/office.py",
+  "source_key": "trophies",
+  "materials": [
+    "Glow",
+    "Glass"
+  ],
+  "parts": [],
+  "places": {}
+}

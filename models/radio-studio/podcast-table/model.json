@@ -1,0 +1,42 @@
+{
+  "name": "Podcast table",
+  "description": "Round table with four microphones on arms, headphones, a recorder, a lamp and four chairs on a rug.",
+  "tags": [
+    "podcast",
+    "radio",
+    "audio",
+    "furniture"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/newsroom.py",
+  "source_key": "podcast",
+  "materials": [
+    "Screen",
+    "Led",
+    "Glow",
+    "Glass"
+  ],
+  "parts": [],
+  "places": {
+    "place_seat1": [
+      0.52,
+      0.009,
+      -0.52
+    ],
+    "place_seat2": [
+      -0.52,
+      0.009,
+      -0.52
+    ],
+    "place_seat3": [
+      -0.52,
+      0.009,
+      0.52
+    ],
+    "place_seat4": [
+      0.52,
+      0.009,
+      0.52
+    ]
+  }
+}

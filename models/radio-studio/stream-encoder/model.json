@@ -1,0 +1,19 @@
+{
+  "name": "Stream encoder",
+  "description": "White rack unit for internet radio with a wide level display.",
+  "tags": [
+    "rack",
+    "radio",
+    "audio",
+    "stream"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/server.py",
+  "source_key": "kit_stream",
+  "materials": [
+    "Screen",
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Backup storage",
+  "description": "Rack storage with sixteen drive trays and a display that shows how full it is.",
+  "tags": [
+    "rack",
+    "storage",
+    "server"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/server.py",
+  "source_key": "kit_nas",
+  "materials": [
+    "Screen",
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

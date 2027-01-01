@@ -1,0 +1,15 @@
+{
+  "name": "Planning board",
+  "description": "Wheeled whiteboard with a week plan drawn by hand, sticky notes, magnets and photos.",
+  "tags": [
+    "news",
+    "office",
+    "planning"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/newsroom.py",
+  "source_key": "planboard",
+  "materials": [],
+  "parts": [],
+  "places": {}
+}

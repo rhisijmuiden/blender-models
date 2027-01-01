@@ -1,0 +1,41 @@
+{
+  "name": "Server cabinet",
+  "description": "Tall 19 inch cabinet with two glass doors, a patch panel, cable guides, power strips, emergency power and light strips. Four places for units up to 4U.",
+  "tags": [
+    "rack",
+    "server",
+    "network"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/server.py",
+  "source_key": "serverrack",
+  "materials": [
+    "Screen",
+    "Led",
+    "Glow",
+    "Glass"
+  ],
+  "parts": [],
+  "places": {
+    "slot_1": [
+      0,
+      1.527,
+      -0.058
+    ],
+    "slot_2": [
+      0,
+      1.305,
+      -0.058
+    ],
+    "slot_3": [
+      0,
+      1.083,
+      -0.058
+    ],
+    "slot_4": [
+      0,
+      0.861,
+      -0.058
+    ]
+  }
+}

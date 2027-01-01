@@ -1,0 +1,18 @@
+{
+  "name": "Silent diesel generator",
+  "description": "Generator in a soundproof case with a control panel, gauges, louvres, a fuel filler and an exhaust.",
+  "tags": [
+    "power",
+    "generator",
+    "diesel"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/server.py",
+  "source_key": "generator",
+  "materials": [
+    "Screen",
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

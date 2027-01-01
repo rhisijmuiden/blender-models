@@ -1,0 +1,19 @@
+{
+  "name": "News wall",
+  "description": "Six screens on a slim wheeled frame, with three world clocks above and a running news strip below.",
+  "tags": [
+    "news",
+    "screen",
+    "clock"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/newsroom.py",
+  "source_key": "newswall",
+  "materials": [
+    "Screen",
+    "Led",
+    "Glow"
+  ],
+  "parts": [],
+  "places": {}
+}

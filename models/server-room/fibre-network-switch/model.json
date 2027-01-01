@@ -1,0 +1,19 @@
+{
+  "name": "Fibre network switch",
+  "description": "Rack switch for sound over the network: two cards with fibre ports and orange and aqua cables.",
+  "tags": [
+    "rack",
+    "network",
+    "audio",
+    "fibre"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/server.py",
+  "source_key": "kit_switch",
+  "materials": [
+    "Screen",
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

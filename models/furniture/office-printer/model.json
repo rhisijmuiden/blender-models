@@ -1,0 +1,17 @@
+{
+  "name": "Office printer",
+  "description": "Large printer and copier with four paper drawers, a feeder, a touch panel and packs of paper.",
+  "tags": [
+    "office",
+    "printer"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/office.py",
+  "source_key": "printer",
+  "materials": [
+    "Screen",
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

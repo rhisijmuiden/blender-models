@@ -1,0 +1,51 @@
+{
+  "name": "Meeting table with six chairs",
+  "description": "Oak meeting table with six round chairs, a laptop, a water jug, a conference phone and a screen on a wheeled stand.",
+  "tags": [
+    "office",
+    "furniture",
+    "meeting"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/office.py",
+  "source_key": "meeting",
+  "materials": [
+    "Screen",
+    "Led",
+    "Glow",
+    "Glass"
+  ],
+  "parts": [],
+  "places": {
+    "place_seat1": [
+      -0.98,
+      0,
+      0.685
+    ],
+    "place_seat2": [
+      -0.24,
+      0,
+      0.685
+    ],
+    "place_seat3": [
+      0.5,
+      0,
+      0.685
+    ],
+    "place_seat4": [
+      -0.98,
+      0,
+      -0.685
+    ],
+    "place_seat5": [
+      -0.24,
+      0,
+      -0.685
+    ],
+    "place_seat6": [
+      0.5,
+      0,
+      -0.685
+    ]
+  }
+}

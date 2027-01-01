@@ -1,0 +1,38 @@
+{
+  "name": "Mobile radio studio",
+  "description": "Show trailer with an open hatch and a counter, a radio desk with two microphones, a live lamp, loudspeakers, a telescopic mast and a blank plate for a name.",
+  "tags": [
+    "radio",
+    "event",
+    "trailer",
+    "vehicle"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/office.py",
+  "source_key": "mobilestudio",
+  "materials": [
+    "Screen",
+    "Led",
+    "OnAir",
+    "Glow",
+    "Glass"
+  ],
+  "parts": [],
+  "places": {
+    "place_host": [
+      -0.28,
+      0.5,
+      -0.36
+    ],
+    "slot_name": [
+      1.825,
+      1.84,
+      0.631
+    ],
+    "slot_name_back": [
+      0,
+      1.84,
+      -1.171
+    ]
+  }
+}

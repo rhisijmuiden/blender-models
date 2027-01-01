@@ -1,0 +1,19 @@
+{
+  "name": "Digital radio encoder",
+  "description": "Violet rack unit that packs stations into one digital signal, with a spectrum display and a jog wheel.",
+  "tags": [
+    "rack",
+    "radio",
+    "audio",
+    "digital"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/server.py",
+  "source_key": "kit_dab",
+  "materials": [
+    "Screen",
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}
