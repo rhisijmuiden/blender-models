@@ -1,0 +1,13 @@
+{
+  "name": "Articulated lorry, box trailer",
+  "description": "Tractor with a 13.6 m box trailer, 16.5 m long in all. Neutral white paint in the material \"paint\".",
+  "tags": [
+    "lorry",
+    "truck",
+    "vehicle",
+    "trailer",
+    "box"
+  ],
+  "project": "Logistics Architect",
+  "script": "scripts/trucks/lorry.py"
+}

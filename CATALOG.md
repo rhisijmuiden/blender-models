@@ -1,6 +1,6 @@
 # Catalogue
 
-85 models. Written by `tools/check.py`, do not edit by hand. Size is width x height x depth in metres.
+92 models. Written by `tools/check.py`, do not edit by hand. Size is width x height x depth in metres.
 
 ## antennas
 
@@ -92,6 +92,18 @@
 | <img src="models/server-room/equipment-rack/equipment-rack.png" width="96" alt=""> | [**Equipment rack**](models/server-room/equipment-rack)<br>Open 19 inch rack with square-hole rails, cage nuts, cable guides and a drawer. | 0.62 x 1.97 x 0.81 | 17,414 | 1.2 MB | Airwave Architect |
 | <img src="models/server-room/indoor-air-conditioner/indoor-air-conditioner.png" width="96" alt=""> | [**Indoor air conditioner**](models/server-room/indoor-air-conditioner)<br>Floor-standing cooling unit with a fan grille, louvres and pipes to the wall. | 0.86 x 2.16 x 0.58 | 12,032 | 0.7 MB | Airwave Architect |
 | <img src="models/server-room/tower-computer/tower-computer.png" width="96" alt=""> | [**Tower computer**](models/server-room/tower-computer)<br>Tower computer with a mesh front, lit fans and a glass side. | 0.20 x 0.46 x 0.47 | 5,240 | 0.5 MB | Airwave Architect |
+
+## trucks
+
+| | Model | Size | Triangles | File | Made for |
+|---|---|---|---|---|---|
+| <img src="models/trucks/lorry-artic-box/lorry-artic-box.png" width="96" alt=""> | [**Articulated lorry, box trailer**](models/trucks/lorry-artic-box)<br>Tractor with a 13.6 m box trailer, 16.5 m long in all. Neutral white paint in the material "paint". | 3.13 x 4.25 x 16.61 | 99,837 | 3.1 MB | Logistics Architect |
+| <img src="models/trucks/lorry-artic-curtain/lorry-artic-curtain.png" width="96" alt=""> | [**Articulated lorry, curtain trailer**](models/trucks/lorry-artic-curtain)<br>Tractor with a 13.6 m curtain-side trailer. Neutral white paint in the material "paint". | 3.13 x 4.25 x 16.53 | 100,885 | 3.2 MB | Logistics Architect |
+| <img src="models/trucks/lorry-artic-reefer/lorry-artic-reefer.png" width="96" alt=""> | [**Articulated lorry, refrigerated trailer**](models/trucks/lorry-artic-reefer)<br>Tractor with a 13.6 m refrigerated trailer and its cooling unit. Neutral white paint in the material "paint". | 3.13 x 4.25 x 16.61 | 102,463 | 3.2 MB | Logistics Architect |
+| <img src="models/trucks/lorry-shunter/lorry-shunter.png" width="96" alt=""> | [**Yard shunter**](models/trucks/lorry-shunter)<br>Terminal tractor with a one-seat cab and a lifting fifth wheel. Neutral white paint in the material "paint". | 2.76 x 3.34 x 5.52 | 28,578 | 0.8 MB | Logistics Architect |
+| <img src="models/trucks/lorry-tractor/lorry-tractor.png" width="96" alt=""> | [**Lorry tractor**](models/trucks/lorry-tractor)<br>European 4x2 tractor unit with a high-roof sleeper cab, interior, fifth wheel and side skirts. Neutral white paint in the material "paint". | 3.13 x 4.25 x 6.15 | 58,651 | 1.9 MB | Logistics Architect |
+| <img src="models/trucks/lorry-trailer-box/lorry-trailer-box.png" width="96" alt=""> | [**Box trailer**](models/trucks/lorry-trailer-box)<br>Semi-trailer of 13.6 m with a closed box, three axles and landing legs. Neutral white; the body is the material "white". | 2.69 x 4.00 x 13.77 | 41,186 | 1.3 MB | Logistics Architect |
+| <img src="models/trucks/lorry-trailer-curtain/lorry-trailer-curtain.png" width="96" alt=""> | [**Curtain trailer**](models/trucks/lorry-trailer-curtain)<br>Semi-trailer of 13.6 m with side curtains, three axles and landing legs. Neutral white paint in the material "paint". | 2.67 x 4.00 x 13.69 | 42,234 | 1.3 MB | Logistics Architect |
 
 ## wilderness
 

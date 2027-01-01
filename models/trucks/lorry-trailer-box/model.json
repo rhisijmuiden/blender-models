@@ -1,0 +1,13 @@
+{
+  "name": "Box trailer",
+  "description": "Semi-trailer of 13.6 m with a closed box, three axles and landing legs. Neutral white; the body is the material \"white\".",
+  "tags": [
+    "lorry",
+    "truck",
+    "vehicle",
+    "trailer",
+    "box"
+  ],
+  "project": "Logistics Architect",
+  "script": "scripts/trucks/lorry.py"
+}

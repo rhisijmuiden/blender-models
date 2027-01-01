@@ -1,0 +1,13 @@
+{
+  "name": "Yard shunter",
+  "description": "Terminal tractor with a one-seat cab and a lifting fifth wheel. Neutral white paint in the material \"paint\".",
+  "tags": [
+    "lorry",
+    "truck",
+    "vehicle",
+    "terminal",
+    "tractor"
+  ],
+  "project": "Logistics Architect",
+  "script": "scripts/trucks/lorry.py"
+}

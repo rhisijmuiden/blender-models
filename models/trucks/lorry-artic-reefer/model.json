@@ -1,0 +1,13 @@
+{
+  "name": "Articulated lorry, refrigerated trailer",
+  "description": "Tractor with a 13.6 m refrigerated trailer and its cooling unit. Neutral white paint in the material \"paint\".",
+  "tags": [
+    "lorry",
+    "truck",
+    "vehicle",
+    "trailer",
+    "refrigerated"
+  ],
+  "project": "Logistics Architect",
+  "script": "scripts/trucks/lorry.py"
+}

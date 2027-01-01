@@ -1,0 +1,13 @@
+{
+  "name": "Articulated lorry, curtain trailer",
+  "description": "Tractor with a 13.6 m curtain-side trailer. Neutral white paint in the material \"paint\".",
+  "tags": [
+    "lorry",
+    "truck",
+    "vehicle",
+    "trailer",
+    "curtain"
+  ],
+  "project": "Logistics Architect",
+  "script": "scripts/trucks/lorry.py"
+}

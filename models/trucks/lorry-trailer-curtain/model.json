@@ -1,0 +1,13 @@
+{
+  "name": "Curtain trailer",
+  "description": "Semi-trailer of 13.6 m with side curtains, three axles and landing legs. Neutral white paint in the material \"paint\".",
+  "tags": [
+    "lorry",
+    "truck",
+    "vehicle",
+    "trailer",
+    "curtain"
+  ],
+  "project": "Logistics Architect",
+  "script": "scripts/trucks/lorry.py"
+}

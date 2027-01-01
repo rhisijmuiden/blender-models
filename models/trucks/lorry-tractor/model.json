@@ -1,0 +1,12 @@
+{
+  "name": "Lorry tractor",
+  "description": "European 4x2 tractor unit with a high-roof sleeper cab, interior, fifth wheel and side skirts. Neutral white paint in the material \"paint\".",
+  "tags": [
+    "lorry",
+    "truck",
+    "vehicle",
+    "tractor"
+  ],
+  "project": "Logistics Architect",
+  "script": "scripts/trucks/lorry.py"
+}
