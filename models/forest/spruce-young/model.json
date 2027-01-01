@@ -1,0 +1,10 @@
+{
+  "name": "Spruce, young",
+  "description": "Young spruce, a little taller than a person.",
+  "tags": [
+    "forest",
+    "tree"
+  ],
+  "project": "Goldfield Architect",
+  "script": "scripts/forest/build.py"
+}

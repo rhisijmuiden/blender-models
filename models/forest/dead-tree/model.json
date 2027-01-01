@@ -1,0 +1,11 @@
+{
+  "name": "Dead tree",
+  "description": "Grey stem without bark, with broken branches.",
+  "tags": [
+    "forest",
+    "tree",
+    "dead"
+  ],
+  "project": "Goldfield Architect",
+  "script": "scripts/forest/build.py"
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Old log with bracket fungus",
+  "description": "Stem that blew over long ago, sunk into the ground.",
+  "tags": [
+    "forest",
+    "wood",
+    "dead"
+  ],
+  "project": "Goldfield Architect",
+  "script": "scripts/forest/build.py"
+}

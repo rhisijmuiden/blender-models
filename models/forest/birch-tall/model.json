@@ -1,0 +1,10 @@
+{
+  "name": "Birch, tall",
+  "description": "Leaning birch of 14 m.",
+  "tags": [
+    "forest",
+    "tree"
+  ],
+  "project": "Goldfield Architect",
+  "script": "scripts/forest/build.py"
+}

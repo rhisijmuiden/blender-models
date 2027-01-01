@@ -1,0 +1,10 @@
+{
+  "name": "Scots pine, tall",
+  "description": "Pine of 16 m with a high, open crown.",
+  "tags": [
+    "forest",
+    "tree"
+  ],
+  "project": "Goldfield Architect",
+  "script": "scripts/forest/build.py"
+}

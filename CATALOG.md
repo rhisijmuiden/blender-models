@@ -1,6 +1,6 @@
 # Catalogue
 
-217 models. Written by `tools/check.py`, do not edit by hand. Size is width x height x depth in metres.
+238 models. Written by `tools/check.py`, do not edit by hand. Size is width x height x depth in metres.
 
 ## antennas
 
@@ -25,6 +25,32 @@
 | <img src="models/building/glass-shop-door/glass-shop-door.png" width="96" alt=""> | [**Shop door**](models/building/glass-shop-door)<br>Glass front door with a long handle, a letter slot and a door closer. The leaf turns on its hinges. | 1.00 x 2.10 x 0.23 | 4,680 | 0.9 MB | Airwave Architect |
 | <img src="models/building/studio-door/studio-door.png" width="96" alt=""> | [**Studio door**](models/building/studio-door)<br>Oak door with a window, lever handles and a steel frame. The leaf turns on its hinges. | 1.00 x 2.10 x 0.16 | 5,296 | 0.9 MB | Airwave Architect |
 | <img src="models/building/studio-live-lamp/studio-live-lamp.png" width="96" alt=""> | [**Live lamp**](models/building/studio-live-lamp)<br>Red lamp for above a studio door, with a microphone sign. The back is at y = 0. | 0.36 x 0.20 x 0.09 | 2,914 | 0.3 MB | Airwave Architect |
+
+## forest
+
+| | Model | Size | Triangles | File | Made for |
+|---|---|---|---|---|---|
+| <img src="models/forest/bilberries/bilberries.png" width="96" alt=""> | [**Bilberries**](models/forest/bilberries)<br>Low carpet of bilberry with ripe berries. | 1.63 x 0.45 x 1.58 | 180 | 1.3 MB | Goldfield Architect |
+| <img src="models/forest/birch/birch.png" width="96" alt=""> | [**Birch**](models/forest/birch)<br>Birch of 12 m with a white stem and thin, rising limbs. | 8.50 x 12.62 x 6.62 | 1,280 | 1.7 MB | Goldfield Architect |
+| <img src="models/forest/birch-low/birch-low.png" width="96" alt=""> | [**Birch, low detail**](models/forest/birch-low)<br>Birch of a few dozen triangles, for trees further away. | 6.02 x 12.04 x 5.43 | 32 | 1.6 MB | Goldfield Architect |
+| <img src="models/forest/birch-tall/birch-tall.png" width="96" alt=""> | [**Birch, tall**](models/forest/birch-tall)<br>Leaning birch of 14 m. | 8.29 x 14.27 x 8.86 | 1,284 | 1.7 MB | Goldfield Architect |
+| <img src="models/forest/boulder-broken/boulder-broken.png" width="96" alt=""> | [**Boulder, broken**](models/forest/boulder-broken)<br>Boulder of two metres with flat breaks. | 1.93 x 1.44 x 1.72 | 380 | 0.0 MB | Goldfield Architect |
+| <img src="models/forest/boulder-flat/boulder-flat.png" width="96" alt=""> | [**Boulder, flat**](models/forest/boulder-flat)<br>Low boulder of two metres. | 2.02 x 1.16 x 1.51 | 380 | 0.0 MB | Goldfield Architect |
+| <img src="models/forest/boulder-round/boulder-round.png" width="96" alt=""> | [**Boulder, round**](models/forest/boulder-round)<br>Worn boulder of two metres. | 1.83 x 1.43 x 1.33 | 380 | 0.0 MB | Goldfield Architect |
+| <img src="models/forest/broken-stump/broken-stump.png" width="96" alt=""> | [**Broken stump**](models/forest/broken-stump)<br>Old stump with roots, splintered on one side. | 0.97 x 0.71 x 0.97 | 420 | 0.4 MB | Goldfield Architect |
+| <img src="models/forest/dead-tree/dead-tree.png" width="96" alt=""> | [**Dead tree**](models/forest/dead-tree)<br>Grey stem without bark, with broken branches. | 3.71 x 10.50 x 3.08 | 450 | 1.6 MB | Goldfield Architect |
+| <img src="models/forest/fern/fern.png" width="96" alt=""> | [**Fern**](models/forest/fern)<br>Ten fronds in a funnel. | 1.32 x 0.53 x 1.24 | 160 | 1.2 MB | Goldfield Architect |
+| <img src="models/forest/leafy-bush/leafy-bush.png" width="96" alt=""> | [**Leafy bush**](models/forest/leafy-bush)<br>Bush of about a metre with separate twigs. | 2.36 x 1.48 x 2.38 | 220 | 1.6 MB | Goldfield Architect |
+| <img src="models/forest/mossy-log/mossy-log.png" width="96" alt=""> | [**Old log with bracket fungus**](models/forest/mossy-log)<br>Stem that blew over long ago, sunk into the ground. | 4.61 x 0.81 x 0.92 | 426 | 0.4 MB | Goldfield Architect |
+| <img src="models/forest/mushrooms/mushrooms.png" width="96" alt=""> | [**Mushrooms**](models/forest/mushrooms)<br>Four brown mushrooms of different ages. | 0.30 x 0.18 x 0.33 | 468 | 0.0 MB | Goldfield Architect |
+| <img src="models/forest/reeds/reeds.png" width="96" alt=""> | [**Reeds**](models/forest/reeds)<br>Clump of reeds and bulrushes for the water's edge. | 0.94 x 1.90 x 0.96 | 396 | 0.0 MB | Goldfield Architect |
+| <img src="models/forest/scots-pine/scots-pine.png" width="96" alt=""> | [**Scots pine**](models/forest/scots-pine)<br>Pine of 15 m with a bare stem and a loose crown of needle tufts. | 8.62 x 16.12 x 8.74 | 1,014 | 1.6 MB | Goldfield Architect |
+| <img src="models/forest/scots-pine-low/scots-pine-low.png" width="96" alt=""> | [**Scots pine, low detail**](models/forest/scots-pine-low)<br>Pine of a few dozen triangles, for trees further away. | 8.27 x 14.86 x 8.24 | 30 | 1.6 MB | Goldfield Architect |
+| <img src="models/forest/scots-pine-tall/scots-pine-tall.png" width="96" alt=""> | [**Scots pine, tall**](models/forest/scots-pine-tall)<br>Pine of 16 m with a high, open crown. | 10.47 x 17.51 x 9.26 | 958 | 1.6 MB | Goldfield Architect |
+| <img src="models/forest/spruce-full/spruce-full.png" width="96" alt=""> | [**Spruce, full**](models/forest/spruce-full)<br>Spruce of 14 m with branches almost to the ground. | 5.64 x 13.71 x 6.12 | 1,876 | 1.6 MB | Goldfield Architect |
+| <img src="models/forest/spruce-slender/spruce-slender.png" width="96" alt=""> | [**Spruce, slender**](models/forest/spruce-slender)<br>Narrow spruce of 15 m with open places between its branches. | 4.92 x 15.53 x 4.60 | 1,652 | 1.6 MB | Goldfield Architect |
+| <img src="models/forest/spruce-wide/spruce-wide.png" width="96" alt=""> | [**Spruce, wide**](models/forest/spruce-wide)<br>Broad spruce of 14 m. | 6.42 x 14.52 x 5.87 | 1,968 | 1.6 MB | Goldfield Architect |
+| <img src="models/forest/spruce-young/spruce-young.png" width="96" alt=""> | [**Spruce, young**](models/forest/spruce-young)<br>Young spruce, a little taller than a person. | 1.87 x 2.39 x 2.02 | 172 | 1.6 MB | Goldfield Architect |
 
 ## furniture
 

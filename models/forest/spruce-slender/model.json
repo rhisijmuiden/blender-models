@@ -1,0 +1,10 @@
+{
+  "name": "Spruce, slender",
+  "description": "Narrow spruce of 15 m with open places between its branches.",
+  "tags": [
+    "forest",
+    "tree"
+  ],
+  "project": "Goldfield Architect",
+  "script": "scripts/forest/build.py"
+}

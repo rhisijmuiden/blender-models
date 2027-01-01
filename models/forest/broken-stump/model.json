@@ -1,0 +1,11 @@
+{
+  "name": "Broken stump",
+  "description": "Old stump with roots, splintered on one side.",
+  "tags": [
+    "forest",
+    "wood",
+    "dead"
+  ],
+  "project": "Goldfield Architect",
+  "script": "scripts/forest/build.py"
+}

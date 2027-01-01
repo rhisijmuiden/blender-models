@@ -1,0 +1,10 @@
+{
+  "name": "Mushrooms",
+  "description": "Four brown mushrooms of different ages.",
+  "tags": [
+    "forest",
+    "fungus"
+  ],
+  "project": "Goldfield Architect",
+  "script": "scripts/forest/build.py"
+}

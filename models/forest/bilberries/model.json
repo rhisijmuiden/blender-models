@@ -1,0 +1,11 @@
+{
+  "name": "Bilberries",
+  "description": "Low carpet of bilberry with ripe berries.",
+  "tags": [
+    "forest",
+    "plant",
+    "fruit"
+  ],
+  "project": "Goldfield Architect",
+  "script": "scripts/forest/build.py"
+}

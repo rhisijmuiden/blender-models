@@ -1,0 +1,11 @@
+{
+  "name": "Reeds",
+  "description": "Clump of reeds and bulrushes for the water's edge.",
+  "tags": [
+    "forest",
+    "plant",
+    "water"
+  ],
+  "project": "Goldfield Architect",
+  "script": "scripts/forest/build.py"
+}

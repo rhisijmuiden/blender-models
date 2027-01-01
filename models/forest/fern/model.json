@@ -1,0 +1,10 @@
+{
+  "name": "Fern",
+  "description": "Ten fronds in a funnel.",
+  "tags": [
+    "forest",
+    "plant"
+  ],
+  "project": "Goldfield Architect",
+  "script": "scripts/forest/build.py"
+}

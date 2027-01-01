@@ -1,0 +1,10 @@
+{
+  "name": "Scots pine",
+  "description": "Pine of 15 m with a bare stem and a loose crown of needle tufts.",
+  "tags": [
+    "forest",
+    "tree"
+  ],
+  "project": "Goldfield Architect",
+  "script": "scripts/forest/build.py"
+}

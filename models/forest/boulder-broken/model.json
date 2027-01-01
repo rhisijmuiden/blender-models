@@ -1,0 +1,10 @@
+{
+  "name": "Boulder, broken",
+  "description": "Boulder of two metres with flat breaks.",
+  "tags": [
+    "forest",
+    "rock"
+  ],
+  "project": "Goldfield Architect",
+  "script": "scripts/forest/build.py"
+}

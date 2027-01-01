@@ -1,0 +1,11 @@
+{
+  "name": "Birch, low detail",
+  "description": "Birch of a few dozen triangles, for trees further away.",
+  "tags": [
+    "forest",
+    "tree",
+    "low-poly"
+  ],
+  "project": "Goldfield Architect",
+  "script": "scripts/forest/build.py"
+}

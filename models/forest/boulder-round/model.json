@@ -1,0 +1,10 @@
+{
+  "name": "Boulder, round",
+  "description": "Worn boulder of two metres.",
+  "tags": [
+    "forest",
+    "rock"
+  ],
+  "project": "Goldfield Architect",
+  "script": "scripts/forest/build.py"
+}

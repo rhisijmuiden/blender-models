@@ -1,0 +1,10 @@
+{
+  "name": "Leafy bush",
+  "description": "Bush of about a metre with separate twigs.",
+  "tags": [
+    "forest",
+    "plant"
+  ],
+  "project": "Goldfield Architect",
+  "script": "scripts/forest/build.py"
+}
