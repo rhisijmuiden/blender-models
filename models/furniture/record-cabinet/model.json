@@ -1,0 +1,16 @@
+{
+  "name": "Record cabinet",
+  "description": "Cabinet full of records with colourful sleeves and a browsing box on top.",
+  "tags": [
+    "audio",
+    "vinyl",
+    "records",
+    "storage"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/furniture.py",
+  "source_key": "records",
+  "materials": [],
+  "parts": [],
+  "places": {}
+}

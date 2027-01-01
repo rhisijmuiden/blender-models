@@ -1,0 +1,35 @@
+{
+  "name": "Table with four chairs",
+  "description": "Oak table with four shell chairs, mugs and a bowl of fruit.",
+  "tags": [
+    "furniture",
+    "canteen"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/furniture.py",
+  "source_key": "table",
+  "materials": [],
+  "parts": [],
+  "places": {
+    "place_seat1": [
+      -0.36,
+      0,
+      0.66
+    ],
+    "place_seat2": [
+      0.38,
+      0,
+      0.68
+    ],
+    "place_seat3": [
+      -0.38,
+      0,
+      -0.67
+    ],
+    "place_seat4": [
+      0.36,
+      0,
+      -0.65
+    ]
+  }
+}

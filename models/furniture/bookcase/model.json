@@ -1,0 +1,17 @@
+{
+  "name": "Bookcase",
+  "description": "Wide bookcase with separate books, an old radio, a globe and plants.",
+  "tags": [
+    "office",
+    "furniture",
+    "storage"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/furniture.py",
+  "source_key": "bookcase",
+  "materials": [
+    "Glow"
+  ],
+  "parts": [],
+  "places": {}
+}

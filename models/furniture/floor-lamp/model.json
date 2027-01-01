@@ -1,0 +1,16 @@
+{
+  "name": "Floor lamp",
+  "description": "Floor lamp on three wooden legs with a pleated shade.",
+  "tags": [
+    "furniture",
+    "light"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/furniture.py",
+  "source_key": "lamp",
+  "materials": [
+    "Glow"
+  ],
+  "parts": [],
+  "places": {}
+}

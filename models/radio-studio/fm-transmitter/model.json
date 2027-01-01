@@ -1,0 +1,19 @@
+{
+  "name": "FM transmitter",
+  "description": "Transmitter cabinet with meters, a window on the power stage and a thick antenna line.",
+  "tags": [
+    "radio",
+    "transmitter"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/tech.py",
+  "source_key": "txcabinet",
+  "materials": [
+    "Screen",
+    "Led",
+    "Glow",
+    "Glass"
+  ],
+  "parts": [],
+  "places": {}
+}

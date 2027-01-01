@@ -1,0 +1,26 @@
+{
+  "name": "Reception counter",
+  "description": "Counter with slats, a light strip, a screen, a lamp and a stool behind it.",
+  "tags": [
+    "office",
+    "furniture",
+    "reception"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/furniture.py",
+  "source_key": "counter",
+  "materials": [
+    "Screen",
+    "Led",
+    "Glow",
+    "Glass"
+  ],
+  "parts": [],
+  "places": {
+    "place_seat": [
+      0,
+      0,
+      -0.58
+    ]
+  }
+}

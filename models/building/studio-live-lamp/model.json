@@ -1,0 +1,18 @@
+{
+  "name": "Live lamp",
+  "description": "Red lamp for above a studio door, with a microphone sign. The back is at y = 0.",
+  "tags": [
+    "building",
+    "studio",
+    "lamp",
+    "signal"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/building.py",
+  "source_key": "onair",
+  "materials": [
+    "OnAir"
+  ],
+  "parts": [],
+  "places": {}
+}

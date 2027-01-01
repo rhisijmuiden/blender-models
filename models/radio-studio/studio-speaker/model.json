@@ -1,0 +1,16 @@
+{
+  "name": "Studio speaker",
+  "description": "Small monitor speaker with a woofer, a dome tweeter and a bass port.",
+  "tags": [
+    "audio",
+    "speaker"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/studio.py",
+  "source_key": "speaker",
+  "materials": [
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

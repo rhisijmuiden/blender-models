@@ -1,0 +1,17 @@
+{
+  "name": "Backup transmitter",
+  "description": "Small transmitter in a flight case, ready to take over.",
+  "tags": [
+    "radio",
+    "transmitter"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/tech.py",
+  "source_key": "backup",
+  "materials": [
+    "Screen",
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

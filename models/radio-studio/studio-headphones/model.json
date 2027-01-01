@@ -1,0 +1,16 @@
+{
+  "name": "Headphones",
+  "description": "Studio headphones that fit a head about 0.2 m wide. The origin is the middle of the head.",
+  "tags": [
+    "audio",
+    "headphones",
+    "studio",
+    "person"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/building.py",
+  "source_key": "headphones",
+  "materials": [],
+  "parts": [],
+  "places": {}
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Battery cabinet",
+  "description": "Emergency power cabinet with visible battery blocks and a display.",
+  "tags": [
+    "power",
+    "battery"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/tech.py",
+  "source_key": "battery",
+  "materials": [
+    "Screen",
+    "Led",
+    "Glass"
+  ],
+  "parts": [],
+  "places": {}
+}

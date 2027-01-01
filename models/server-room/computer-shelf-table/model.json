@@ -1,0 +1,38 @@
+{
+  "name": "Shelf table for computers",
+  "description": "Steel shelf table with four marked places for computers, a screen and tidy cables.",
+  "tags": [
+    "computer",
+    "furniture"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/tech.py",
+  "source_key": "pctable",
+  "materials": [
+    "Screen",
+    "Led"
+  ],
+  "parts": [],
+  "places": {
+    "slot_1": [
+      -0.69,
+      0.58,
+      0.06
+    ],
+    "slot_2": [
+      -0.23,
+      0.58,
+      0.06
+    ],
+    "slot_3": [
+      0.23,
+      0.58,
+      0.06
+    ],
+    "slot_4": [
+      0.69,
+      0.58,
+      0.06
+    ]
+  }
+}

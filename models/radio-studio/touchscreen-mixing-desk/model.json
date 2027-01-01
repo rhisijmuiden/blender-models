@@ -1,0 +1,19 @@
+{
+  "name": "Touch screen mixing desk",
+  "description": "Two large touch screens with a fader wing on either side.",
+  "tags": [
+    "radio",
+    "audio",
+    "mixer"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/studio.py",
+  "source_key": "mixer_3",
+  "materials": [
+    "Screen",
+    "Led",
+    "Glow"
+  ],
+  "parts": [],
+  "places": {}
+}

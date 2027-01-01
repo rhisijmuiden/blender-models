@@ -1,0 +1,17 @@
+{
+  "name": "Kitchen block",
+  "description": "Kitchen block with a sink, tiles, a shelf with crockery and a kettle.",
+  "tags": [
+    "canteen",
+    "kitchen",
+    "furniture"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/furniture.py",
+  "source_key": "kitchen",
+  "materials": [
+    "Glass"
+  ],
+  "parts": [],
+  "places": {}
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Microphone preamp",
+  "description": "Rack unit with four gain knobs, level lights and microphone sockets.",
+  "tags": [
+    "rack",
+    "audio",
+    "radio"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/tech.py",
+  "source_key": "kit_pre",
+  "materials": [
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

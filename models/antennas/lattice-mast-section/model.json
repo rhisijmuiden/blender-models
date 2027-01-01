@@ -1,0 +1,15 @@
+{
+  "name": "Lattice mast piece",
+  "description": "One metre of square lattice mast with a ladder and feeder cables. Pieces stack without a gap.",
+  "tags": [
+    "antenna",
+    "mast",
+    "tower"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/signal_parts.py",
+  "source_key": "mast",
+  "materials": [],
+  "parts": [],
+  "places": {}
+}

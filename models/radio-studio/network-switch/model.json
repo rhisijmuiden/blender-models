@@ -1,0 +1,16 @@
+{
+  "name": "Network switch",
+  "description": "Rack unit with two rows of network ports, lights and coloured cables.",
+  "tags": [
+    "rack",
+    "network"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/tech.py",
+  "source_key": "kit_port",
+  "materials": [
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

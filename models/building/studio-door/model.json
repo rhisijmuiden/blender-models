@@ -1,0 +1,19 @@
+{
+  "name": "Studio door",
+  "description": "Oak door with a window, lever handles and a steel frame. The leaf turns on its hinges.",
+  "tags": [
+    "building",
+    "door",
+    "studio"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/building.py",
+  "source_key": "door",
+  "materials": [
+    "Glass"
+  ],
+  "parts": [
+    "leaf"
+  ],
+  "places": {}
+}

@@ -1,0 +1,16 @@
+{
+  "name": "FM beam antenna",
+  "description": "Directional antenna with five elements. The origin is the middle of the mast.",
+  "tags": [
+    "antenna",
+    "radio",
+    "fm",
+    "directional"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/signal_parts.py",
+  "source_key": "antenna_beam",
+  "materials": [],
+  "parts": [],
+  "places": {}
+}

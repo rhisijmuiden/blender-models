@@ -1,0 +1,25 @@
+{
+  "name": "Office desk",
+  "description": "Oak desk with a computer, screen, lamp, paper trays and an office chair.",
+  "tags": [
+    "office",
+    "furniture",
+    "computer"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/furniture.py",
+  "source_key": "desk",
+  "materials": [
+    "Screen",
+    "Led",
+    "Glow"
+  ],
+  "parts": [],
+  "places": {
+    "place_seat": [
+      0.02,
+      0,
+      0.24
+    ]
+  }
+}

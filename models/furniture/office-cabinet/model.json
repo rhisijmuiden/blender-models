@@ -1,0 +1,17 @@
+{
+  "name": "Office cabinet",
+  "description": "Cabinet with ring binders above and two doors below.",
+  "tags": [
+    "office",
+    "furniture",
+    "storage"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/furniture.py",
+  "source_key": "cabinet",
+  "materials": [
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

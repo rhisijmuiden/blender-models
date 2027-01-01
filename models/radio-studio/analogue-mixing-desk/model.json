@@ -1,0 +1,18 @@
+{
+  "name": "Analogue mixing desk",
+  "description": "Compact analogue desk with rows of knobs, faders, two needle meters and wooden sides.",
+  "tags": [
+    "radio",
+    "audio",
+    "mixer"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/studio.py",
+  "source_key": "mixer_1",
+  "materials": [
+    "Led",
+    "Glass"
+  ],
+  "parts": [],
+  "places": {}
+}

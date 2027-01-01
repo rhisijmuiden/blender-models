@@ -1,0 +1,18 @@
+{
+  "name": "Audio mixing core",
+  "description": "Rack unit that does the mixing: a wall of level lights, a display and two power modules.",
+  "tags": [
+    "rack",
+    "audio",
+    "radio"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/tech.py",
+  "source_key": "kit_core",
+  "materials": [
+    "Screen",
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Microphone on a boom arm",
+  "description": "Broadcast microphone on a sprung arm that clamps to a desk.",
+  "tags": [
+    "radio",
+    "audio",
+    "microphone"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/studio.py",
+  "source_key": "mic_2",
+  "materials": [],
+  "parts": [],
+  "places": {}
+}

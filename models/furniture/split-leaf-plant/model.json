@@ -1,0 +1,14 @@
+{
+  "name": "Plant",
+  "description": "Plant with large cut leaves in a ceramic pot.",
+  "tags": [
+    "furniture",
+    "plant"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/furniture.py",
+  "source_key": "plant",
+  "materials": [],
+  "parts": [],
+  "places": {}
+}

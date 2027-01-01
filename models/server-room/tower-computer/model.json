@@ -1,0 +1,17 @@
+{
+  "name": "Tower computer",
+  "description": "Tower computer with a mesh front, lit fans and a glass side.",
+  "tags": [
+    "computer",
+    "server"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/tech.py",
+  "source_key": "computer",
+  "materials": [
+    "Led",
+    "Glass"
+  ],
+  "parts": [],
+  "places": {}
+}

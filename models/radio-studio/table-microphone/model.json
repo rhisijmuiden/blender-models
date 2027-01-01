@@ -1,0 +1,15 @@
+{
+  "name": "Table microphone",
+  "description": "Studio microphone on a table stand with a pop filter.",
+  "tags": [
+    "radio",
+    "audio",
+    "microphone"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/studio.py",
+  "source_key": "mic_1",
+  "materials": [],
+  "parts": [],
+  "places": {}
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Technician workbench",
+  "description": "Workbench with a soldering station, oscilloscope, tools on a board, cable spools and a chair.",
+  "tags": [
+    "furniture",
+    "tools",
+    "radio"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/tech.py",
+  "source_key": "techdesk",
+  "materials": [
+    "Screen",
+    "Led",
+    "Glow",
+    "Glass"
+  ],
+  "parts": [],
+  "places": {
+    "place_seat": [
+      -0.08,
+      0,
+      0.36
+    ]
+  }
+}

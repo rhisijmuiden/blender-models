@@ -1,0 +1,16 @@
+{
+  "name": "Acoustic wall panel",
+  "description": "One square metre of foam wedges for a studio wall. Panels join without a gap; the back is at y = 0.",
+  "tags": [
+    "building",
+    "acoustics",
+    "studio",
+    "wall"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/building.py",
+  "source_key": "panel",
+  "materials": [],
+  "parts": [],
+  "places": {}
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Microphone with live ring",
+  "description": "Broadcast microphone on a sprung arm; a ring lights up when it is live.",
+  "tags": [
+    "radio",
+    "audio",
+    "microphone",
+    "live"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/studio.py",
+  "source_key": "mic_3",
+  "materials": [
+    "Led",
+    "OnAir"
+  ],
+  "parts": [],
+  "places": {}
+}

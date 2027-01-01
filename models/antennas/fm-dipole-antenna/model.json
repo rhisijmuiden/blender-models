@@ -1,0 +1,15 @@
+{
+  "name": "FM dipole",
+  "description": "One broadcast dipole on a short arm. The origin is the middle of the mast.",
+  "tags": [
+    "antenna",
+    "radio",
+    "fm"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/signal_parts.py",
+  "source_key": "antenna_dipole",
+  "materials": [],
+  "parts": [],
+  "places": {}
+}

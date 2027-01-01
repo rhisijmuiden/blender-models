@@ -1,0 +1,19 @@
+{
+  "name": "Coffee corner",
+  "description": "Coffee machine on a cabinet with cups, beans and sugar.",
+  "tags": [
+    "canteen",
+    "coffee",
+    "furniture"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/furniture.py",
+  "source_key": "coffee",
+  "materials": [
+    "Screen",
+    "Led",
+    "Glass"
+  ],
+  "parts": [],
+  "places": {}
+}

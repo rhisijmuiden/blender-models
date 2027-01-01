@@ -1,0 +1,25 @@
+{
+  "name": "Sofa",
+  "description": "Two-seat sofa with loose cushions, piping and a blanket.",
+  "tags": [
+    "furniture",
+    "seat"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/furniture.py",
+  "source_key": "sofa",
+  "materials": [],
+  "parts": [],
+  "places": {
+    "place_seat1": [
+      -0.36,
+      0,
+      0.1
+    ],
+    "place_seat2": [
+      0.36,
+      0,
+      0.1
+    ]
+  }
+}

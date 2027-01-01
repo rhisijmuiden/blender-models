@@ -1,0 +1,83 @@
+{
+  "name": "Standing studio desk",
+  "description": "Birch sit-stand desk on telescopic legs with a felt screen and a cable tray.",
+  "tags": [
+    "radio",
+    "desk",
+    "furniture"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/desks.py",
+  "source_key": "desk_standup",
+  "materials": [
+    "Led"
+  ],
+  "parts": [],
+  "places": {
+    "place_guest1": [
+      -0.45,
+      0,
+      0.8
+    ],
+    "place_guest2": [
+      0.45,
+      0,
+      0.8
+    ],
+    "place_host": [
+      0,
+      0,
+      -0.78
+    ],
+    "slot_camera": [
+      0,
+      1.02,
+      0.42
+    ],
+    "slot_mic1": [
+      -0.64,
+      1.02,
+      -0.3
+    ],
+    "slot_mic2": [
+      -0.95,
+      1.02,
+      0.36
+    ],
+    "slot_mic3": [
+      0.95,
+      1.02,
+      0.36
+    ],
+    "slot_mixer": [
+      0,
+      1.02,
+      -0.17
+    ],
+    "slot_phone": [
+      0.71,
+      1.02,
+      -0.3
+    ],
+    "slot_screens": [
+      0,
+      1.02,
+      0.24
+    ],
+    "slot_speaker_l": [
+      -0.85,
+      1.02,
+      0.02
+    ],
+    "slot_speaker_r": [
+      0.85,
+      1.02,
+      0.02
+    ],
+    "slot_turntables": [
+      1.235,
+      1.02,
+      0
+    ]
+  }
+}

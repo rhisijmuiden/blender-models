@@ -1,0 +1,17 @@
+{
+  "name": "Amplifier",
+  "description": "Silver rack unit with two needle meters, fans and cooling fins.",
+  "tags": [
+    "rack",
+    "audio"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/tech.py",
+  "source_key": "kit_amp",
+  "materials": [
+    "Led",
+    "Glass"
+  ],
+  "parts": [],
+  "places": {}
+}

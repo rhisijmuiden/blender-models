@@ -1,0 +1,19 @@
+{
+  "name": "Shop door",
+  "description": "Glass front door with a long handle, a letter slot and a door closer. The leaf turns on its hinges.",
+  "tags": [
+    "building",
+    "door",
+    "entrance"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/building.py",
+  "source_key": "frontdoor",
+  "materials": [
+    "Glass"
+  ],
+  "parts": [
+    "leaf"
+  ],
+  "places": {}
+}

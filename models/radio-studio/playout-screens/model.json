@@ -1,0 +1,18 @@
+{
+  "name": "Playout screens",
+  "description": "Two monitors on arms with a playout picture: blocks, waveforms and levels.",
+  "tags": [
+    "radio",
+    "screen",
+    "monitor"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/studio.py",
+  "source_key": "screens",
+  "materials": [
+    "Screen",
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

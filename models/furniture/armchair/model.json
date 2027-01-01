@@ -1,0 +1,20 @@
+{
+  "name": "Armchair",
+  "description": "Leather armchair in a wooden frame.",
+  "tags": [
+    "furniture",
+    "seat"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/furniture.py",
+  "source_key": "armchair",
+  "materials": [],
+  "parts": [],
+  "places": {
+    "place_seat1": [
+      0,
+      0,
+      0.06
+    ]
+  }
+}

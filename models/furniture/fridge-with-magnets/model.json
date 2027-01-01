@@ -1,0 +1,14 @@
+{
+  "name": "Fridge with magnets",
+  "description": "Rounded fridge with magnets, a drawing and a basket on top.",
+  "tags": [
+    "canteen",
+    "kitchen"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/furniture.py",
+  "source_key": "fridge",
+  "materials": [],
+  "parts": [],
+  "places": {}
+}

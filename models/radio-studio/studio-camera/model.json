@@ -1,0 +1,17 @@
+{
+  "name": "Studio camera",
+  "description": "Small camera that turns and tilts, on a slim stand.",
+  "tags": [
+    "camera",
+    "studio"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/studio.py",
+  "source_key": "camera",
+  "materials": [
+    "Led",
+    "OnAir"
+  ],
+  "parts": [],
+  "places": {}
+}

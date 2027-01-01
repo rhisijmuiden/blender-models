@@ -1,0 +1,17 @@
+{
+  "name": "Phone-in box",
+  "description": "Box for listeners who call: a handset, lit line buttons and a display.",
+  "tags": [
+    "radio",
+    "phone"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/studio.py",
+  "source_key": "phone",
+  "materials": [
+    "Screen",
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

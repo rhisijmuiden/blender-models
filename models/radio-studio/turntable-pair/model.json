@@ -1,0 +1,20 @@
+{
+  "name": "Pair of turntables",
+  "description": "Two record players with grooved records and curved tonearms.",
+  "tags": [
+    "audio",
+    "vinyl",
+    "records"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/studio.py",
+  "source_key": "turntables",
+  "materials": [
+    "Led"
+  ],
+  "parts": [
+    "platter_l",
+    "platter_r"
+  ],
+  "places": {}
+}

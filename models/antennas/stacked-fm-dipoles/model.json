@@ -1,0 +1,15 @@
+{
+  "name": "Stacked FM dipoles",
+  "description": "Four dipoles above each other with a power divider. The origin is the middle of the mast.",
+  "tags": [
+    "antenna",
+    "radio",
+    "fm"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/signal_parts.py",
+  "source_key": "antenna_stacked",
+  "materials": [],
+  "parts": [],
+  "places": {}
+}
