@@ -9,7 +9,7 @@ def render(glb, png, size=512, yaw=35, pitch=18, samples=48, threads=0):
     bpy.ops.import_scene.gltf(filepath=glb)
     S = bpy.context.scene
     bpy.context.view_layer.update()
-    pts = [o.matrix_world @ v.co for o in S.objects if o.type == 'MESH' for v in o.data.vertices]
+    pts = [o.matrix_world @ v.co for o in S.objects if o.type == 'MESH' and not any(c.name == 'glTF_not_exported' for c in o.users_collection) for v in o.data.vertices]
     a = math.radians(yaw); p = math.radians(pitch)
     d = Vector((math.sin(a) * math.cos(p), -math.cos(a) * math.cos(p), math.sin(p)))      # the front is -Y
     q = d.to_track_quat('Z', 'Y'); right, up = q @ Vector((1, 0, 0)), q @ Vector((0, 1, 0))

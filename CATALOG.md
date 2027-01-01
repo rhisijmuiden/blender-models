@@ -1,6 +1,12 @@
 # Catalogue
 
-24 models. Written by `tools/check.py`, do not edit by hand. Size is width x height x depth in metres.
+25 models. Written by `tools/check.py`, do not edit by hand. Size is width x height x depth in metres.
+
+## people
+
+| | Model | Size | Triangles | File | Made for |
+|---|---|---|---|---|---|
+| <img src="models/people/seated-operator/seated-operator.png" width="96" alt=""> | [**Seated operator**](models/people/seated-operator)<br>Machine operator with hard hat, ear defenders and high-visibility vest, seated with the hands out to levers or a wheel. Rigged: spine, chest, head, arms, hands and legs. Coloured per vertex, no textures. The hips are 0.41 m above the floor. | 0.60 x 1.26 x 0.94 | 8,168 | 0.4 MB | Goldfield Architect |
 
 ## wilderness
 

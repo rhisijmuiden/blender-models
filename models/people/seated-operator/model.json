@@ -1,0 +1,13 @@
+{
+  "name": "Seated operator",
+  "description": "Machine operator with hard hat, ear defenders and high-visibility vest, seated with the hands out to levers or a wheel. Rigged: spine, chest, head, arms, hands and legs. Coloured per vertex, no textures. The hips are 0.41 m above the floor.",
+  "tags": [
+    "person",
+    "rigged",
+    "driver",
+    "construction",
+    "mining"
+  ],
+  "project": "Goldfield Architect",
+  "script": "scripts/people/seated_operator.py"
+}
