@@ -1,0 +1,11 @@
+{
+  "name": "Bullpup rifle",
+  "description": "Compact rifle with the magazine behind the grip and a short suppressor.",
+  "tags": [
+    "weapon",
+    "sniper",
+    "bullpup"
+  ],
+  "project": "Quiet Ridge",
+  "script": "scripts/weapons/build.py"
+}

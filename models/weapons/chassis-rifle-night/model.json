@@ -1,0 +1,12 @@
+{
+  "name": "Chassis rifle, night",
+  "description": "Chassis rifle with a digital night sight, long magazine and cloth-wrapped suppressor.",
+  "tags": [
+    "weapon",
+    "sniper",
+    "bolt-action",
+    "night-vision"
+  ],
+  "project": "Quiet Ridge",
+  "script": "scripts/weapons/build.py"
+}

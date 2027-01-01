@@ -1,0 +1,10 @@
+{
+  "name": "Rifle cartridge",
+  "description": "Brass rifle cartridge. Case and Bullet are separate parts.",
+  "tags": [
+    "weapon",
+    "ammunition"
+  ],
+  "project": "Quiet Ridge",
+  "script": "scripts/weapons/build.py"
+}

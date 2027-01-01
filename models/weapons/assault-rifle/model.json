@@ -1,0 +1,10 @@
+{
+  "name": "Assault rifle",
+  "description": "Suppressed assault rifle with a red dot sight and foregrip.",
+  "tags": [
+    "weapon",
+    "assault-rifle"
+  ],
+  "project": "Quiet Ridge",
+  "script": "scripts/weapons/build.py"
+}

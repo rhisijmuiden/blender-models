@@ -1,6 +1,6 @@
 # Catalogue
 
-92 models. Written by `tools/check.py`, do not edit by hand. Size is width x height x depth in metres.
+103 models. Written by `tools/check.py`, do not edit by hand. Size is width x height x depth in metres.
 
 ## antennas
 
@@ -104,6 +104,22 @@
 | <img src="models/trucks/lorry-tractor/lorry-tractor.png" width="96" alt=""> | [**Lorry tractor**](models/trucks/lorry-tractor)<br>European 4x2 tractor unit with a high-roof sleeper cab, interior, fifth wheel and side skirts. Neutral white paint in the material "paint". | 3.13 x 4.25 x 6.15 | 58,651 | 1.9 MB | Logistics Architect |
 | <img src="models/trucks/lorry-trailer-box/lorry-trailer-box.png" width="96" alt=""> | [**Box trailer**](models/trucks/lorry-trailer-box)<br>Semi-trailer of 13.6 m with a closed box, three axles and landing legs. Neutral white; the body is the material "white". | 2.69 x 4.00 x 13.77 | 41,186 | 1.3 MB | Logistics Architect |
 | <img src="models/trucks/lorry-trailer-curtain/lorry-trailer-curtain.png" width="96" alt=""> | [**Curtain trailer**](models/trucks/lorry-trailer-curtain)<br>Semi-trailer of 13.6 m with side curtains, three axles and landing legs. Neutral white paint in the material "paint". | 2.67 x 4.00 x 13.69 | 42,234 | 1.3 MB | Logistics Architect |
+
+## weapons
+
+| | Model | Size | Triangles | File | Made for |
+|---|---|---|---|---|---|
+| <img src="models/weapons/assault-rifle/assault-rifle.png" width="96" alt=""> | [**Assault rifle**](models/weapons/assault-rifle)<br>Suppressed assault rifle with a red dot sight and foregrip. | 0.06 x 0.30 x 0.97 | 22,640 | 7.3 MB | Quiet Ridge |
+| <img src="models/weapons/bullpup-rifle/bullpup-rifle.png" width="96" alt=""> | [**Bullpup rifle**](models/weapons/bullpup-rifle)<br>Compact rifle with the magazine behind the grip and a short suppressor. | 0.20 x 0.34 x 0.98 | 40,550 | 12.1 MB | Quiet Ridge |
+| <img src="models/weapons/chassis-rifle/chassis-rifle.png" width="96" alt=""> | [**Chassis rifle**](models/weapons/chassis-rifle)<br>Modern bolt-action sniper rifle with a folding stock, long scope, suppressor and bipod. | 0.21 x 0.37 x 1.41 | 71,815 | 15.5 MB | Quiet Ridge |
+| <img src="models/weapons/chassis-rifle-compact/chassis-rifle-compact.png" width="96" alt=""> | [**Chassis rifle, compact**](models/weapons/chassis-rifle-compact)<br>Chassis rifle with a small scope, short magazine and short suppressor. | 0.21 x 0.35 x 1.33 | 65,732 | 15.2 MB | Quiet Ridge |
+| <img src="models/weapons/chassis-rifle-night/chassis-rifle-night.png" width="96" alt=""> | [**Chassis rifle, night**](models/weapons/chassis-rifle-night)<br>Chassis rifle with a digital night sight, long magazine and cloth-wrapped suppressor. | 0.21 x 0.37 x 1.41 | 56,590 | 14.3 MB | Quiet Ridge |
+| <img src="models/weapons/classic-rifle/classic-rifle.png" width="96" alt=""> | [**Classic rifle**](models/weapons/classic-rifle)<br>Bolt-action hunting rifle with a walnut stock and field scope. | 0.12 x 0.24 x 1.30 | 34,250 | 10.0 MB | Quiet Ridge |
+| <img src="models/weapons/heavy-rifle/heavy-rifle.png" width="96" alt=""> | [**Heavy rifle**](models/weapons/heavy-rifle)<br>Large long-range rifle with a heavy barrel, carrying handle and muzzle brake. | 0.24 x 0.38 x 1.41 | 61,486 | 14.4 MB | Quiet Ridge |
+| <img src="models/weapons/marksman-rifle/marksman-rifle.png" width="96" alt=""> | [**Marksman rifle**](models/weapons/marksman-rifle)<br>Suppressed semi-automatic rifle with a compact scope and bipod. | 0.21 x 0.34 x 1.29 | 54,216 | 14.3 MB | Quiet Ridge |
+| <img src="models/weapons/pistol-suppressed/pistol-suppressed.png" width="96" alt=""> | [**Suppressed pistol**](models/weapons/pistol-suppressed)<br>Pistol with a suppressor and a separate slide. | 0.03 x 0.16 x 0.39 | 10,132 | 5.8 MB | Quiet Ridge |
+| <img src="models/weapons/rifle-cartridge/rifle-cartridge.png" width="96" alt=""> | [**Rifle cartridge**](models/weapons/rifle-cartridge)<br>Brass rifle cartridge. Case and Bullet are separate parts. | 0.01 x 0.01 x 0.09 | 960 | 0.2 MB | Quiet Ridge |
+| <img src="models/weapons/thumbhole-rifle/thumbhole-rifle.png" width="96" alt=""> | [**Thumbhole rifle**](models/weapons/thumbhole-rifle)<br>Bolt-action sniper rifle with a thumbhole stock, muzzle brake and bipod. | 0.21 x 0.36 x 1.31 | 56,495 | 13.9 MB | Quiet Ridge |
 
 ## wilderness
 

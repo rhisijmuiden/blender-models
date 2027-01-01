@@ -1,0 +1,11 @@
+{
+  "name": "Chassis rifle, compact",
+  "description": "Chassis rifle with a small scope, short magazine and short suppressor.",
+  "tags": [
+    "weapon",
+    "sniper",
+    "bolt-action"
+  ],
+  "project": "Quiet Ridge",
+  "script": "scripts/weapons/build.py"
+}

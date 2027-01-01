@@ -1,0 +1,11 @@
+{
+  "name": "Thumbhole rifle",
+  "description": "Bolt-action sniper rifle with a thumbhole stock, muzzle brake and bipod.",
+  "tags": [
+    "weapon",
+    "sniper",
+    "bolt-action"
+  ],
+  "project": "Quiet Ridge",
+  "script": "scripts/weapons/build.py"
+}

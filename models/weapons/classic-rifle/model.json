@@ -1,0 +1,12 @@
+{
+  "name": "Classic rifle",
+  "description": "Bolt-action hunting rifle with a walnut stock and field scope.",
+  "tags": [
+    "weapon",
+    "sniper",
+    "bolt-action",
+    "hunting"
+  ],
+  "project": "Quiet Ridge",
+  "script": "scripts/weapons/build.py"
+}

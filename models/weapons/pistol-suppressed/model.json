@@ -1,0 +1,10 @@
+{
+  "name": "Suppressed pistol",
+  "description": "Pistol with a suppressor and a separate slide.",
+  "tags": [
+    "weapon",
+    "pistol"
+  ],
+  "project": "Quiet Ridge",
+  "script": "scripts/weapons/build.py"
+}

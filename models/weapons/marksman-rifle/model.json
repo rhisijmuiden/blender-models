@@ -1,0 +1,11 @@
+{
+  "name": "Marksman rifle",
+  "description": "Suppressed semi-automatic rifle with a compact scope and bipod.",
+  "tags": [
+    "weapon",
+    "sniper",
+    "semi-automatic"
+  ],
+  "project": "Quiet Ridge",
+  "script": "scripts/weapons/build.py"
+}

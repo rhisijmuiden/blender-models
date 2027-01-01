@@ -1,0 +1,12 @@
+{
+  "name": "Heavy rifle",
+  "description": "Large long-range rifle with a heavy barrel, carrying handle and muzzle brake.",
+  "tags": [
+    "weapon",
+    "sniper",
+    "bolt-action",
+    "long-range"
+  ],
+  "project": "Quiet Ridge",
+  "script": "scripts/weapons/build.py"
+}

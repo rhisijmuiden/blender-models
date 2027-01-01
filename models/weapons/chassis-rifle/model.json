@@ -1,0 +1,11 @@
+{
+  "name": "Chassis rifle",
+  "description": "Modern bolt-action sniper rifle with a folding stock, long scope, suppressor and bipod.",
+  "tags": [
+    "weapon",
+    "sniper",
+    "bolt-action"
+  ],
+  "project": "Quiet Ridge",
+  "script": "scripts/weapons/build.py"
+}
