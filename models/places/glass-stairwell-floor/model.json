@@ -1,0 +1,13 @@
+{
+  "name": "Glass stairwell, one floor",
+  "description": "Steel and glass tower piece of 3.2 m high with stairs and a lift. Pieces stack.",
+  "tags": [
+    "building",
+    "stairs",
+    "lift",
+    "glass"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/places/stairwell.py",
+  "source_key": "stairwell"
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Line joiner",
+  "description": "Desk box that joins three internet lines into one, with coloured cables.",
+  "tags": [
+    "internet",
+    "network",
+    "router"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/network.py",
+  "source_key": "tool_sdwan",
+  "materials": [
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

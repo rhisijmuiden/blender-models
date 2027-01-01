@@ -1,0 +1,17 @@
+{
+  "name": "Mobile internet modem",
+  "description": "Modem with four aerials, lights and bars that show the signal.",
+  "tags": [
+    "internet",
+    "mobile",
+    "modem"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/network.py",
+  "source_key": "net_mobile",
+  "materials": [
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

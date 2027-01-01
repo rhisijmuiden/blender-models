@@ -116,6 +116,38 @@ _add('office.py', 'radio-studio', [
     ('mobilestudio', 'Mobile radio studio', 'Show trailer with an open hatch and a counter, a radio desk with two microphones, a live lamp, loudspeakers, a telescopic mast and a blank plate for a name.', 'radio event trailer vehicle', (5.5, 2.4), 'mobile-radio-studio', dict(icon='mobilestudio', view=(26, 14), places=['place_host', 'slot_name', 'slot_name_back'], close=(-.28, -.4, 1.75, 2.1, 12, 14))),
 ])
 
+_add('workplace.py', 'furniture', [
+    ('flexdesk', 'Flex desks for four', 'Bench desk for four people with their own laptop: a soft screen in the middle, power and network, two extra screens and four chairs.', 'office furniture desk laptop', (3, 2), 'flex-desks', dict(icon='flexdesk', view=(-26, 30), places=['place_seat%d' % i for i in range(1, 5)], close=(-.3, -.1, .9, 1.2, -18, 32))),
+    ('boardtable', 'Long meeting table with ten chairs', 'Walnut boardroom table on two round feet with ten round chairs, laptops, water, notebooks and a conference phone.', 'office furniture meeting', (5, 3), 'long-meeting-table', dict(icon='boardtable', view=(-26, 30), places=['place_seat%d' % i for i in range(1, 11)], close=(-.3, -.1, .85, 1.5, -18, 30))),
+    ('coffeebar', 'Coffee bar', 'Bar with oak slats, a red espresso machine with two groups, a grinder, cakes under glass and a blackboard with the menu.', 'canteen coffee furniture espresso', (2, 1), 'coffee-bar', dict(icon='coffeebar', view=(24, 16), close=(-.2, 0, 1.2, 1.0, 20, 14))),
+    ('walltv', 'Television on the wall', 'Large television on a wall bracket with a sound bar.', 'television screen wall', (2, 1), 'wall-television', dict(icon='walltv', view=(24, 8), close=(.3, .4, 1.0, .8, 24, 6))),
+    ('lockers', 'Lockers', 'Twelve coloured lockers with number locks; one stands open with a bag in it. A plant and a box on top.', 'office storage lockers', (1, 1), 'lockers', dict(icon='lockers', view=(26, 14), close=(.05, -.1, 1.1, .8, 20, 10))),
+])
+
+# internet, energy, antenna sites and AI
+_add('network.py', 'server-room', [
+    ('kit_aiserver', 'AI server', 'Rack server with eight accelerators behind a lit grille, golden grips and a display.', 'rack server ai', (.5, .8), 'ai-server', _unit('kit_aiserver')),
+    ('net_cable', 'Cable modem', 'Modem that stands on its foot, with five lights, network ports and two cables.', 'internet network modem', (0.5, 0.5), 'cable-modem', dict(icon='net_cable', view=(40, 18))),
+    ('net_neighbour', 'Internet from the neighbours', 'Window sill with a small aerial aimed at the neighbours, a plate of cookies and a note with the password.', 'internet wifi window', (0.8, 0.5), 'neighbour-internet', dict(icon='net_neighbour', view=(28, 16))),
+    ('net_fibre', 'Fibre box', 'Fibre box on a wooden board with yellow fibres in a loop and a small router.', 'internet fibre network', (0.5, 0.5), 'fibre-box', dict(icon='net_fibre', view=(28, 12))),
+    ('net_mobile', 'Mobile internet modem', 'Modem with four aerials, lights and bars that show the signal.', 'internet mobile modem', (0.5, 0.5), 'mobile-internet-modem', dict(icon='net_mobile', view=(34, 26))),
+    ('net_satellite', 'Satellite internet dish', 'Flat satellite dish on a tripod with a cable.', 'internet satellite dish', (1, 1), 'satellite-internet-dish', dict(icon='net_satellite', view=(34, 20))),
+    ('tool_monitoring', 'Monitoring box', 'Small desk box that watches the equipment, with a display, a warning lamp and an aerial.', 'monitoring network display', (0.5, 0.5), 'monitoring-box', dict(icon='tool_monitoring', view=(30, 24))),
+    ('tool_solar', 'Solar panels', 'Two solar panels on a tilted frame with concrete ballast and a converter, for a flat roof.', 'solar energy roof', (2.4, 1.6), 'solar-panels', dict(icon='tool_solar', view=(30, 26))),
+    ('tool_batterypack', 'Battery pack', 'Three stacked batteries with a converter on top, a display and a strip that shows how full they are.', 'battery energy', (1, 1), 'battery-pack', dict(icon='tool_batterypack', view=(30, 14))),
+    ('tool_wifi', 'Wireless access point', 'Round access point with a lit ring, for on a wall.', 'wifi network', (0.5, 0.5), 'wireless-access-point', dict(icon='tool_wifi', view=(34, 14))),
+    ('tool_sdwan', 'Line joiner', 'Desk box that joins three internet lines into one, with coloured cables.', 'internet network router', (0.6, 0.6), 'internet-line-joiner', dict(icon='tool_sdwan', view=(30, 40))),
+    ('mpx_simple', 'Multiplex box', 'Box that makes the signal for an FM transmitter, with a display of the spectrum and a knob.', 'radio transmitter mpx', (0.6, 0.6), 'multiplex-box', dict(icon='mpx_simple', view=(28, 22))),
+    ('mpx_sync', 'Multiplex box with satellite clock', 'The same box with a satellite clock on top, so that all transmitters run exactly alike.', 'radio transmitter mpx clock', (0.6, 0.6), 'multiplex-box-satellite-clock', dict(icon='mpx_sync', view=(28, 20))),
+    ('extra_locationset', 'Receiver for reports on location', 'Orange box with two aerials on a mast, for reports on location. The origin is the middle of the mast.', 'radio receiver mast antenna', (1, 1), 'location-receiver', dict(icon='extra_locationset', view=(34, 10))),
+    ('extra_weather', 'Weather station', 'Weather station on an arm with wind cups, a vane and a white shelter. The origin is the middle of the mast.', 'weather mast', (1, 1.3), 'weather-station', dict(icon='extra_weather', view=(50, 16))),
+    ('extra_webcam', 'Dome camera', 'Camera under a dome on an arm, for on a mast. The origin is the middle of the mast.', 'camera webcam mast', (1, 1), 'dome-camera', dict(icon='extra_webcam', view=(34, -8))),
+])
+
+for _k in ITEMS:
+    if _k.startswith(('mpx_', 'extra_')):
+        ITEMS[_k]['collection'] = 'antennas'
+
 # phase 4: television studio, control room, editing and outside broadcast
 _set = ['place_host', 'place_guest1', 'place_guest2', 'slot_wall'] + [q % i for q, n in (('slot_cam%d', 3), ('place_cam%d', 3), ('slot_light%d', 4), ('slot_mic%d', 3)) for i in range(1, n + 1)]
 _add('tvstudio.py', 'tv-studio', [

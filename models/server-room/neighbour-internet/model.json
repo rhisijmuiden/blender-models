@@ -1,0 +1,18 @@
+{
+  "name": "Internet from the neighbours",
+  "description": "Window sill with a small aerial aimed at the neighbours, a plate of cookies and a note with the password.",
+  "tags": [
+    "internet",
+    "wifi",
+    "window"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/network.py",
+  "source_key": "net_neighbour",
+  "materials": [
+    "Led",
+    "Glass"
+  ],
+  "parts": [],
+  "places": {}
+}

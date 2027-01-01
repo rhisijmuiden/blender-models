@@ -1,0 +1,70 @@
+{
+  "name": "Long meeting table with ten chairs",
+  "description": "Walnut boardroom table on two round feet with ten round chairs, laptops, water, notebooks and a conference phone.",
+  "tags": [
+    "office",
+    "furniture",
+    "meeting"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/workplace.py",
+  "source_key": "boardtable",
+  "materials": [
+    "Screen",
+    "Led",
+    "Glass"
+  ],
+  "parts": [],
+  "places": {
+    "place_seat1": [
+      -1.35,
+      0,
+      0.93
+    ],
+    "place_seat2": [
+      -1.35,
+      0,
+      -0.93
+    ],
+    "place_seat3": [
+      -0.45,
+      0,
+      0.93
+    ],
+    "place_seat4": [
+      -0.45,
+      0,
+      -0.93
+    ],
+    "place_seat5": [
+      0.45,
+      0,
+      0.93
+    ],
+    "place_seat6": [
+      0.45,
+      0,
+      -0.93
+    ],
+    "place_seat7": [
+      1.35,
+      0,
+      0.93
+    ],
+    "place_seat8": [
+      1.35,
+      0,
+      -0.93
+    ],
+    "place_seat9": [
+      -2.2,
+      0,
+      0
+    ],
+    "place_seat10": [
+      2.2,
+      0,
+      0
+    ]
+  }
+}

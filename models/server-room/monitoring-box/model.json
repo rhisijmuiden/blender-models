@@ -1,0 +1,18 @@
+{
+  "name": "Monitoring box",
+  "description": "Small desk box that watches the equipment, with a display, a warning lamp and an aerial.",
+  "tags": [
+    "monitoring",
+    "network",
+    "display"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/network.py",
+  "source_key": "tool_monitoring",
+  "materials": [
+    "Screen",
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Glass stairwell, roof",
+  "description": "The roof on top of the glass stairwell.",
+  "tags": [
+    "building",
+    "stairs",
+    "roof"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/places/stairwell.py",
+  "source_key": "stairwell_top"
+}

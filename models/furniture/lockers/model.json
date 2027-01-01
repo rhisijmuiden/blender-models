@@ -1,0 +1,17 @@
+{
+  "name": "Lockers",
+  "description": "Twelve coloured lockers with number locks; one stands open with a bag in it. A plant and a box on top.",
+  "tags": [
+    "office",
+    "storage",
+    "lockers"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/workplace.py",
+  "source_key": "lockers",
+  "materials": [
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

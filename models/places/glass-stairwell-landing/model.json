@@ -1,0 +1,11 @@
+{
+  "name": "Glass stairwell, open landing",
+  "description": "Low open landing on top of the glass stairwell.",
+  "tags": [
+    "building",
+    "stairs"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/places/stairwell.py",
+  "source_key": "stairwell_low"
+}

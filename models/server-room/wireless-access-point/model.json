@@ -1,0 +1,16 @@
+{
+  "name": "Wireless access point",
+  "description": "Round access point with a lit ring, for on a wall.",
+  "tags": [
+    "wifi",
+    "network"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/network.py",
+  "source_key": "tool_wifi",
+  "materials": [
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

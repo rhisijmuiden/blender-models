@@ -1,0 +1,17 @@
+{
+  "name": "Fibre box",
+  "description": "Fibre box on a wooden board with yellow fibres in a loop and a small router.",
+  "tags": [
+    "internet",
+    "fibre",
+    "network"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/network.py",
+  "source_key": "net_fibre",
+  "materials": [
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

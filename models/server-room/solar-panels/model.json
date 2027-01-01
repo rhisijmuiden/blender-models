@@ -1,0 +1,17 @@
+{
+  "name": "Solar panels",
+  "description": "Two solar panels on a tilted frame with concrete ballast and a converter, for a flat roof.",
+  "tags": [
+    "solar",
+    "energy",
+    "roof"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/network.py",
+  "source_key": "tool_solar",
+  "materials": [
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

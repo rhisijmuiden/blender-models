@@ -1,0 +1,12 @@
+{
+  "name": "Radio mast",
+  "description": "Tall tapering lattice mast in red and white with two platforms and a cabinet at its foot.",
+  "tags": [
+    "radio",
+    "mast",
+    "antenna"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/places/places.py",
+  "source_key": "radio_mast"
+}

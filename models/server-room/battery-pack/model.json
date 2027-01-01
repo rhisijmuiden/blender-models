@@ -1,0 +1,17 @@
+{
+  "name": "Battery pack",
+  "description": "Three stacked batteries with a converter on top, a display and a strip that shows how full they are.",
+  "tags": [
+    "battery",
+    "energy"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/network.py",
+  "source_key": "tool_batterypack",
+  "materials": [
+    "Screen",
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

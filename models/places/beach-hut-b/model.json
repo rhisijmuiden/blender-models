@@ -1,0 +1,11 @@
+{
+  "name": "Beach hut B",
+  "description": "Wooden beach hut with a small veranda, second colour.",
+  "tags": [
+    "beach",
+    "building"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/places/places.py",
+  "source_key": "beach_hut_b"
+}

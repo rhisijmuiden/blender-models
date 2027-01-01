@@ -1,0 +1,21 @@
+{
+  "name": "Coffee bar",
+  "description": "Bar with oak slats, a red espresso machine with two groups, a grinder, cakes under glass and a blackboard with the menu.",
+  "tags": [
+    "canteen",
+    "coffee",
+    "furniture",
+    "espresso"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/workplace.py",
+  "source_key": "coffeebar",
+  "materials": [
+    "Screen",
+    "Led",
+    "Glow",
+    "Glass"
+  ],
+  "parts": [],
+  "places": {}
+}

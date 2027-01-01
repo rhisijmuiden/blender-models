@@ -1,0 +1,17 @@
+{
+  "name": "Cable modem",
+  "description": "Modem that stands on its foot, with five lights, network ports and two cables.",
+  "tags": [
+    "internet",
+    "network",
+    "modem"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/network.py",
+  "source_key": "net_cable",
+  "materials": [
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

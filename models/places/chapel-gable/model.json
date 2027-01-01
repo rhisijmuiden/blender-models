@@ -1,0 +1,12 @@
+{
+  "name": "Chapel gable",
+  "description": "Brick front of a chapel with pointed windows, for against the end of a building.",
+  "tags": [
+    "building",
+    "church",
+    "facade"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/places/places.py",
+  "source_key": "chapel_gable"
+}

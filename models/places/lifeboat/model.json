@@ -1,0 +1,13 @@
+{
+  "name": "Lifeboat",
+  "description": "Orange inflatable rescue boat with two engines, on its trailer.",
+  "tags": [
+    "boat",
+    "rescue",
+    "sea",
+    "trailer"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/places/places.py",
+  "source_key": "lifeboat"
+}

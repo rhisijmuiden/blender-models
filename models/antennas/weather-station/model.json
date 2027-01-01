@@ -1,0 +1,14 @@
+{
+  "name": "Weather station",
+  "description": "Weather station on an arm with wind cups, a vane and a white shelter. The origin is the middle of the mast.",
+  "tags": [
+    "weather",
+    "mast"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/network.py",
+  "source_key": "extra_weather",
+  "materials": [],
+  "parts": [],
+  "places": {}
+}

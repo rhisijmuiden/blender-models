@@ -1,0 +1,18 @@
+{
+  "name": "Dome camera",
+  "description": "Camera under a dome on an arm, for on a mast. The origin is the middle of the mast.",
+  "tags": [
+    "camera",
+    "webcam",
+    "mast"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/network.py",
+  "source_key": "extra_webcam",
+  "materials": [
+    "Led",
+    "Glass"
+  ],
+  "parts": [],
+  "places": {}
+}

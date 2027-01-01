@@ -1,0 +1,18 @@
+{
+  "name": "Multiplex box",
+  "description": "Box that makes the signal for an FM transmitter, with a display of the spectrum and a knob.",
+  "tags": [
+    "radio",
+    "transmitter",
+    "mpx"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/network.py",
+  "source_key": "mpx_simple",
+  "materials": [
+    "Screen",
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

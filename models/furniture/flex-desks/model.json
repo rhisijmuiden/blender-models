@@ -1,0 +1,42 @@
+{
+  "name": "Flex desks for four",
+  "description": "Bench desk for four people with their own laptop: a soft screen in the middle, power and network, two extra screens and four chairs.",
+  "tags": [
+    "office",
+    "furniture",
+    "desk",
+    "laptop"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/workplace.py",
+  "source_key": "flexdesk",
+  "materials": [
+    "Screen",
+    "Led",
+    "Glow",
+    "Glass"
+  ],
+  "parts": [],
+  "places": {
+    "place_seat1": [
+      -0.68,
+      0,
+      0.66
+    ],
+    "place_seat2": [
+      0.66,
+      0,
+      0.66
+    ],
+    "place_seat3": [
+      -0.66,
+      0,
+      -0.66
+    ],
+    "place_seat4": [
+      0.68,
+      0,
+      -0.66
+    ]
+  }
+}

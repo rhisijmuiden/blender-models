@@ -1,0 +1,17 @@
+{
+  "name": "Satellite internet dish",
+  "description": "Flat satellite dish on a tripod with a cable.",
+  "tags": [
+    "internet",
+    "satellite",
+    "dish"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/network.py",
+  "source_key": "net_satellite",
+  "materials": [
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

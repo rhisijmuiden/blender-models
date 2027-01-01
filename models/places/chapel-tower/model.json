@@ -1,0 +1,12 @@
+{
+  "name": "Chapel tower",
+  "description": "Small brick tower with stepped corners, a pointed door, clocks and a slate roof with room for a mast.",
+  "tags": [
+    "building",
+    "church",
+    "tower"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/places/places.py",
+  "source_key": "chapel_tower"
+}

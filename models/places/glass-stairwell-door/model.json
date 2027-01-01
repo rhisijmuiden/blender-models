@@ -1,0 +1,14 @@
+{
+  "name": "Glass stairwell, ground floor",
+  "description": "The stairwell piece with a street door.",
+  "tags": [
+    "building",
+    "stairs",
+    "lift",
+    "glass",
+    "door"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/places/stairwell.py",
+  "source_key": "stairwell_door"
+}

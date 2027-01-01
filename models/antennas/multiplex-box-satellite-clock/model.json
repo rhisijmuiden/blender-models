@@ -1,0 +1,19 @@
+{
+  "name": "Multiplex box with satellite clock",
+  "description": "The same box with a satellite clock on top, so that all transmitters run exactly alike.",
+  "tags": [
+    "radio",
+    "transmitter",
+    "mpx",
+    "clock"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/network.py",
+  "source_key": "mpx_sync",
+  "materials": [
+    "Screen",
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}
