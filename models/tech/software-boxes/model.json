@@ -1,0 +1,15 @@
+{
+  "name": "Software boxes",
+  "description": "Three boxes of software on a small stand: radio, television and an app.",
+  "tags": [
+    "software",
+    "shop",
+    "boxes"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/software.py",
+  "source_key": "soft_shop",
+  "materials": [],
+  "parts": [],
+  "places": {}
+}

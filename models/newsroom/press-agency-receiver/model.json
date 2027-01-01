@@ -1,0 +1,19 @@
+{
+  "name": "Press agency receiver",
+  "description": "Desk box with headlines on a display and a roll of paper that runs out at the front.",
+  "tags": [
+    "news",
+    "printer",
+    "press",
+    "agency"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/newsgear.py",
+  "source_key": "news_agency",
+  "materials": [
+    "Screen",
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

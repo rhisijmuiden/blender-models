@@ -144,6 +144,20 @@ _add('network.py', 'server-room', [
     ('extra_webcam', 'Dome camera', 'Camera under a dome on an arm, for on a mast. The origin is the middle of the mast.', 'camera webcam mast', (1, 1), 'dome-camera', dict(icon='extra_webcam', view=(34, -8))),
 ])
 
+_add('newsgear.py', 'newsroom', [
+    ('news_tipline', 'Red telephone', 'Heavy red telephone with a dial, a coiled cord and a lamp that is lit when somebody calls.', 'telephone phone news retro', (0.5, 0.5), 'red-telephone', dict(icon='news_tipline', view=(28, 26))),
+    ('news_agency', 'Press agency receiver', 'Desk box with headlines on a display and a roll of paper that runs out at the front.', 'news printer press agency', (0.6, 0.7), 'press-agency-receiver', dict(icon='news_agency', view=(30, 26))),
+    ('news_phonekit', 'Phone kit for reporters', 'Phone in a grip with two handles, a microphone with a foam cap, a lamp and a small tripod.', 'phone reporter microphone news', (0.5, 0.5), 'phone-reporting-kit', dict(icon='news_phonekit', view=(26, 12))),
+    ('news_correspondent', 'Press card and notebook', 'Press card on a ribbon, on a notebook with a pen.', 'press card notebook news', (0.5, 0.5), 'press-card-and-notebook', dict(icon='news_correspondent', view=(18, 52))),
+    ('news_election', 'Results board', 'Large screen with bars on a stand, with a ballot box and a red pencil in front.', 'elections news screen ballot', (1.6, 1.2), 'election-results-board', dict(icon='news_election', view=(28, 12))),
+])
+_add('software.py', 'tech', [
+    ('devdesk', 'Desk for two developers', 'Long adjustable desk with four screens full of code, two lit computers, a whiteboard with cards, two chairs and a rubber duck.', 'office desk computer developer code', (2, 2), 'developer-desk', dict(icon='devdesk', view=(28, 24), places=['place_seat1', 'place_seat2'])),
+    ('soft_shop', 'Software boxes', 'Three boxes of software on a small stand: radio, television and an app.', 'software shop boxes', (0.7, 0.5), 'software-boxes', dict(icon='soft_shop', view=(22, 16))),
+    ('tool_offsite', 'Backup case', 'Yellow case with disks in foam, a handle and a padlock.', 'backup disk case security', (0.5, 0.6), 'backup-case', dict(icon='tool_offsite', view=(28, 34))),
+    ('tool_smartcooling', 'Smart thermostat', 'Round thermostat with a lit ring on a stand, and two wireless sensors.', 'thermostat cooling sensor', (0.5, 0.5), 'smart-thermostat', dict(icon='tool_smartcooling', view=(24, 16))),
+])
+
 for _k in ITEMS:
     if _k.startswith(('mpx_', 'extra_')):
         ITEMS[_k]['collection'] = 'antennas'

@@ -1,0 +1,19 @@
+{
+  "name": "Phone kit for reporters",
+  "description": "Phone in a grip with two handles, a microphone with a foam cap, a lamp and a small tripod.",
+  "tags": [
+    "phone",
+    "reporter",
+    "microphone",
+    "news"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/newsgear.py",
+  "source_key": "news_phonekit",
+  "materials": [
+    "Screen",
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

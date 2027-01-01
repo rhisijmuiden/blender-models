@@ -1,0 +1,31 @@
+{
+  "name": "Desk for two developers",
+  "description": "Long adjustable desk with four screens full of code, two lit computers, a whiteboard with cards, two chairs and a rubber duck.",
+  "tags": [
+    "office",
+    "desk",
+    "computer",
+    "developer",
+    "code"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/software.py",
+  "source_key": "devdesk",
+  "materials": [
+    "Screen",
+    "Led"
+  ],
+  "parts": [],
+  "places": {
+    "place_seat1": [
+      -0.47,
+      0,
+      0.68
+    ],
+    "place_seat2": [
+      0.47,
+      0,
+      0.68
+    ]
+  }
+}

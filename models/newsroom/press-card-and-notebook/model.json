@@ -1,0 +1,16 @@
+{
+  "name": "Press card and notebook",
+  "description": "Press card on a ribbon, on a notebook with a pen.",
+  "tags": [
+    "press",
+    "card",
+    "notebook",
+    "news"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/newsgear.py",
+  "source_key": "news_correspondent",
+  "materials": [],
+  "parts": [],
+  "places": {}
+}

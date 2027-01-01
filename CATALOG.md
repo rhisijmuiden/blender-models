@@ -1,6 +1,6 @@
 # Catalogue
 
-188 models. Written by `tools/check.py`, do not edit by hand. Size is width x height x depth in metres.
+197 models. Written by `tools/check.py`, do not edit by hand. Size is width x height x depth in metres.
 
 ## antennas
 
@@ -57,11 +57,16 @@
 
 | | Model | Size | Triangles | File | Made for |
 |---|---|---|---|---|---|
+| <img src="models/newsroom/election-results-board/election-results-board.png" width="96" alt=""> | [**Results board**](models/newsroom/election-results-board)<br>Large screen with bars on a stand, with a ballot box and a red pencil in front. | 1.42 x 1.64 x 0.96 | 1,886 | 0.8 MB | Airwave Architect |
 | <img src="models/newsroom/interview-booth/interview-booth.png" width="96" alt=""> | [**Interview booth**](models/newsroom/interview-booth)<br>Soundproof booth for one person with a glass door, a bench, a microphone and a lamp. The roof has a glass middle. | 0.99 x 2.16 x 0.99 | 15,656 | 1.5 MB | Airwave Architect |
 | <img src="models/newsroom/news-caption-machine/news-caption-machine.png" width="96" alt=""> | [**Caption machine**](models/newsroom/news-caption-machine)<br>Wheeled machine for news captions: a wide screen with a news bar, caption keys, a jog wheel and two small displays. | 0.94 x 1.56 x 0.92 | 12,632 | 1.3 MB | Airwave Architect |
 | <img src="models/newsroom/news-wall/news-wall.png" width="96" alt=""> | [**News wall**](models/newsroom/news-wall)<br>Six screens on a slim wheeled frame, with three world clocks above and a running news strip below. | 1.90 x 2.16 x 0.84 | 13,202 | 1.6 MB | Airwave Architect |
 | <img src="models/newsroom/newsroom-island/newsroom-island.png" width="96" alt=""> | [**Newsroom island**](models/newsroom/newsroom-island)<br>Desk for two reporters who face each other, with two screens each, phones, lamps, papers and chairs. | 1.90 x 1.27 x 2.00 | 26,184 | 2.8 MB | Airwave Architect |
+| <img src="models/newsroom/phone-reporting-kit/phone-reporting-kit.png" width="96" alt=""> | [**Phone kit for reporters**](models/newsroom/phone-reporting-kit)<br>Phone in a grip with two handles, a microphone with a foam cap, a lamp and a small tripod. | 0.31 x 0.31 x 0.18 | 3,680 | 0.5 MB | Airwave Architect |
 | <img src="models/newsroom/planning-board/planning-board.png" width="96" alt=""> | [**Planning board**](models/newsroom/planning-board)<br>Wheeled whiteboard with a week plan drawn by hand, sticky notes, magnets and photos. | 1.85 x 1.86 x 0.67 | 6,504 | 0.9 MB | Airwave Architect |
+| <img src="models/newsroom/press-agency-receiver/press-agency-receiver.png" width="96" alt=""> | [**Press agency receiver**](models/newsroom/press-agency-receiver)<br>Desk box with headlines on a display and a roll of paper that runs out at the front. | 0.44 x 0.20 x 0.45 | 2,058 | 0.3 MB | Airwave Architect |
+| <img src="models/newsroom/press-card-and-notebook/press-card-and-notebook.png" width="96" alt=""> | [**Press card and notebook**](models/newsroom/press-card-and-notebook)<br>Press card on a ribbon, on a notebook with a pen. | 0.24 x 0.03 x 0.30 | 2,842 | 0.4 MB | Airwave Architect |
+| <img src="models/newsroom/red-telephone/red-telephone.png" width="96" alt=""> | [**Red telephone**](models/newsroom/red-telephone)<br>Heavy red telephone with a dial, a coiled cord and a lamp that is lit when somebody calls. | 0.31 x 0.17 x 0.21 | 6,424 | 0.4 MB | Airwave Architect |
 
 ## people
 
@@ -155,6 +160,15 @@
 | <img src="models/server-room/solar-panels/solar-panels.png" width="96" alt=""> | [**Solar panels**](models/server-room/solar-panels)<br>Two solar panels on a tilted frame with concrete ballast and a converter, for a flat roof. | 2.16 x 0.61 x 1.34 | 4,260 | 0.6 MB | Airwave Architect |
 | <img src="models/server-room/tower-computer/tower-computer.png" width="96" alt=""> | [**Tower computer**](models/server-room/tower-computer)<br>Tower computer with a mesh front, lit fans and a glass side. | 0.20 x 0.46 x 0.47 | 5,240 | 0.5 MB | Airwave Architect |
 | <img src="models/server-room/wireless-access-point/wireless-access-point.png" width="96" alt=""> | [**Wireless access point**](models/server-room/wireless-access-point)<br>Round access point with a lit ring, for on a wall. | 0.22 x 0.22 x 0.05 | 2,000 | 0.1 MB | Airwave Architect |
+
+## tech
+
+| | Model | Size | Triangles | File | Made for |
+|---|---|---|---|---|---|
+| <img src="models/tech/backup-case/backup-case.png" width="96" alt=""> | [**Backup case**](models/tech/backup-case)<br>Yellow case with disks in foam, a handle and a padlock. | 0.40 x 0.38 x 0.46 | 2,968 | 0.5 MB | Airwave Architect |
+| <img src="models/tech/developer-desk/developer-desk.png" width="96" alt=""> | [**Desk for two developers**](models/tech/developer-desk)<br>Long adjustable desk with four screens full of code, two lit computers, a whiteboard with cards, two chairs and a rubber duck. | 1.96 x 1.77 x 1.89 | 25,376 | 2.6 MB | Airwave Architect |
+| <img src="models/tech/smart-thermostat/smart-thermostat.png" width="96" alt=""> | [**Smart thermostat**](models/tech/smart-thermostat)<br>Round thermostat with a lit ring on a stand, and two wireless sensors. | 0.32 x 0.16 x 0.10 | 2,650 | 0.3 MB | Airwave Architect |
+| <img src="models/tech/software-boxes/software-boxes.png" width="96" alt=""> | [**Software boxes**](models/tech/software-boxes)<br>Three boxes of software on a small stand: radio, television and an app. | 0.62 x 0.31 x 0.34 | 546 | 0.6 MB | Airwave Architect |
 
 ## trucks
 
