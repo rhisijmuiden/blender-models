@@ -1,0 +1,14 @@
+{
+  "name": "Cooling tower",
+  "description": "Evaporative cooling tower with louvres, fan stack, railing, caged ladder and an access door.",
+  "tags": [
+    "cooling",
+    "outdoor"
+  ],
+  "project": "Datacenter Architect",
+  "script": "scripts/server-room/machines.py",
+  "source_key": "cooling_tower",
+  "parts": [
+    "Fan"
+  ]
+}

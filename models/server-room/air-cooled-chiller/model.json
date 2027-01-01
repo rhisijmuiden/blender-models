@@ -1,0 +1,19 @@
+{
+  "name": "Air-cooled chiller",
+  "description": "Outdoor chiller with V-shaped coils, roof fans, copper refrigerant lines with filter driers and chilled-water connections.",
+  "tags": [
+    "cooling",
+    "outdoor"
+  ],
+  "project": "Datacenter Architect",
+  "script": "scripts/server-room/machines.py",
+  "source_key": "chiller",
+  "parts": [
+    "Fan",
+    "Fan.001",
+    "Fan.002",
+    "Fan.003",
+    "Fan.004",
+    "Fan.005"
+  ]
+}

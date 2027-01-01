@@ -1,0 +1,12 @@
+{
+  "name": "Lead-acid battery rack",
+  "description": "Open rack with numbered lead-acid battery blocks, links and a leak rope.",
+  "tags": [
+    "power",
+    "battery"
+  ],
+  "project": "Datacenter Architect",
+  "script": "scripts/server-room/machines.py",
+  "source_key": "battery",
+  "parts": []
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Modular UPS",
+  "description": "Uninterruptible power supply with a touch screen and hot-swap power modules.",
+  "tags": [
+    "power",
+    "ups"
+  ],
+  "project": "Datacenter Architect",
+  "script": "scripts/server-room/machines.py",
+  "source_key": "ups",
+  "parts": []
+}

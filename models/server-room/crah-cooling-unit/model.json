@@ -1,0 +1,12 @@
+{
+  "name": "CRAH cooling unit",
+  "description": "Computer room air handler with filter doors, touch screen, main switch and a pressure gauge over the filters.",
+  "tags": [
+    "cooling",
+    "indoor"
+  ],
+  "project": "Datacenter Architect",
+  "script": "scripts/server-room/machines.py",
+  "source_key": "crah",
+  "parts": []
+}

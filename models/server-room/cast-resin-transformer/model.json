@@ -1,0 +1,12 @@
+{
+  "name": "Cast-resin transformer",
+  "description": "Dry transformer with three resin coils in a mesh enclosure.",
+  "tags": [
+    "power",
+    "high voltage"
+  ],
+  "project": "Datacenter Architect",
+  "script": "scripts/server-room/machines.py",
+  "source_key": "transformer",
+  "parts": []
+}

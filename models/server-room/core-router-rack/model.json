@@ -1,0 +1,13 @@
+{
+  "name": "Core router rack",
+  "description": "Cabinet with a chassis router, line cards, transceivers with pull tabs and fibre patching.",
+  "tags": [
+    "network",
+    "fibre",
+    "rack"
+  ],
+  "project": "Datacenter Architect",
+  "script": "scripts/server-room/machines.py",
+  "source_key": "core_router",
+  "parts": []
+}

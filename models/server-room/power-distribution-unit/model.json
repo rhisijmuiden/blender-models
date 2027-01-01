@@ -1,0 +1,11 @@
+{
+  "name": "Power distribution unit",
+  "description": "Floor-standing PDU with a meter and four rows of numbered circuit breakers.",
+  "tags": [
+    "power"
+  ],
+  "project": "Datacenter Architect",
+  "script": "scripts/server-room/machines.py",
+  "source_key": "pdu",
+  "parts": []
+}

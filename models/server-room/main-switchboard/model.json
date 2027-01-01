@@ -1,0 +1,11 @@
+{
+  "name": "Main switchboard",
+  "description": "Low-voltage switchboard with a main breaker, feeder breakers, meters, a mimic diagram and a lockout padlock.",
+  "tags": [
+    "power"
+  ],
+  "project": "Datacenter Architect",
+  "script": "scripts/server-room/machines.py",
+  "source_key": "switchgear",
+  "parts": []
+}

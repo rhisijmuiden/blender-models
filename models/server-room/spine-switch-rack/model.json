@@ -1,0 +1,13 @@
+{
+  "name": "Spine switch rack",
+  "description": "Cabinet with spine switches, transceivers and coloured fibre patching.",
+  "tags": [
+    "network",
+    "fibre",
+    "rack"
+  ],
+  "project": "Datacenter Architect",
+  "script": "scripts/server-room/machines.py",
+  "source_key": "spine",
+  "parts": []
+}

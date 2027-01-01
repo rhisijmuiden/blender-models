@@ -1,0 +1,13 @@
+{
+  "name": "Coolant distribution unit",
+  "description": "CDU for liquid-cooled racks with pump doors, gauges and primary and secondary pipe stubs.",
+  "tags": [
+    "cooling",
+    "liquid",
+    "indoor"
+  ],
+  "project": "Datacenter Architect",
+  "script": "scripts/server-room/machines.py",
+  "source_key": "cdu",
+  "parts": []
+}

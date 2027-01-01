@@ -1,0 +1,12 @@
+{
+  "name": "Lithium-ion battery rack",
+  "description": "Cabinet with twelve numbered lithium-ion modules, status lights and daisy-chained power cables.",
+  "tags": [
+    "power",
+    "battery"
+  ],
+  "project": "Datacenter Architect",
+  "script": "scripts/server-room/machines.py",
+  "source_key": "battery_li",
+  "parts": []
+}

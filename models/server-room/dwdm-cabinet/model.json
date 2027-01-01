@@ -1,0 +1,13 @@
+{
+  "name": "DWDM cabinet",
+  "description": "Long-distance fibre cabinet with transponder cards, multiplexers, amplifiers and rectifiers.",
+  "tags": [
+    "network",
+    "fibre",
+    "rack"
+  ],
+  "project": "Datacenter Architect",
+  "script": "scripts/server-room/machines.py",
+  "source_key": "dwdm",
+  "parts": []
+}

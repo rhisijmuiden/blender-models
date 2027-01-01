@@ -1,0 +1,13 @@
+{
+  "name": "Optical distribution frame",
+  "description": "Cabinet with fibre patch panels, coloured adapters and labelled trays.",
+  "tags": [
+    "network",
+    "fibre",
+    "rack"
+  ],
+  "project": "Datacenter Architect",
+  "script": "scripts/server-room/machines.py",
+  "source_key": "odf",
+  "parts": []
+}
