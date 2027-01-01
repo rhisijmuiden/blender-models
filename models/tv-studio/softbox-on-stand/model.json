@@ -1,0 +1,18 @@
+{
+  "name": "Softbox on a stand",
+  "description": "Soft light with a grid on a stand with a sand bag.",
+  "tags": [
+    "television",
+    "light",
+    "studio"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/tvstudio.py",
+  "source_key": "tvlight_1",
+  "materials": [
+    "Led",
+    "Glow"
+  ],
+  "parts": [],
+  "places": {}
+}

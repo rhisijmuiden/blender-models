@@ -1,6 +1,6 @@
 # Catalogue
 
-124 models. Written by `tools/check.py`, do not edit by hand. Size is width x height x depth in metres.
+156 models. Written by `tools/check.py`, do not edit by hand. Size is width x height x depth in metres.
 
 ## antennas
 
@@ -130,6 +130,53 @@
 | <img src="models/trucks/lorry-tractor/lorry-tractor.png" width="96" alt=""> | [**Lorry tractor**](models/trucks/lorry-tractor)<br>European 4x2 tractor unit with a high-roof sleeper cab, interior, fifth wheel and side skirts. Neutral white paint in the material "paint". | 3.13 x 4.25 x 6.15 | 58,651 | 1.9 MB | Logistics Architect |
 | <img src="models/trucks/lorry-trailer-box/lorry-trailer-box.png" width="96" alt=""> | [**Box trailer**](models/trucks/lorry-trailer-box)<br>Semi-trailer of 13.6 m with a closed box, three axles and landing legs. Neutral white; the body is the material "white". | 2.69 x 4.00 x 13.77 | 41,186 | 1.3 MB | Logistics Architect |
 | <img src="models/trucks/lorry-trailer-curtain/lorry-trailer-curtain.png" width="96" alt=""> | [**Curtain trailer**](models/trucks/lorry-trailer-curtain)<br>Semi-trailer of 13.6 m with side curtains, three axles and landing legs. Neutral white paint in the material "paint". | 2.67 x 4.00 x 13.69 | 42,234 | 1.3 MB | Logistics Architect |
+
+## tv-control-room
+
+| | Model | Size | Triangles | File | Made for |
+|---|---|---|---|---|---|
+| <img src="models/tv-control-room/archive-storage/archive-storage.png" width="96" alt=""> | [**Archive storage**](models/tv-control-room/archive-storage)<br>Rack storage with 28 drive bays and a display that shows how full it is. | 0.48 x 0.13 x 0.43 | 5,352 | 0.5 MB | Airwave Architect |
+| <img src="models/tv-control-room/channel-encoder/channel-encoder.png" width="96" alt=""> | [**Channel encoder**](models/tv-control-room/channel-encoder)<br>Rack unit that packs the television channel, with a programme picture, a spectrum and a jog wheel. | 0.48 x 0.13 x 0.43 | 3,958 | 0.4 MB | Airwave Architect |
+| <img src="models/tv-control-room/control-room-desk/control-room-desk.png" width="96" alt=""> | [**Control room desk**](models/tv-control-room/control-room-desk)<br>Long desk for two with a bridge for screens, clocks, speakers and two chairs. Places for a video mixer, intercom, titles keyboard and lighting desk. | 2.93 x 1.17 x 1.68 | 19,375 | 2.0 MB | Airwave Architect |
+| <img src="models/tv-control-room/intercom-panel/intercom-panel.png" width="96" alt=""> | [**Intercom panel**](models/tv-control-room/intercom-panel)<br>Intercom panel with talk buttons, a loudspeaker and a microphone on a bent neck. | 0.25 x 0.29 x 0.22 | 2,178 | 0.3 MB | Airwave Architect |
+| <img src="models/tv-control-room/lighting-desk/lighting-desk.png" width="96" alt=""> | [**Lighting desk**](models/tv-control-room/lighting-desk)<br>Lighting desk with twelve faders, colour knobs, a display and a small lamp. | 0.60 x 0.24 x 0.37 | 4,798 | 1.0 MB | Airwave Architect |
+| <img src="models/tv-control-room/monitor-wall/monitor-wall.png" width="96" alt=""> | [**Monitor wall**](models/tv-control-room/monitor-wall)<br>Free standing wall with programme and preview, twelve sources, a clock and a level meter. | 2.79 x 2.23 x 0.92 | 13,428 | 1.3 MB | Airwave Architect |
+| <img src="models/tv-control-room/production-video-mixer/production-video-mixer.png" width="96" alt=""> | [**Production video mixer**](models/tv-control-room/production-video-mixer)<br>Large video mixer with three banks of lit buttons, levers, a joystick and two displays. | 0.92 x 0.14 x 0.46 | 10,326 | 1.1 MB | Airwave Architect |
+| <img src="models/tv-control-room/small-video-mixer/small-video-mixer.png" width="96" alt=""> | [**Small video mixer**](models/tv-control-room/small-video-mixer)<br>Desktop video mixer with eight sources, two rows of buttons and a lever. | 0.50 x 0.10 x 0.29 | 4,506 | 0.5 MB | Airwave Architect |
+| <img src="models/tv-control-room/titles-keyboard/titles-keyboard.png" width="96" alt=""> | [**Titles keyboard**](models/tv-control-room/titles-keyboard)<br>Keyboard with lit keys and a small screen that shows the title over the picture. | 0.44 x 0.26 x 0.34 | 3,676 | 0.5 MB | Airwave Architect |
+| <img src="models/tv-control-room/video-editing-desk/video-editing-desk.png" width="96" alt=""> | [**Video editing desk**](models/tv-control-room/video-editing-desk)<br>Desk with three screens, two speakers, a keyboard with coloured keys, a jog wheel and a chair. | 1.89 x 1.27 x 1.58 | 15,944 | 2.5 MB | Airwave Architect |
+| <img src="models/tv-control-room/video-equipment-rack/video-equipment-rack.png" width="96" alt=""> | [**Video rack**](models/tv-control-room/video-equipment-rack)<br>Light grey rack with glass sides, a small monitor and a coax patch field. Eight places for rack units. | 0.66 x 2.01 x 0.82 | 19,436 | 1.3 MB | Airwave Architect |
+| <img src="models/tv-control-room/video-playout/video-playout.png" width="96" alt=""> | [**Automatic playout**](models/tv-control-room/video-playout)<br>Rack unit that plays clips from a list, with transport keys and eight drives. | 0.48 x 0.13 x 0.43 | 3,582 | 0.4 MB | Airwave Architect |
+| <img src="models/tv-control-room/video-router/video-router.png" width="96" alt=""> | [**Video router**](models/tv-control-room/video-router)<br>Rack unit that connects every picture to every screen: four rows of buttons round a display. | 0.48 x 0.13 x 0.43 | 7,402 | 0.7 MB | Airwave Architect |
+
+## tv-outside-broadcast
+
+| | Model | Size | Triangles | File | Made for |
+|---|---|---|---|---|---|
+| <img src="models/tv-outside-broadcast/mobile-network-sender/mobile-network-sender.png" width="96" alt=""> | [**Mobile network sender**](models/tv-outside-broadcast/mobile-network-sender)<br>Box with four flat antennas on a short mast that sends a picture over mobile networks. | 0.31 x 0.57 x 0.31 | 4,084 | 0.4 MB | Airwave Architect |
+| <img src="models/tv-outside-broadcast/outside-broadcast-van/outside-broadcast-van.png" width="96" alt=""> | [**Outside broadcast van**](models/tv-outside-broadcast/outside-broadcast-van)<br>Van for outside broadcasts with stripes, a closed awning, a ladder and a roof rack. Places for a dish and antennas on the roof. | 2.10 x 2.68 x 6.01 | 39,282 | 2.0 MB | Airwave Architect |
+| <img src="models/tv-outside-broadcast/vehicle-satellite-dish/vehicle-satellite-dish.png" width="96" alt=""> | [**Satellite dish for the van**](models/tv-outside-broadcast/vehicle-satellite-dish)<br>Dish on a turntable with a light ring, tilted to the sky. | 1.14 x 1.09 x 0.74 | 7,964 | 0.5 MB | Airwave Architect |
+
+## tv-studio
+
+| | Model | Size | Triangles | File | Made for |
+|---|---|---|---|---|---|
+| <img src="models/tv-studio/camera-equipment-shelf/camera-equipment-shelf.png" width="96" alt=""> | [**Camera shelf**](models/tv-studio/camera-equipment-shelf)<br>Open shelf with cameras, lenses, a battery charger, bags, tripods and cases. | 1.89 x 2.03 x 0.57 | 40,924 | 2.9 MB | Airwave Architect |
+| <img src="models/tv-studio/folding-canvas-chair/folding-canvas-chair.png" width="96" alt=""> | [**Folding canvas chair**](models/tv-studio/folding-canvas-chair)<br>Folding chair of beech with violet canvas. | 0.62 x 0.95 x 0.48 | 3,264 | 0.8 MB | Airwave Architect |
+| <img src="models/tv-studio/gooseneck-table-microphone/gooseneck-table-microphone.png" width="96" alt=""> | [**Table microphone**](models/tv-studio/gooseneck-table-microphone)<br>Small microphone on a bent neck with a live ring. | 0.10 x 0.25 x 0.18 | 2,952 | 0.2 MB | Airwave Architect |
+| <img src="models/tv-studio/interview-set/interview-set.png" width="96" alt=""> | [**Interview set**](models/tv-studio/interview-set)<br>Television set with three arm chairs round a low table, a rug, a plant, a lamp and towers of wooden slats. | 4.96 x 2.39 x 3.96 | 22,437 | 2.9 MB | Airwave Architect |
+| <img src="models/tv-studio/light-panel-on-stand/light-panel-on-stand.png" width="96" alt=""> | [**Light panel on a stand**](models/tv-studio/light-panel-on-stand)<br>Flat light panel with four barn doors on a stand. | 0.70 x 2.45 x 0.61 | 5,200 | 0.6 MB | Airwave Architect |
+| <img src="models/tv-studio/lit-studio-set/lit-studio-set.png" width="96" alt=""> | [**Lit studio set**](models/tv-studio/lit-studio-set)<br>Television set with a curved desk with a display, a stage with two lit steps and columns of light. | 4.96 x 2.41 x 3.96 | 16,114 | 1.7 MB | Airwave Architect |
+| <img src="models/tv-studio/make-up-table/make-up-table.png" width="96" alt=""> | [**Make-up table**](models/tv-studio/make-up-table)<br>Make-up table with a mirror with bulbs, brushes, a wig, a hair dryer and a stool. | 1.86 x 1.65 x 0.91 | 13,912 | 1.6 MB | Airwave Architect |
+| <img src="models/tv-studio/news-set/news-set.png" width="96" alt=""> | [**News set**](models/tv-studio/news-set)<br>Television set with a news desk on a low stage, two towers and a monitor on the floor. Places for a host, two guests, three cameras, four lights, microphones and a backdrop. | 4.96 x 2.39 x 3.96 | 10,166 | 1.6 MB | Airwave Architect |
+| <img src="models/tv-studio/printed-skyline-backdrop/printed-skyline-backdrop.png" width="96" alt=""> | [**Printed backdrop**](models/tv-studio/printed-skyline-backdrop)<br>Printed cloth in an aluminium frame: the region at dusk with a mast, chimneys, a canal and old roofs. | 3.60 x 2.40 x 0.30 | 2,224 | 0.4 MB | Airwave Architect |
+| <img src="models/tv-studio/robot-studio-camera/robot-studio-camera.png" width="96" alt=""> | [**Robot camera**](models/tv-studio/robot-studio-camera)<br>Camera on a motor base that drives, turns and tilts by itself, with an autocue. | 0.70 x 1.60 x 1.07 | 12,584 | 1.1 MB | Airwave Architect |
+| <img src="models/tv-studio/shoulder-camera/shoulder-camera.png" width="96" alt=""> | [**Shoulder camera**](models/tv-studio/shoulder-camera)<br>Shoulder camera with a microphone and a sender. The origin is the hand grip. | 0.31 x 0.37 x 0.68 | 7,272 | 0.8 MB | Airwave Architect |
+| <img src="models/tv-studio/softbox-on-stand/softbox-on-stand.png" width="96" alt=""> | [**Softbox on a stand**](models/tv-studio/softbox-on-stand)<br>Soft light with a grid on a stand with a sand bag. | 0.65 x 2.27 x 0.76 | 4,544 | 0.6 MB | Airwave Architect |
+| <img src="models/tv-studio/stacked-flight-cases/stacked-flight-cases.png" width="96" alt=""> | [**Flight cases**](models/tv-studio/stacked-flight-cases)<br>Stack of three flight cases with butterfly latches, ball corners and wheels. | 0.94 x 1.15 x 0.67 | 13,006 | 0.9 MB | Airwave Architect |
+| <img src="models/tv-studio/studio-pedestal-camera/studio-pedestal-camera.png" width="96" alt=""> | [**Studio camera with autocue**](models/tv-studio/studio-pedestal-camera)<br>Studio camera on a pedestal with a steering ring, an autocue and a live lamp. | 0.67 x 1.86 x 1.29 | 13,202 | 1.1 MB | Airwave Architect |
+| <img src="models/tv-studio/studio-video-wall/studio-video-wall.png" width="96" alt=""> | [**Video wall**](models/tv-studio/studio-video-wall)<br>Wall of 24 display cabinets that shows one picture. | 3.60 x 2.40 x 0.31 | 10,390 | 0.8 MB | Airwave Architect |
+| <img src="models/tv-studio/tripod-video-camera/tripod-video-camera.png" width="96" alt=""> | [**Camera on a tripod**](models/tv-studio/tripod-video-camera)<br>Video camera on a tripod with a fluid head, a viewfinder and a microphone. | 0.69 x 1.67 x 0.83 | 10,684 | 0.8 MB | Airwave Architect |
 
 ## weapons
 

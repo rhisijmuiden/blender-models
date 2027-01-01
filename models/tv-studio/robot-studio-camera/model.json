@@ -1,0 +1,21 @@
+{
+  "name": "Robot camera",
+  "description": "Camera on a motor base that drives, turns and tilts by itself, with an autocue.",
+  "tags": [
+    "television",
+    "camera",
+    "studio",
+    "robot"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/tvstudio.py",
+  "source_key": "tvcam_3",
+  "materials": [
+    "Screen",
+    "Led",
+    "OnAir",
+    "Glass"
+  ],
+  "parts": [],
+  "places": {}
+}

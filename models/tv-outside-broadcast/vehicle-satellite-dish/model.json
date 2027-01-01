@@ -1,0 +1,18 @@
+{
+  "name": "Satellite dish for the van",
+  "description": "Dish on a turntable with a light ring, tilted to the sky.",
+  "tags": [
+    "television",
+    "satellite",
+    "antenna",
+    "vehicle"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/obvan.py",
+  "source_key": "vandish",
+  "materials": [
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

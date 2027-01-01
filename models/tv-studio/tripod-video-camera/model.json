@@ -1,0 +1,17 @@
+{
+  "name": "Camera on a tripod",
+  "description": "Video camera on a tripod with a fluid head, a viewfinder and a microphone.",
+  "tags": [
+    "television",
+    "camera"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/tvstudio.py",
+  "source_key": "tvcam_1",
+  "materials": [
+    "Screen",
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

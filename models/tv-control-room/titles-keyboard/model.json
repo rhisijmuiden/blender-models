@@ -1,0 +1,19 @@
+{
+  "name": "Titles keyboard",
+  "description": "Keyboard with lit keys and a small screen that shows the title over the picture.",
+  "tags": [
+    "television",
+    "titles",
+    "computer"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/control.py",
+  "source_key": "captions",
+  "materials": [
+    "Screen",
+    "Led",
+    "OnAir"
+  ],
+  "parts": [],
+  "places": {}
+}

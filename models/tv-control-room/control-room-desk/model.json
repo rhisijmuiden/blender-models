@@ -1,0 +1,52 @@
+{
+  "name": "Control room desk",
+  "description": "Long desk for two with a bridge for screens, clocks, speakers and two chairs. Places for a video mixer, intercom, titles keyboard and lighting desk.",
+  "tags": [
+    "television",
+    "control",
+    "room",
+    "furniture"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/control.py",
+  "source_key": "videodesk",
+  "materials": [
+    "Screen",
+    "Led",
+    "Glow",
+    "Glass"
+  ],
+  "parts": [],
+  "places": {
+    "place_seat1": [
+      -0.62,
+      0,
+      0.42
+    ],
+    "place_seat2": [
+      0.62,
+      0,
+      0.42
+    ],
+    "slot_captions": [
+      0.17,
+      0.741,
+      -0.4
+    ],
+    "slot_intercom": [
+      -1.26,
+      0.741,
+      -0.375
+    ],
+    "slot_lightdesk": [
+      0.83,
+      0.741,
+      -0.375
+    ],
+    "slot_vmixer": [
+      -0.62,
+      0.741,
+      -0.375
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Shoulder camera",
+  "description": "Shoulder camera with a microphone and a sender. The origin is the hand grip.",
+  "tags": [
+    "television",
+    "camera",
+    "news"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/tvstudio.py",
+  "source_key": "handcam",
+  "materials": [
+    "Screen",
+    "Led",
+    "OnAir"
+  ],
+  "parts": [],
+  "places": {}
+}

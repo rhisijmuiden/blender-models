@@ -1,0 +1,15 @@
+{
+  "name": "Flight cases",
+  "description": "Stack of three flight cases with butterfly latches, ball corners and wheels.",
+  "tags": [
+    "television",
+    "event",
+    "storage"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/tvstudio.py",
+  "source_key": "flightcases",
+  "materials": [],
+  "parts": [],
+  "places": {}
+}

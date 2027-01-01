@@ -1,0 +1,20 @@
+{
+  "name": "Monitor wall",
+  "description": "Free standing wall with programme and preview, twelve sources, a clock and a level meter.",
+  "tags": [
+    "television",
+    "control",
+    "room",
+    "screen"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/control.py",
+  "source_key": "monitorwall",
+  "materials": [
+    "Screen",
+    "Led",
+    "OnAir"
+  ],
+  "parts": [],
+  "places": {}
+}

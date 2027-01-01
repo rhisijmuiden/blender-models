@@ -115,3 +115,44 @@ _add('office.py', 'furniture', [
 _add('office.py', 'radio-studio', [
     ('mobilestudio', 'Mobile radio studio', 'Show trailer with an open hatch and a counter, a radio desk with two microphones, a live lamp, loudspeakers, a telescopic mast and a blank plate for a name.', 'radio event trailer vehicle', (5.5, 2.4), 'mobile-radio-studio', dict(icon='mobilestudio', view=(26, 14), places=['place_host', 'slot_name', 'slot_name_back'], close=(-.28, -.4, 1.75, 2.1, 12, 14))),
 ])
+
+# phase 4: television studio, control room, editing and outside broadcast
+_set = ['place_host', 'place_guest1', 'place_guest2', 'slot_wall'] + [q % i for q, n in (('slot_cam%d', 3), ('place_cam%d', 3), ('slot_light%d', 4), ('slot_mic%d', 3)) for i in range(1, n + 1)]
+_add('tvstudio.py', 'tv-studio', [
+    ('tvset_news', 'News set', 'Television set with a news desk on a low stage, two towers and a monitor on the floor. Places for a host, two guests, three cameras, four lights, microphones and a backdrop.', 'television studio news set', (5, 4), 'news-set', dict(icon='tvset_news', view=(28, 28), places=_set, close=(0, .6, .9, 2.0, 200, 32))),
+    ('tvset_talk', 'Interview set', 'Television set with three arm chairs round a low table, a rug, a plant, a lamp and towers of wooden slats.', 'television studio interview set', (5, 4), 'interview-set', dict(icon='tvset_talk', view=(28, 28), places=_set, close=(0, .6, .5, 2.2, 20, 30))),
+    ('tvset_lit', 'Lit studio set', 'Television set with a curved desk with a display, a stage with two lit steps and columns of light.', 'television studio set light', (5, 4), 'lit-studio-set', dict(icon='tvset_lit', view=(28, 28), places=_set, close=(0, .5, .8, 2.3, 20, 22))),
+    ('tvcam_1', 'Camera on a tripod', 'Video camera on a tripod with a fluid head, a viewfinder and a microphone.', 'television camera', (1, 1.3), 'tripod-video-camera', dict(icon='tvcam_1', view=(42, 14), close=(0, 0, 1.45, .75, 140, 16))),
+    ('tvcam_2', 'Studio camera with autocue', 'Studio camera on a pedestal with a steering ring, an autocue and a live lamp.', 'television camera studio', (1, 1.6), 'studio-pedestal-camera', dict(icon='tvcam_2', view=(38, 14), close=(0, -.1, 1.5, 1.0, 32, 10))),
+    ('tvcam_3', 'Robot camera', 'Camera on a motor base that drives, turns and tilts by itself, with an autocue.', 'television camera studio robot', (1, 1.6), 'robot-studio-camera', dict(icon='tvcam_3', view=(38, 14), close=(0, -.1, 1.4, 1.0, 145, 16))),
+    ('tvlight_1', 'Softbox on a stand', 'Soft light with a grid on a stand with a sand bag.', 'television light studio', (.8, .9), 'softbox-on-stand', dict(icon='tvlight_1', view=(30, 6), close=(0, 0, 2.05, .9, 150, 14))),
+    ('tvlight_2', 'Light panel on a stand', 'Flat light panel with four barn doors on a stand.', 'television light studio', (.8, .9), 'light-panel-on-stand', dict(icon='tvlight_2', view=(30, 6), close=(0, 0, 2.18, .9, 28, 4))),
+    ('tvwall_1', 'Printed backdrop', 'Printed cloth in an aluminium frame: the region at dusk with a mast, chimneys, a canal and old roofs.', 'television studio backdrop', (3.6, .36), 'printed-skyline-backdrop', dict(icon='tvwall_1', view=(20, 8))),
+    ('tvwall_2', 'Video wall', 'Wall of 24 display cabinets that shows one picture.', 'television studio screen', (3.6, .36), 'studio-video-wall', dict(icon='tvwall_2', view=(20, 8))),
+    ('tvmic', 'Table microphone', 'Small microphone on a bent neck with a live ring.', 'television studio microphone audio', (.2, .2), 'gooseneck-table-microphone', dict(icon='tvmic', view=(40, 18))),
+    ('camkit', 'Camera shelf', 'Open shelf with cameras, lenses, a battery charger, bags, tripods and cases.', 'television camera storage', (2, 1), 'camera-equipment-shelf', dict(icon='camkit', view=(24, 16), close=(-.35, 0, 1.15, 1.1, 14, 14))),
+    ('makeup', 'Make-up table', 'Make-up table with a mirror with bulbs, brushes, a wig, a hair dryer and a stool.', 'television studio furniture', (2, 1), 'make-up-table', dict(icon='makeup', view=(26, 18), places=['place_seat'], close=(-.3, .2, .9, .9, 16, 26))),
+    ('flightcases', 'Flight cases', 'Stack of three flight cases with butterfly latches, ball corners and wheels.', 'television event storage', (1, 1), 'stacked-flight-cases', dict(icon='flightcases', view=(30, 20), close=(0, -.2, .55, .7, 20, 16))),
+    ('directorchair', 'Folding canvas chair', 'Folding chair of beech with violet canvas.', 'television studio furniture seat', (1, 1), 'folding-canvas-chair', dict(icon='directorchair', view=(32, 20), places=['place_seat1'])),
+    ('handcam', 'Shoulder camera', 'Shoulder camera with a microphone and a sender. The origin is the hand grip.', 'television camera news', (1, 1), 'shoulder-camera', dict(view=(38, 16))),
+])
+_add('control.py', 'tv-control-room', [
+    ('videodesk', 'Control room desk', 'Long desk for two with a bridge for screens, clocks, speakers and two chairs. Places for a video mixer, intercom, titles keyboard and lighting desk.', 'television control room furniture', (3, 2), 'control-room-desk', dict(icon='videodesk', view=(26, 26), places=['slot_vmixer', 'slot_intercom', 'slot_captions', 'slot_lightdesk', 'place_seat1', 'place_seat2'], close=(.4, .5, .85, 1.5, 20, 24))),
+    ('vmixer_1', 'Small video mixer', 'Desktop video mixer with eight sources, two rows of buttons and a lever.', 'television video mixer', (.6, .4), 'small-video-mixer', dict(icon='vmixer_1', view=(24, 40))),
+    ('vmixer_2', 'Production video mixer', 'Large video mixer with three banks of lit buttons, levers, a joystick and two displays.', 'television video mixer', (1, .5), 'production-video-mixer', dict(icon='vmixer_2', view=(24, 40), close=(.2, 0, .07, .45, 20, 38))),
+    ('intercom', 'Intercom panel', 'Intercom panel with talk buttons, a loudspeaker and a microphone on a bent neck.', 'television audio communication', (.3, .3), 'intercom-panel', dict(icon='intercom', view=(26, 32))),
+    ('captions', 'Titles keyboard', 'Keyboard with lit keys and a small screen that shows the title over the picture.', 'television titles computer', (.5, .4), 'titles-keyboard', dict(icon='captions', view=(24, 28))),
+    ('lightdesk', 'Lighting desk', 'Lighting desk with twelve faders, colour knobs, a display and a small lamp.', 'television theatre light', (.65, .4), 'lighting-desk', dict(icon='lightdesk', view=(24, 36))),
+    ('monitorwall', 'Monitor wall', 'Free standing wall with programme and preview, twelve sources, a clock and a level meter.', 'television control room screen', (3, 1), 'monitor-wall', dict(icon='monitorwall', view=(20, 10), close=(-.5, 0, 1.2, 1.3, 14, 6))),
+    ('editdesk', 'Video editing desk', 'Desk with three screens, two speakers, a keyboard with coloured keys, a jog wheel and a chair.', 'television editing furniture computer', (2, 2), 'video-editing-desk', dict(icon='editdesk', view=(26, 24), places=['place_seat'], close=(.1, .3, .85, 1.1, 14, 34))),
+    ('videorack', 'Video rack', 'Light grey rack with glass sides, a small monitor and a coax patch field. Eight places for rack units.', 'rack television', (1, 1), 'video-equipment-rack', dict(icon='videorack', view=(26, 12), places=['slot_%d' % i for i in range(1, 9)], close=(0, -.3, .35, .8, 20, 14))),
+    ('kit_router', 'Video router', 'Rack unit that connects every picture to every screen: four rows of buttons round a display.', 'rack television video', (.5, .5), 'video-router', _unit('kit_router')),
+    ('kit_encoder', 'Channel encoder', 'Rack unit that packs the television channel, with a programme picture, a spectrum and a jog wheel.', 'rack television video', (.5, .5), 'channel-encoder', _unit('kit_encoder')),
+    ('kit_vplayout', 'Automatic playout', 'Rack unit that plays clips from a list, with transport keys and eight drives.', 'rack television video', (.5, .5), 'video-playout', _unit('kit_vplayout')),
+    ('kit_archive', 'Archive storage', 'Rack storage with 28 drive bays and a display that shows how full it is.', 'rack television storage', (.5, .5), 'archive-storage', _unit('kit_archive')),
+])
+_add('obvan.py', 'tv-outside-broadcast', [
+    ('obvan', 'Outside broadcast van', 'Van for outside broadcasts with stripes, a closed awning, a ladder and a roof rack. Places for a dish and antennas on the roof.', 'television vehicle outside broadcast', (2.1, 6.1), 'outside-broadcast-van', dict(icon='obvan', view=(38, 16), places=['slot_dish', 'slot_modem'], close=(0, -2.3, 1.2, 2.4, 32, 14))),
+    ('vandish', 'Satellite dish for the van', 'Dish on a turntable with a light ring, tilted to the sky.', 'television satellite antenna vehicle', (1.3, 1.3), 'vehicle-satellite-dish', dict(icon='vandish', view=(36, 12), close=(0, 0, .45, 1.3, 155, 16))),
+    ('vanmodem', 'Mobile network sender', 'Box with four flat antennas on a short mast that sends a picture over mobile networks.', 'television network antenna vehicle', (.4, .4), 'mobile-network-sender', dict(icon='vanmodem', view=(34, 14))),
+])

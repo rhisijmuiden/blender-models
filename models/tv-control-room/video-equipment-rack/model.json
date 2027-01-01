@@ -1,0 +1,59 @@
+{
+  "name": "Video rack",
+  "description": "Light grey rack with glass sides, a small monitor and a coax patch field. Eight places for rack units.",
+  "tags": [
+    "rack",
+    "television"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/control.py",
+  "source_key": "videorack",
+  "materials": [
+    "Screen",
+    "Led",
+    "Glass"
+  ],
+  "parts": [],
+  "places": {
+    "slot_1": [
+      0,
+      1.755,
+      0.157
+    ],
+    "slot_2": [
+      0,
+      1.577,
+      0.157
+    ],
+    "slot_3": [
+      0,
+      1.399,
+      0.157
+    ],
+    "slot_4": [
+      0,
+      1.221,
+      0.157
+    ],
+    "slot_5": [
+      0,
+      1.043,
+      0.157
+    ],
+    "slot_6": [
+      0,
+      0.866,
+      0.157
+    ],
+    "slot_7": [
+      0,
+      0.688,
+      0.157
+    ],
+    "slot_8": [
+      0,
+      0.51,
+      0.157
+    ]
+  }
+}

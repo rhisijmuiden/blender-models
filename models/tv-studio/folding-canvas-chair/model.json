@@ -1,0 +1,22 @@
+{
+  "name": "Folding canvas chair",
+  "description": "Folding chair of beech with violet canvas.",
+  "tags": [
+    "television",
+    "studio",
+    "furniture",
+    "seat"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/tvstudio.py",
+  "source_key": "directorchair",
+  "materials": [],
+  "parts": [],
+  "places": {
+    "place_seat1": [
+      0,
+      0,
+      -0.02
+    ]
+  }
+}

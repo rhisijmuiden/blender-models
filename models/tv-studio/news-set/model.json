@@ -1,0 +1,106 @@
+{
+  "name": "News set",
+  "description": "Television set with a news desk on a low stage, two towers and a monitor on the floor. Places for a host, two guests, three cameras, four lights, microphones and a backdrop.",
+  "tags": [
+    "television",
+    "studio",
+    "news",
+    "set"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/tvstudio.py",
+  "source_key": "tvset_news",
+  "materials": [
+    "Screen",
+    "Led",
+    "Glass"
+  ],
+  "parts": [],
+  "places": {
+    "place_cam1": [
+      -0.697,
+      0.006,
+      1.698
+    ],
+    "place_cam2": [
+      0.75,
+      0.006,
+      1.695
+    ],
+    "place_cam3": [
+      -1.965,
+      0.006,
+      1.269
+    ],
+    "place_guest1": [
+      -1.27,
+      0.106,
+      -1.02
+    ],
+    "place_guest2": [
+      1.27,
+      0.106,
+      -1.02
+    ],
+    "place_host": [
+      0,
+      0.106,
+      -1.05
+    ],
+    "slot_cam1": [
+      -0.52,
+      0.006,
+      1
+    ],
+    "slot_cam2": [
+      0.56,
+      0.006,
+      1
+    ],
+    "slot_cam3": [
+      -1.5,
+      0.006,
+      0.72
+    ],
+    "slot_light1": [
+      -2.14,
+      0.006,
+      0.12
+    ],
+    "slot_light2": [
+      2.14,
+      0.006,
+      0.12
+    ],
+    "slot_light3": [
+      -2.14,
+      0.006,
+      -1.1
+    ],
+    "slot_light4": [
+      2.14,
+      0.006,
+      -1.1
+    ],
+    "slot_mic1": [
+      0.235,
+      1.106,
+      -0.4
+    ],
+    "slot_mic2": [
+      -0.93,
+      1.106,
+      -0.36
+    ],
+    "slot_mic3": [
+      0.93,
+      1.106,
+      -0.36
+    ],
+    "slot_wall": [
+      0,
+      0.024,
+      -1.79
+    ]
+  }
+}

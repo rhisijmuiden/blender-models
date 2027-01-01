@@ -1,0 +1,26 @@
+{
+  "name": "Video editing desk",
+  "description": "Desk with three screens, two speakers, a keyboard with coloured keys, a jog wheel and a chair.",
+  "tags": [
+    "television",
+    "editing",
+    "furniture",
+    "computer"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/control.py",
+  "source_key": "editdesk",
+  "materials": [
+    "Screen",
+    "Led",
+    "Glow"
+  ],
+  "parts": [],
+  "places": {
+    "place_seat": [
+      0,
+      0,
+      0.36
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Intercom panel",
+  "description": "Intercom panel with talk buttons, a loudspeaker and a microphone on a bent neck.",
+  "tags": [
+    "television",
+    "audio",
+    "communication"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/control.py",
+  "source_key": "intercom",
+  "materials": [
+    "Led",
+    "OnAir"
+  ],
+  "parts": [],
+  "places": {}
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Studio camera with autocue",
+  "description": "Studio camera on a pedestal with a steering ring, an autocue and a live lamp.",
+  "tags": [
+    "television",
+    "camera",
+    "studio"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/tvstudio.py",
+  "source_key": "tvcam_2",
+  "materials": [
+    "Screen",
+    "Led",
+    "OnAir",
+    "Glass"
+  ],
+  "parts": [],
+  "places": {}
+}

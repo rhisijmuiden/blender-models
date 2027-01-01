@@ -1,0 +1,19 @@
+{
+  "name": "Mobile network sender",
+  "description": "Box with four flat antennas on a short mast that sends a picture over mobile networks.",
+  "tags": [
+    "television",
+    "network",
+    "antenna",
+    "vehicle"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/obvan.py",
+  "source_key": "vanmodem",
+  "materials": [
+    "Led",
+    "OnAir"
+  ],
+  "parts": [],
+  "places": {}
+}

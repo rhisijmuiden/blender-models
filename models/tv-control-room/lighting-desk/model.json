@@ -1,0 +1,19 @@
+{
+  "name": "Lighting desk",
+  "description": "Lighting desk with twelve faders, colour knobs, a display and a small lamp.",
+  "tags": [
+    "television",
+    "theatre",
+    "light"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/control.py",
+  "source_key": "lightdesk",
+  "materials": [
+    "Screen",
+    "Led",
+    "Glow"
+  ],
+  "parts": [],
+  "places": {}
+}

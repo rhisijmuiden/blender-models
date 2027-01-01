@@ -1,0 +1,30 @@
+{
+  "name": "Outside broadcast van",
+  "description": "Van for outside broadcasts with stripes, a closed awning, a ladder and a roof rack. Places for a dish and antennas on the roof.",
+  "tags": [
+    "television",
+    "vehicle",
+    "outside",
+    "broadcast"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/obvan.py",
+  "source_key": "obvan",
+  "materials": [
+    "Led",
+    "Glow"
+  ],
+  "parts": [],
+  "places": {
+    "slot_dish": [
+      0.14,
+      2.53,
+      -1.66
+    ],
+    "slot_modem": [
+      0.1,
+      2.53,
+      0.42
+    ]
+  }
+}

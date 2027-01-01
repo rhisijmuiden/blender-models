@@ -1,0 +1,107 @@
+{
+  "name": "Interview set",
+  "description": "Television set with three arm chairs round a low table, a rug, a plant, a lamp and towers of wooden slats.",
+  "tags": [
+    "television",
+    "studio",
+    "interview",
+    "set"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/tvstudio.py",
+  "source_key": "tvset_talk",
+  "materials": [
+    "Screen",
+    "Led",
+    "Glow",
+    "Glass"
+  ],
+  "parts": [],
+  "places": {
+    "place_cam1": [
+      -0.701,
+      0.006,
+      1.697
+    ],
+    "place_cam2": [
+      0.754,
+      0.006,
+      1.693
+    ],
+    "place_cam3": [
+      -1.973,
+      0.006,
+      1.263
+    ],
+    "place_guest1": [
+      -1.042,
+      0.08,
+      -0.571
+    ],
+    "place_guest2": [
+      1.042,
+      0.08,
+      -0.571
+    ],
+    "place_host": [
+      0,
+      0.08,
+      -1
+    ],
+    "slot_cam1": [
+      -0.52,
+      0.006,
+      1
+    ],
+    "slot_cam2": [
+      0.56,
+      0.006,
+      1
+    ],
+    "slot_cam3": [
+      -1.5,
+      0.006,
+      0.72
+    ],
+    "slot_light1": [
+      -2.14,
+      0.006,
+      0.12
+    ],
+    "slot_light2": [
+      2.14,
+      0.006,
+      0.12
+    ],
+    "slot_light3": [
+      -2.14,
+      0.006,
+      -1.1
+    ],
+    "slot_light4": [
+      2.14,
+      0.006,
+      -1.1
+    ],
+    "slot_mic1": [
+      -0.13,
+      0.52,
+      -0.445
+    ],
+    "slot_mic2": [
+      -0.3,
+      0.52,
+      -0.17
+    ],
+    "slot_mic3": [
+      0.3,
+      0.52,
+      -0.26
+    ],
+    "slot_wall": [
+      0,
+      0.024,
+      -1.79
+    ]
+  }
+}

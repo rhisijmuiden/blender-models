@@ -1,0 +1,18 @@
+{
+  "name": "Small video mixer",
+  "description": "Desktop video mixer with eight sources, two rows of buttons and a lever.",
+  "tags": [
+    "television",
+    "video",
+    "mixer"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/control.py",
+  "source_key": "vmixer_1",
+  "materials": [
+    "Screen",
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Channel encoder",
+  "description": "Rack unit that packs the television channel, with a programme picture, a spectrum and a jog wheel.",
+  "tags": [
+    "rack",
+    "television",
+    "video"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/control.py",
+  "source_key": "kit_encoder",
+  "materials": [
+    "Screen",
+    "Led",
+    "OnAir"
+  ],
+  "parts": [],
+  "places": {}
+}

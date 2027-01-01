@@ -1,0 +1,107 @@
+{
+  "name": "Lit studio set",
+  "description": "Television set with a curved desk with a display, a stage with two lit steps and columns of light.",
+  "tags": [
+    "television",
+    "studio",
+    "set",
+    "light"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/tvstudio.py",
+  "source_key": "tvset_lit",
+  "materials": [
+    "Screen",
+    "Led",
+    "Glow",
+    "Glass"
+  ],
+  "parts": [],
+  "places": {
+    "place_cam1": [
+      -0.695,
+      0.006,
+      1.698
+    ],
+    "place_cam2": [
+      0.748,
+      0.006,
+      1.695
+    ],
+    "place_cam3": [
+      -1.962,
+      0.006,
+      1.272
+    ],
+    "place_guest1": [
+      -1.34,
+      0.166,
+      -1.11
+    ],
+    "place_guest2": [
+      1.34,
+      0.166,
+      -1.11
+    ],
+    "place_host": [
+      0,
+      0.166,
+      -1.07
+    ],
+    "slot_cam1": [
+      -0.52,
+      0.006,
+      1
+    ],
+    "slot_cam2": [
+      0.56,
+      0.006,
+      1
+    ],
+    "slot_cam3": [
+      -1.5,
+      0.006,
+      0.72
+    ],
+    "slot_light1": [
+      -2.14,
+      0.006,
+      0.12
+    ],
+    "slot_light2": [
+      2.14,
+      0.006,
+      0.12
+    ],
+    "slot_light3": [
+      -2.14,
+      0.006,
+      -1.1
+    ],
+    "slot_light4": [
+      2.14,
+      0.006,
+      -1.1
+    ],
+    "slot_mic1": [
+      0,
+      1.166,
+      -0.44
+    ],
+    "slot_mic2": [
+      -0.9,
+      1.166,
+      -0.46
+    ],
+    "slot_mic3": [
+      0.9,
+      1.166,
+      -0.46
+    ],
+    "slot_wall": [
+      0,
+      0.024,
+      -1.79
+    ]
+  }
+}

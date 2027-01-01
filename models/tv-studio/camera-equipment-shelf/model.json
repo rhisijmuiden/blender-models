@@ -1,0 +1,18 @@
+{
+  "name": "Camera shelf",
+  "description": "Open shelf with cameras, lenses, a battery charger, bags, tripods and cases.",
+  "tags": [
+    "television",
+    "camera",
+    "storage"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/tvstudio.py",
+  "source_key": "camkit",
+  "materials": [
+    "Screen",
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

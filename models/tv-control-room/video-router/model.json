@@ -1,0 +1,18 @@
+{
+  "name": "Video router",
+  "description": "Rack unit that connects every picture to every screen: four rows of buttons round a display.",
+  "tags": [
+    "rack",
+    "television",
+    "video"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/control.py",
+  "source_key": "kit_router",
+  "materials": [
+    "Screen",
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

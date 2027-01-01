@@ -1,0 +1,23 @@
+{
+  "name": "Make-up table",
+  "description": "Make-up table with a mirror with bulbs, brushes, a wig, a hair dryer and a stool.",
+  "tags": [
+    "television",
+    "studio",
+    "furniture"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/tvstudio.py",
+  "source_key": "makeup",
+  "materials": [
+    "Glow"
+  ],
+  "parts": [],
+  "places": {
+    "place_seat": [
+      0,
+      0,
+      0.235
+    ]
+  }
+}
