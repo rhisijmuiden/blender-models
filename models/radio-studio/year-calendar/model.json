@@ -1,0 +1,15 @@
+{
+  "name": "Year calendar",
+  "description": "Calendar with twelve months, a sun and a snow crystal.",
+  "tags": [
+    "calendar",
+    "year",
+    "seasons"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/seasons.py",
+  "source_key": "season_year",
+  "materials": [],
+  "parts": [],
+  "places": {}
+}

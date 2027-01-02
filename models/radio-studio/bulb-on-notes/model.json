@@ -1,0 +1,19 @@
+{
+  "name": "Bulb on notes",
+  "description": "Lit bulb on a pile of notes with a pencil.",
+  "tags": [
+    "idea",
+    "bulb",
+    "notes",
+    "pencil"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/seasons.py",
+  "source_key": "life_idea",
+  "materials": [
+    "Led",
+    "Glass"
+  ],
+  "parts": [],
+  "places": {}
+}

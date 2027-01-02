@@ -1,0 +1,15 @@
+{
+  "name": "Pram with music notes",
+  "description": "Blue-green pram with a mobile of music notes.",
+  "tags": [
+    "pram",
+    "baby",
+    "music"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/seasons.py",
+  "source_key": "life_parent",
+  "materials": [],
+  "parts": [],
+  "places": {}
+}

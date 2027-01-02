@@ -1,0 +1,19 @@
+{
+  "name": "Live lamp with balloon",
+  "description": "Lit live lamp with a microphone and a speech balloon full of signs.",
+  "tags": [
+    "on",
+    "air",
+    "lamp",
+    "microphone",
+    "mistake"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/seasons.py",
+  "source_key": "life_blunder",
+  "materials": [
+    "OnAir"
+  ],
+  "parts": [],
+  "places": {}
+}

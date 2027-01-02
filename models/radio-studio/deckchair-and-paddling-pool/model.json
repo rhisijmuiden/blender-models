@@ -1,0 +1,19 @@
+{
+  "name": "Deckchair and paddling pool",
+  "description": "Striped deckchair under a parasol, a paddling pool with a duck and a portable radio.",
+  "tags": [
+    "summer",
+    "deckchair",
+    "parasol",
+    "pool",
+    "radio"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/seasons.py",
+  "source_key": "season_deckchair",
+  "materials": [
+    "Glow"
+  ],
+  "parts": [],
+  "places": {}
+}

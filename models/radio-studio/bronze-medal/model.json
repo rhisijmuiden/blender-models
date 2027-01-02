@@ -1,0 +1,15 @@
+{
+  "name": "Bronze medal",
+  "description": "Bronze medal with an antenna on a stand, with one star.",
+  "tags": [
+    "medal",
+    "bronze",
+    "award"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/seasons.py",
+  "source_key": "medal_1",
+  "materials": [],
+  "parts": [],
+  "places": {}
+}

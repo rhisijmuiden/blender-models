@@ -1,0 +1,16 @@
+{
+  "name": "Umbrella and boots",
+  "description": "Open umbrella in a puddle, with yellow boots and a few leaves.",
+  "tags": [
+    "umbrella",
+    "rain",
+    "autumn",
+    "boots"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/seasons.py",
+  "source_key": "season_umbrella",
+  "materials": [],
+  "parts": [],
+  "places": {}
+}

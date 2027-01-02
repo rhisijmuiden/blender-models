@@ -1,0 +1,16 @@
+{
+  "name": "Pillow and coffee mugs",
+  "description": "Pillow with an eye mask beside a pile of coffee mugs.",
+  "tags": [
+    "pillow",
+    "sleep",
+    "coffee",
+    "tired"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/seasons.py",
+  "source_key": "life_tired",
+  "materials": [],
+  "parts": [],
+  "places": {}
+}

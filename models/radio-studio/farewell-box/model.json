@@ -1,0 +1,16 @@
+{
+  "name": "Farewell box",
+  "description": "Moving box with a plant, a photo and a record.",
+  "tags": [
+    "box",
+    "moving",
+    "farewell",
+    "plant"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/seasons.py",
+  "source_key": "life_farewell",
+  "materials": [],
+  "parts": [],
+  "places": {}
+}

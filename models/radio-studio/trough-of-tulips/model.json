@@ -1,0 +1,16 @@
+{
+  "name": "Trough of tulips",
+  "description": "Wooden trough full of tulips in five colours.",
+  "tags": [
+    "tulips",
+    "flowers",
+    "spring",
+    "garden"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/seasons.py",
+  "source_key": "season_tulips",
+  "materials": [],
+  "parts": [],
+  "places": {}
+}

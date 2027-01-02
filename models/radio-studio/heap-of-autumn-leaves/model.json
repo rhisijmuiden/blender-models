@@ -1,0 +1,16 @@
+{
+  "name": "Heap of autumn leaves",
+  "description": "Heap of leaves in autumn colours with a rake.",
+  "tags": [
+    "autumn",
+    "leaves",
+    "rake",
+    "garden"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/seasons.py",
+  "source_key": "season_leaves",
+  "materials": [],
+  "parts": [],
+  "places": {}
+}

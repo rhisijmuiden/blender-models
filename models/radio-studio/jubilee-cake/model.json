@@ -1,0 +1,17 @@
+{
+  "name": "Jubilee cake",
+  "description": "Cake in two layers with candles and a small record.",
+  "tags": [
+    "cake",
+    "party",
+    "jubilee"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/seasons.py",
+  "source_key": "life_jubilee",
+  "materials": [
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

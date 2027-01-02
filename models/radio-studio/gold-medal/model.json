@@ -1,0 +1,15 @@
+{
+  "name": "Gold medal",
+  "description": "Gold medal with an antenna on a stand, with three stars.",
+  "tags": [
+    "medal",
+    "gold",
+    "award"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/seasons.py",
+  "source_key": "medal_3",
+  "materials": [],
+  "parts": [],
+  "places": {}
+}

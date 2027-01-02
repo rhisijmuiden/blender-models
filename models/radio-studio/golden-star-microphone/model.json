@@ -1,0 +1,16 @@
+{
+  "name": "Golden microphone",
+  "description": "Golden microphone on a red carpet with star-shaped sunglasses.",
+  "tags": [
+    "microphone",
+    "star",
+    "sunglasses",
+    "celebrity"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/seasons.py",
+  "source_key": "life_star",
+  "materials": [],
+  "parts": [],
+  "places": {}
+}

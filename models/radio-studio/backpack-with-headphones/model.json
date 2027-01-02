@@ -1,0 +1,16 @@
+{
+  "name": "Backpack of the intern",
+  "description": "Blue backpack with headphones and a school notebook.",
+  "tags": [
+    "backpack",
+    "school",
+    "intern",
+    "headphones"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/seasons.py",
+  "source_key": "life_intern",
+  "materials": [],
+  "parts": [],
+  "places": {}
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Christmas tree in a crate",
+  "description": "Christmas tree with lights, balls and a star, in a wooden crate.",
+  "tags": [
+    "christmas",
+    "tree",
+    "winter",
+    "december",
+    "lights"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/seasons.py",
+  "source_key": "season_tree",
+  "materials": [
+    "Led"
+  ],
+  "parts": [],
+  "places": {}
+}

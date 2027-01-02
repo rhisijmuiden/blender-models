@@ -1,0 +1,16 @@
+{
+  "name": "Snowman with headphones",
+  "description": "Snowman with headphones, a striped scarf and a carrot nose.",
+  "tags": [
+    "snowman",
+    "winter",
+    "snow",
+    "outside"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/seasons.py",
+  "source_key": "season_snowman",
+  "materials": [],
+  "parts": [],
+  "places": {}
+}

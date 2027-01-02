@@ -158,6 +158,28 @@ _add('contact.py', 'radio-studio', [
     ('contact_delay', 'Delay button', 'Large red button on a yellow box, with the seconds on a display.', 'button radio studio delay', (0.4, 0.4), 'delay-button', dict(icon='contact_delay', view=(26, 30))),
     ('rival_station', 'Lighthouse radio station', 'Red and white lighthouse that sends radio waves, on a rock with a small studio and a dish.', 'lighthouse radio station building', (0.6, 0.6), 'lighthouse-radio-station', dict(icon='rival_station', view=(26, 12))),
 ])
+_add('seasons.py', 'radio-studio', [
+    ('season_snowman', 'Snowman with headphones', 'Snowman with headphones, a striped scarf and a carrot nose.', 'snowman winter snow outside', (1.3, 1.3), 'snowman-with-headphones', dict(icon='season_snowman', view=(18, 12))),
+    ('season_tree', 'Christmas tree in a crate', 'Christmas tree with lights, balls and a star, in a wooden crate.', 'christmas tree winter december lights', (1.5, 1.5), 'christmas-tree-in-crate', dict(icon='season_tree', view=(20, 12))),
+    ('season_leaves', 'Heap of autumn leaves', 'Heap of leaves in autumn colours with a rake.', 'autumn leaves rake garden', (1.7, 1.7), 'heap-of-autumn-leaves', dict(icon='season_leaves', view=(24, 24))),
+    ('season_tulips', 'Trough of tulips', 'Wooden trough full of tulips in five colours.', 'tulips flowers spring garden', (1.1, 0.5), 'trough-of-tulips', dict(icon='season_tulips', view=(24, 20))),
+    ('season_deckchair', 'Deckchair and paddling pool', 'Striped deckchair under a parasol, a paddling pool with a duck and a portable radio.', 'summer deckchair parasol pool radio', (2.6, 2.4), 'deckchair-and-paddling-pool', dict(icon='season_deckchair', view=(20, 18))),
+    ('season_umbrella', 'Umbrella and boots', 'Open umbrella in a puddle, with yellow boots and a few leaves.', 'umbrella rain autumn boots', (1.0, 0.8), 'umbrella-and-boots', dict(icon='season_umbrella', view=(24, 20))),
+    ('season_year', 'Year calendar', 'Calendar with twelve months, a sun and a snow crystal.', 'calendar year seasons', (0.4, 0.2), 'year-calendar', dict(icon='season_year', view=(24, 16))),
+    ('award_wave', 'Golden wave trophy', 'Golden wave with radio rings on a dark foot.', 'award trophy gold wave radio', (0.2, 0.2), 'golden-wave-trophy', dict(icon='award_wave', view=(24, 14))),
+    ('medal_1', 'Bronze medal', 'Bronze medal with an antenna on a stand, with one star.', 'medal bronze award', (0.2, 0.2), 'bronze-medal', dict(icon='medal_1', view=(20, 10))),
+    ('medal_2', 'Silver medal', 'Silver medal with an antenna on a stand, with two stars.', 'medal silver award', (0.2, 0.2), 'silver-medal', dict(icon='medal_2', view=(20, 10))),
+    ('medal_3', 'Gold medal', 'Gold medal with an antenna on a stand, with three stars.', 'medal gold award', (0.2, 0.2), 'gold-medal', dict(icon='medal_3', view=(20, 10))),
+    ('life_jubilee', 'Jubilee cake', 'Cake in two layers with candles and a small record.', 'cake party jubilee', (0.4, 0.4), 'jubilee-cake', dict(icon='life_jubilee', view=(22, 18))),
+    ('life_quarrel', 'Broken mug', 'Mug broken in a red and a blue-green half, in spilled coffee.', 'mug broken coffee quarrel', (0.3, 0.3), 'broken-mug', dict(icon='life_quarrel', view=(16, 22))),
+    ('life_intern', 'Backpack of the intern', 'Blue backpack with headphones and a school notebook.', 'backpack school intern headphones', (0.5, 0.4), 'backpack-with-headphones', dict(icon='life_intern', view=(24, 14))),
+    ('life_star', 'Golden microphone', 'Golden microphone on a red carpet with star-shaped sunglasses.', 'microphone star sunglasses celebrity', (0.4, 0.3), 'golden-star-microphone', dict(icon='life_star', view=(22, 14))),
+    ('life_parent', 'Pram with music notes', 'Blue-green pram with a mobile of music notes.', 'pram baby music', (0.6, 0.3), 'pram-with-music-notes', dict(icon='life_parent', view=(24, 12))),
+    ('life_tired', 'Pillow and coffee mugs', 'Pillow with an eye mask beside a pile of coffee mugs.', 'pillow sleep coffee tired', (0.5, 0.4), 'pillow-and-coffee-mugs', dict(icon='life_tired', view=(22, 24))),
+    ('life_blunder', 'Live lamp with balloon', 'Lit live lamp with a microphone and a speech balloon full of signs.', 'on air lamp microphone mistake', (0.4, 0.3), 'live-lamp-with-balloon', dict(icon='life_blunder', view=(20, 12))),
+    ('life_farewell', 'Farewell box', 'Moving box with a plant, a photo and a record.', 'box moving farewell plant', (0.5, 0.4), 'farewell-box', dict(icon='life_farewell', view=(24, 24))),
+    ('life_idea', 'Bulb on notes', 'Lit bulb on a pile of notes with a pencil.', 'idea bulb notes pencil', (0.3, 0.3), 'bulb-on-notes', dict(icon='life_idea', view=(22, 18))),
+])
 _add('software.py', 'tech', [
     ('devdesk', 'Desk for two developers', 'Long adjustable desk with four screens full of code, two lit computers, a whiteboard with cards, two chairs and a rubber duck.', 'office desk computer developer code', (2, 2), 'developer-desk', dict(icon='devdesk', view=(28, 24), places=['place_seat1', 'place_seat2'])),
     ('soft_shop', 'Software boxes', 'Three boxes of software on a small stand: radio, television and an app.', 'software shop boxes', (0.7, 0.5), 'software-boxes', dict(icon='soft_shop', view=(22, 16))),

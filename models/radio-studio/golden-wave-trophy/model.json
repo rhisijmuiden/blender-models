@@ -1,0 +1,17 @@
+{
+  "name": "Golden wave trophy",
+  "description": "Golden wave with radio rings on a dark foot.",
+  "tags": [
+    "award",
+    "trophy",
+    "gold",
+    "wave",
+    "radio"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/seasons.py",
+  "source_key": "award_wave",
+  "materials": [],
+  "parts": [],
+  "places": {}
+}

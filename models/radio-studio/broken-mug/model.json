@@ -1,0 +1,16 @@
+{
+  "name": "Broken mug",
+  "description": "Mug broken in a red and a blue-green half, in spilled coffee.",
+  "tags": [
+    "mug",
+    "broken",
+    "coffee",
+    "quarrel"
+  ],
+  "project": "Airwave Architect",
+  "script": "scripts/radio-station/seasons.py",
+  "source_key": "life_quarrel",
+  "materials": [],
+  "parts": [],
+  "places": {}
+}
