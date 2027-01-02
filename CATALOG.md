@@ -1,6 +1,6 @@
 # Catalogue
 
-258 models. Written by `tools/check.py`, do not edit by hand. Size is width x height x depth in metres.
+266 models. Written by `tools/check.py`, do not edit by hand. Size is width x height x depth in metres.
 
 ## antennas
 
@@ -51,6 +51,19 @@
 | <img src="models/forest/spruce-slender/spruce-slender.png" width="96" alt=""> | [**Spruce, slender**](models/forest/spruce-slender)<br>Narrow spruce of 15 m with open places between its branches. | 4.92 x 15.53 x 4.60 | 1,652 | 1.6 MB | Goldfield Architect |
 | <img src="models/forest/spruce-wide/spruce-wide.png" width="96" alt=""> | [**Spruce, wide**](models/forest/spruce-wide)<br>Broad spruce of 14 m. | 6.42 x 14.52 x 5.87 | 1,968 | 1.6 MB | Goldfield Architect |
 | <img src="models/forest/spruce-young/spruce-young.png" width="96" alt=""> | [**Spruce, young**](models/forest/spruce-young)<br>Young spruce, a little taller than a person. | 1.87 x 2.39 x 2.02 | 172 | 1.6 MB | Goldfield Architect |
+
+## frontier-ranch
+
+| | Model | Size | Triangles | File | Made for |
+|---|---|---|---|---|---|
+| <img src="models/frontier-ranch/longhorn-cow/longhorn-cow.png" width="96" alt=""> | [**Longhorn cow**](models/frontier-ranch/longhorn-cow)<br>Texas longhorn cow, red-brown, with skeleton and the animations walk, graze and idle. Full detail for close by. | 1.50 x 1.84 x 2.24 | 17,600 | 13.0 MB | Longhorn Legacy |
+| <img src="models/frontier-ranch/longhorn-cow-black-pied/longhorn-cow-black-pied.png" width="96" alt=""> | [**Longhorn cow, black pied**](models/frontier-ranch/longhorn-cow-black-pied)<br>Black and white patched longhorn cow, full detail, same mesh and animations as the red-brown one. | 1.50 x 1.84 x 2.24 | 17,600 | 13.3 MB | Longhorn Legacy |
+| <img src="models/frontier-ranch/longhorn-cow-brindle/longhorn-cow-brindle.png" width="96" alt=""> | [**Longhorn cow, brindle**](models/frontier-ranch/longhorn-cow-brindle)<br>Longhorn cow with dark tiger stripes on tan, full detail, same mesh and animations as the red-brown one. | 1.50 x 1.84 x 2.24 | 17,600 | 13.2 MB | Longhorn Legacy |
+| <img src="models/frontier-ranch/longhorn-cow-dun/longhorn-cow-dun.png" width="96" alt=""> | [**Longhorn cow, dun**](models/frontier-ranch/longhorn-cow-dun)<br>Dun longhorn cow with dark points, full detail, same mesh and animations as the red-brown one. | 1.50 x 1.84 x 2.24 | 17,600 | 13.7 MB | Longhorn Legacy |
+| <img src="models/frontier-ranch/longhorn-cow-far/longhorn-cow-far.png" width="96" alt=""> | [**Longhorn cow, far away**](models/frontier-ranch/longhorn-cow-far)<br>The red-brown longhorn cow for herds in the distance, same skeleton, animations and UVs. | 1.50 x 1.84 x 2.21 | 312 | 0.4 MB | Longhorn Legacy |
+| <img src="models/frontier-ranch/longhorn-cow-low/longhorn-cow-low.png" width="96" alt=""> | [**Longhorn cow, low detail**](models/frontier-ranch/longhorn-cow-low)<br>The red-brown longhorn cow for further away, same skeleton, animations and UVs. | 1.50 x 1.84 x 2.21 | 993 | 0.7 MB | Longhorn Legacy |
+| <img src="models/frontier-ranch/longhorn-cow-medium/longhorn-cow-medium.png" width="96" alt=""> | [**Longhorn cow, medium detail**](models/frontier-ranch/longhorn-cow-medium)<br>The red-brown longhorn cow for the middle distance, same skeleton, animations and UVs. | 1.50 x 1.84 x 2.24 | 3,999 | 1.6 MB | Longhorn Legacy |
+| <img src="models/frontier-ranch/longhorn-cow-speckled/longhorn-cow-speckled.png" width="96" alt=""> | [**Longhorn cow, speckled**](models/frontier-ranch/longhorn-cow-speckled)<br>Cream longhorn cow with red flecks and a red head, full detail, same mesh and animations as the red-brown one. | 1.50 x 1.84 x 2.24 | 17,600 | 14.7 MB | Longhorn Legacy |
 
 ## furniture
 
