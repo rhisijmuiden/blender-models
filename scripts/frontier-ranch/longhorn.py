@@ -13,7 +13,7 @@ from longhorn_shape import V, smooth
 
 STEP, HEAD_STEP = .0025, .00125
 HEAD_BOX = ((-.0125, .755, .93), (.315, 1.20, 1.50))
-LEVELS = {'': (17600, 4096), '-medium': (4000, 1024), '-low': (1000, 512), '-far': (264, 256)}        # triangles, texture size
+LEVELS = {'': (17600, 4096), '-medium': (4000, 1024), '-low': (1000, 512), '-far': (480, 256)}        # triangles, texture size
 TORSO, HEAD, EARF, EARB, FOREO, FOREI, HINDO, HINDI, TAIL, FCLEFT, HCLEFT, FSOLE, HSOLE, HORN, EYE, LASH = range(16)
 DENSITY = {HEAD: 1.5, EARF: 1.1, EARB: .9, FCLEFT: .8, HCLEFT: .8, FSOLE: .35, HSOLE: .35, HORN: 1.1, EYE: 2.4, TAIL: 1., LASH: .5, FOREO: 1.2, FOREI: 1.1, HINDO: 1.2, HINDI: 1.1}
 
@@ -170,15 +170,16 @@ def far_cow(X, N, T, L):
         fs = [f for f in fs if len(set(f)) == 3]; s = sum(np.cross(X[f[1]] - X[f[0]], X[f[2]] - X[f[0]]) @ N[list(f)].sum(0) for f in fs); F.extend([f if s > 0 else f[::-1] for f in fs])
 
     def strip(a, b): add([q for k in range(len(a) - 1) for q in ((a[k], a[k + 1], b[k]), (a[k + 1], b[k + 1], b[k]))])
+    FAN = lambda up: (up, V(.6, 0, 0) + up, V(1, 0, 0) + up * .35, V(1, 0, 0) - up * .35, V(.6, 0, 0) - up, -up)
     body = on(TORSO); body = body[(X[body, 2] > .60)]; rings = []
-    for f, z, tilt in ((-.955, 1.12, 0), (-.88, 1.02, 0), (-.72, 1.03, 0), (-.42, 1.0, 0), (-.05, .96, 0), (.28, .97, 0), (.50, 1.0, .35), (.68, 1.13, .6)):
-        ax = unit(V(0, 1, tilt)); up = unit(np.cross(V(1, 0, 0), ax)); c = V(0, f, z); rings.append([pick(c, d, body, ax, .035) for d in (up, V(1, 0, 0) * .75 + up, V(1, 0, 0) - up * .6, -up)])
+    for f, z, tilt in ((-.945, 1.14, 0), (-.87, 1.11, 0), (-.72, 1.08, 0), (-.52, 1.06, 0), (-.36, 1.03, 0), (-.12, .99, 0), (.12, .98, 0), (.30, .98, 0), (.45, 1.0, .25), (.59, 1.05, .45), (.71, 1.15, .6)):
+        ax = unit(V(0, 1, tilt)); up = unit(np.cross(V(1, 0, 0), ax)); c = V(0, f, z); rings.append([pick(c, d, body, ax, .035) for d in FAN(up)])
     hd = on(HEAD); from longhorn_shape import head, HA, HN
     for h, d in ((.0, .01), (.14, -.02), (.27, -.03), (.44, -.035)):
-        ax = unit(HA); up = unit(HN); c = head(0, h, d); rings.append([pick(c, q, hd, ax, .025) for q in (up, V(1, 0, 0) + up * .55, V(1, 0, 0) - up * .6, -up)])
-    k = len(rings) - 4; rings[k] = rings[k][:2] + rings[k + 1][2:]                                  # the throat starts at the jaw
+        ax = unit(HA); up = unit(HN); c = head(0, h, d); rings.append([pick(c, q, hd, ax, .025) for q in FAN(up)])
+    k = len(rings) - 4; rings[k] = rings[k][:3] + rings[k + 1][3:]                                  # the throat starts at the jaw
     for a, b in zip(rings[:-1], rings[1:]): strip(a, b)
-    for r in (rings[0], rings[-1]): add([(r[0], r[1], r[2]), (r[0], r[2], r[3])])
+    for r in (rings[0], rings[-1]): add([(r[0], r[i], r[i + 1]) for i in range(1, 5)])
     ears = on(EARB); u = shape.ear_frame()[0]; q = X[ears] @ u; tip = ears[q.argmax()]; root = ears[q < q.min() + .03]; a, b = root[X[root, 2].argmax()], root[X[root, 2].argmin()]; w = ears[np.abs(q - (q.min() + .09)) < .02]; m, n = w[X[w, 2].argmax()], w[X[w, 2].argmin()]; blade = [(a, b, m), (b, n, m), (m, n, tip)]
     for O, I, line, high in ((FOREO, FOREI, shape.FORE, ((.80, .14), (.62, .10), (.44, .12), (.14, .12), (.006, .13))), (HINDO, HINDI, shape.HIND, ((1.05, .27), (.74, .15), (.52, .12), (.14, .12), (.006, .13)))):
         leg = on(O, I, TORSO); leg = leg[(X[leg, 1] > 0) == (O == FOREO)]; old = None

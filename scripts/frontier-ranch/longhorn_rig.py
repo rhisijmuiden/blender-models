@@ -53,18 +53,20 @@ def weights(M, arm):
         if n.endswith('_r'): W[x > .015, ix[n]] = 0
     # legs only pull on the skin round shoulder and thigh; the rest of the trunk follows the back and the neck by its place along them
     trunk = (L == 0) | np.isin(L, (HEAD,)); W = W / np.maximum(W.sum(1, keepdims=True), 1e-9); ax_ = np.abs(x); fore = [ix[n] for n in ORDER if n.split('_')[0] in ('scapula', 'upperarm', 'forearm') or n.startswith('cannon_front')]; hind = [ix[n] for n in ORDER if n.split('_')[0] in ('thigh', 'shin') or n.startswith('cannon_hind')]
-    top = smooth((1.35 - z) / .20); mf = smooth((f - .05) / .28) * smooth((.73 - .12 * smooth((z - .95) / .2) - f) / .27) * smooth((ax_ - .005) / .11) * top * (1 - .9 * smooth((.86 - z) / .22) * smooth((.40 - f) / .22)); mh = smooth((-.14 - f) / .34) * smooth((ax_ - .01) / .12) * (1 - .8 * m0_udder(P, L)) * top
-    arm_ = smooth((1.10 - z) / .24); low = smooth((.77 - z) / .17) * smooth((f - .20) / .14); d1 = -((f + .465) * .32 + (z - .80) * .255) / .41; sh = smooth((d1 - .03) / .17) * smooth((.86 - z) / .17); W[trunk] = 0
+    top = smooth((1.35 - z) / .20); mf = smooth((f - .05) / .28) * smooth((.66 - .10 * smooth((z - .95) / .2) - f) / .21) * smooth((ax_ - .005) / .11) * top * (1 - .9 * smooth((.86 - z) / .22) * smooth((.40 - f) / .22)); mh = smooth((-.14 - f) / .34) * smooth((ax_ - .01) / .12) * (1 - .8 * m0_udder(P, L)) * top
+    arm_ = smooth((1.11 - z) / .30); low = smooth((.77 - z) / .17) * smooth((f - .20) / .14); d1 = -((f + .465) * .32 + (z - .80) * .255) / .41; sh = smooth((d1 - .03) / .17) * smooth((.86 - z) / .17); W[trunk] = 0
     for s, n in ((1, 'l'), (-1, 'r')):
         k = trunk * (x * s > 0)
         for b, w in ((f'scapula_{n}', mf * (1 - arm_)), (f'upperarm_{n}', mf * arm_ * (1 - low)), (f'forearm_{n}', mf * low), (f'thigh_{n}', mh * (1 - sh)), (f'shin_{n}', mh * sh)): W[:, ix[b]] = np.where(k, w, W[:, ix[b]])
-    limb = np.zeros(len(ORDER), bool); limb[fore + hind] = True; line = np.interp(f, [.3, .44, .58, .71, .83, .9], [1.10, 1.09, 1.12, 1.20, 1.315, 1.38]); g = f + np.where(z > line, .55, .88 * (1 - smooth((f - .68) / .20))) * smooth((f - .35) / .2) * (z - line) - .22 * smooth((ax_ - .09) / .11) * smooth((f - .35) / .2) * smooth((1.30 - z) / .15)
+    limb = np.zeros(len(ORDER), bool); limb[fore + hind] = True; line = np.interp(f, [.3, .44, .58, .71, .83, .9], [1.10, 1.09, 1.12, 1.20, 1.315, 1.38]); g = f + np.where(z > line, .55, .88 * (1 - smooth((f - .68) / .20))) * smooth((f - .35) / .2) * (z - line) - .17 * smooth((ax_ - .07) / .13) * smooth((f - .35) / .2) * smooth((1.30 - z) / .15)
     C = [('hips', -.44), ('spine1', -.20), ('spine2', .08), ('chest', .28), ('neck1', .50), ('neck2', .655), ('neck3', .79), ('head', .92)]; B = np.zeros_like(W)
     for i, (n, c) in enumerate(C):
         v = np.ones(len(X))
         if i: v = v * smooth((g - C[i - 1][1]) / (c - C[i - 1][1]))
         if i < len(C) - 1: v = v * (1 - smooth((g - c) / (C[i + 1][1] - c)))
         B[:, ix[n]] = v
+    # the throat spans from the breast to the jaw: the bones in between lie along the top of the neck and would swing it into the breast
+    s_ = smooth((f - .53) / .34) ** 1.15; q_ = (smooth((line - z - .03) / .15) * smooth((f - .46) / .10))[:, None]; G = np.zeros_like(W); G[:, ix['chest']] = 1 - s_; G[:, ix['neck3']] = s_ * (1 - smooth((f - .79) / .07)); G[:, ix['head']] = s_ * smooth((f - .79) / .07); B = B * (1 - q_) + G * q_
     tail0 = smooth((-.86 - f) / .07) * smooth((z - 1.20) / .05) * smooth((.06 - ax_) / .03); B *= (1 - tail0)[:, None]; B[:, ix['tail1']] += tail0
     rest = 1 - W[:, limb].sum(1); W = np.where(trunk[:, None], np.where(limb[None], W, 0) + B * np.clip(rest, 0, 1)[:, None], W)
     # smooth over the skin: soft folds at shoulder, groin and neck
@@ -80,7 +82,7 @@ def weights(M, arm):
     def four(W):
         """at most four bones. Taking off the fifth weight first lets a bone fade out instead of dropping out, which would dent the skin"""
         W = np.maximum(W - np.sort(W, 1)[:, -5:-4], 0); k = np.argsort(W, 1)[:, :-4]; np.put_along_axis(W, k, 0, 1); W = W / np.maximum(W.sum(1, keepdims=True), 1e-9); W = np.maximum(W - .004, 0); W[W.sum(1) < 1e-6, ix['chest']] = 1; return W / W.sum(1, keepdims=True)
-    W = soften(W, soft, 20)
+    W = soften(W, soft, 20); W = soften(W, soft * (L != HEAD) * smooth((f - .36) / .10) * smooth((1.24 - z) / .1), 34)
 
     def put(mask, names_w):
         m = np.clip(mask, 0, 1)[:, None]; R = np.zeros_like(W)
@@ -228,13 +230,13 @@ def lowered_neck(P, lips, face, turns, along, swing, sag=.03):
 def graze(t):
     """six seconds: six bites along a slow arc, a tug at every bite"""
     b = (t * 6) % 1; bite = np.sin(np.pi * np.clip(b / .55, 0, 1)) ** 2; tug = np.exp(-((b - .68) / .10) ** 2); sh = sin2(t); arc = sin2(t - .12)
-    P = Pose(); hips = (rad(4.5), rad(1.2) * sh, rad(.6) * sh); chest = (rad(12), rad(1.0) * sh, rad(1.0) * arc); body(P, hips, V(.014 * sh, -.03, -.030), chest, (0, 0, 0), (0, 0, 0))
+    P = Pose(); hips = (rad(4.5), rad(1.2) * sh, rad(.6) * sh); chest = (rad(8.5), rad(1.0) * sh, rad(1.0) * arc); body(P, hips, V(.014 * sh, -.03, -.030), chest, (0, 0, 0), (0, 0, 0))
     pitch = rad(1 - 5 * tug + 2 * bite); face = Rz(rad(9) * arc + rad(1) * np.sin(2 * np.pi * b)) @ Ry(rad(3) * arc) @ Rx(pitch)
     lips = pt(.12 * arc + .014 * sh, 1.06 - .03 * tug, .045 + .025 * tug + .006 * (1 - bite)); lowered_neck(P, lips, face, GRAZE_TURN, GRAZE_ALONG, 8 * arc)
     P.turn('jaw', Rx(rad(3.6) * bite) @ Rz(rad(2.0) * np.sin(2 * np.pi * b))); P.turn('ear_l'); P.turn('ear_r'); br = np.sin(2 * np.pi * 2 * t); P.turn('belly'); P.scale['belly'] = 1 + .020 * br
-    err = stand(P, (('l', True, (-.13, .0)), ('r', True, (.10, .0)), ('l', False, (.07, .0)), ('r', False, (-.06, .0))), slide=.035)
+    err = stand(P, (('l', True, (-.13, .0)), ('r', True, (.10, .0)), ('l', False, (.07, .0)), ('r', False, (-.06, .0))), slide=.020)
     ears(P, (6 + 16 * bump(t, .30, .03), 10 - 14 * bump(t, .33, .03)), (6 + 15 * bump(t, .74, .03), 10 - 12 * bump(t, .77, .03))); tail(P, lambda i: 2.0 * sin2(2 * t - .08 * i) + flick(t, .38, i, 34) - flick(t, .80, i, 30), lambda i: -3 if i == 0 else 0); return P, err
-GRAZE_TURN, GRAZE_ALONG = (22, 46, 42), (.16, .46, .77)
+GRAZE_TURN, GRAZE_ALONG = (8, 34, 46), (.16, .46, .77)
 
 
 def idle(t):
