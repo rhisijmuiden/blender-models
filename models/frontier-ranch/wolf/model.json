@@ -1,0 +1,79 @@
+{
+  "name": "Grey wolf",
+  "description": "Lean grey wolf with a fur ruff and bushy tail, with skeleton and the animations idle, graze (sniffing at the ground), walk and run. Full detail for close by.",
+  "tags": [
+    "wolf",
+    "predator",
+    "animal",
+    "wildlife",
+    "western",
+    "animated"
+  ],
+  "project": "Longhorn Legacy",
+  "script": "scripts/frontier-ranch/wolf.py",
+  "triangles": 13996,
+  "texture": 4096,
+  "materials": [
+    "Fur",
+    "Eye"
+  ],
+  "animations": {
+    "idle": {
+      "seconds": 5.0,
+      "frames": 150
+    },
+    "graze": {
+      "seconds": 5.0,
+      "frames": 150
+    },
+    "walk": {
+      "seconds": 1.0,
+      "frames": 30
+    },
+    "run": {
+      "seconds": 0.5,
+      "frames": 15
+    }
+  },
+  "walk_stride_metres": 0.96,
+  "run_stride_metres": 2.55,
+  "bones": [
+    "root",
+    "hips",
+    "spine1",
+    "spine2",
+    "belly",
+    "chest",
+    "neck1",
+    "neck2",
+    "neck3",
+    "head",
+    "ear_l",
+    "ear_r",
+    "jaw",
+    "scapula_l",
+    "upperarm_l",
+    "forearm_l",
+    "pastern_front_l",
+    "paw_front_l",
+    "scapula_r",
+    "upperarm_r",
+    "forearm_r",
+    "pastern_front_r",
+    "paw_front_r",
+    "tail1",
+    "tail2",
+    "tail3",
+    "tail4",
+    "tail5",
+    "thigh_l",
+    "shin_l",
+    "pastern_hind_l",
+    "paw_hind_l",
+    "thigh_r",
+    "shin_r",
+    "pastern_hind_r",
+    "paw_hind_r"
+  ],
+  "vertex_colour": "red, green and blue hold the fur length from 0 (bare) to 1; do not multiply it into the colour"
+}

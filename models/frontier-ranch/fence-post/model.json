@@ -1,0 +1,26 @@
+{
+  "name": "Fence post",
+  "description": "Loose post that closes a row of rail fence.",
+  "tags": [
+    "fence",
+    "rail",
+    "ranch",
+    "western",
+    "modular"
+  ],
+  "project": "Longhorn Legacy",
+  "script": "scripts/frontier-ranch/fence.py",
+  "triangles": 272,
+  "texture": 2048,
+  "materials": [
+    "Frontier"
+  ],
+  "size_metres": {
+    "x": 0.21,
+    "y": 1.85,
+    "z": 0.27
+  },
+  "shared_sheet": "The material Frontier carries the same texture sheet in all buildings, wagon, fence and camp models of this collection: a game may replace it by one shared material.",
+  "vertex_colour": "soft shadow, dust and the tone of every board; multiply it into the base colour",
+  "note": "closes a row of fence pieces and stands at corners"
+}

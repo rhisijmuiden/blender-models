@@ -1,0 +1,26 @@
+{
+  "name": "Hay stack",
+  "description": "Hay stack round a pole, held down with ropes and stones.",
+  "tags": [
+    "hay",
+    "stack",
+    "ranch",
+    "farm",
+    "western",
+    "prop"
+  ],
+  "project": "Longhorn Legacy",
+  "script": "scripts/frontier-ranch/buildings.py",
+  "triangles": 8122,
+  "texture": 2048,
+  "materials": [
+    "Frontier"
+  ],
+  "size_metres": {
+    "x": 4.8,
+    "y": 3.85,
+    "z": 4.52
+  },
+  "shared_sheet": "The material Frontier carries the same texture sheet in all buildings, wagon, fence and camp models of this collection: a game may replace it by one shared material.",
+  "vertex_colour": "soft shadow, dust and the tone of every board; multiply it into the base colour"
+}

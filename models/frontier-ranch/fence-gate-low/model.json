@@ -1,0 +1,28 @@
+{
+  "name": "Fence gate, low detail",
+  "description": "Light version for the distance: plank gate of three metres in the rail fence, with a leaf that turns.",
+  "tags": [
+    "fence",
+    "rail",
+    "ranch",
+    "western",
+    "modular"
+  ],
+  "project": "Longhorn Legacy",
+  "script": "scripts/frontier-ranch/fence.py",
+  "triangles": 86,
+  "texture": 512,
+  "materials": [
+    "Frontier"
+  ],
+  "size_metres": {
+    "x": 2.93,
+    "y": 1.97,
+    "z": 0.26
+  },
+  "shared_sheet": "The material Frontier carries the same texture sheet in all buildings, wagon, fence and camp models of this collection: a game may replace it by one shared material.",
+  "vertex_colour": "soft shadow, dust and the tone of every board; multiply it into the base colour",
+  "pitch": 3.0,
+  "leaf": "object leaf turns about y at its origin, rotation 0 is closed",
+  "note": "origin at the foot of the hinge post; the post of the next piece at x = 3.0 (or fence-post) takes the latch"
+}

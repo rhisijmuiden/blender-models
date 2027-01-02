@@ -1,0 +1,27 @@
+{
+  "name": "Bedrolls, low detail",
+  "description": "Light version for the distance: one blanket spread on canvas, two rolled ones, saddle bags and a tin cup.",
+  "tags": [
+    "camp",
+    "western",
+    "trail",
+    "outdoor",
+    "bedroll",
+    "blanket",
+    "sleeping"
+  ],
+  "project": "Longhorn Legacy",
+  "script": "scripts/frontier-ranch/camp.py",
+  "triangles": 370,
+  "texture": 512,
+  "materials": [
+    "Frontier"
+  ],
+  "size_metres": {
+    "x": 2.07,
+    "y": 0.28,
+    "z": 2.15
+  },
+  "shared_sheet": "The material Frontier carries the same texture sheet in all buildings, wagon, fence and camp models of this collection: a game may replace it by one shared material.",
+  "vertex_colour": "soft shadow, dust and the tone of every board; multiply it into the base colour"
+}

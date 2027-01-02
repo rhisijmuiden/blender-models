@@ -1,0 +1,27 @@
+{
+  "name": "Water trough",
+  "description": "Plank water trough with water, bucket and tether post.",
+  "tags": [
+    "trough",
+    "water",
+    "ranch",
+    "western",
+    "prop"
+  ],
+  "project": "Longhorn Legacy",
+  "script": "scripts/frontier-ranch/buildings.py",
+  "triangles": 986,
+  "texture": 2048,
+  "materials": [
+    "Frontier",
+    "Water"
+  ],
+  "size_metres": {
+    "x": 3.07,
+    "y": 1.42,
+    "z": 1.34
+  },
+  "shared_sheet": "The material Frontier carries the same texture sheet in all buildings, wagon, fence and camp models of this collection: a game may replace it by one shared material.",
+  "vertex_colour": "soft shadow, dust and the tone of every board; multiply it into the base colour",
+  "drink_sides": "both long sides (+z and -z)"
+}

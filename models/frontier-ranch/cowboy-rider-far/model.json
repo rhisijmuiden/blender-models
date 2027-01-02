@@ -1,0 +1,99 @@
+{
+  "name": "Cowboy on horseback, far away",
+  "description": "The cowboy on the bay horse in the distance, same skeleton, animations and UVs.",
+  "tags": [
+    "cowboy",
+    "rider",
+    "horse",
+    "animal",
+    "ranch",
+    "western",
+    "animated"
+  ],
+  "project": "Longhorn Legacy",
+  "script": "scripts/frontier-ranch/horse.py",
+  "triangles": 350,
+  "texture": 256,
+  "materials": [
+    "Hide"
+  ],
+  "animations": {
+    "idle": {
+      "seconds": 6.0,
+      "frames": 180
+    },
+    "graze": {
+      "seconds": 6.0,
+      "frames": 180
+    },
+    "walk": {
+      "seconds": 1.2,
+      "frames": 36
+    },
+    "run": {
+      "seconds": 0.7,
+      "frames": 21
+    }
+  },
+  "walk_stride_metres": 1.56,
+  "run_stride_metres": 2.4,
+  "bones": [
+    "root",
+    "hips",
+    "spine1",
+    "belly",
+    "spine2",
+    "chest",
+    "neck1",
+    "neck2",
+    "neck3",
+    "head",
+    "ear_l",
+    "ear_r",
+    "jaw",
+    "scapula_l",
+    "upperarm_l",
+    "forearm_l",
+    "cannon_front_l",
+    "pastern_front_l",
+    "hoof_front_l",
+    "scapula_r",
+    "upperarm_r",
+    "forearm_r",
+    "cannon_front_r",
+    "pastern_front_r",
+    "hoof_front_r",
+    "rider_hips",
+    "rider_spine",
+    "rider_chest",
+    "rider_neck",
+    "rider_head",
+    "rider_upperarm_l",
+    "rider_forearm_l",
+    "rider_hand_l",
+    "rider_upperarm_r",
+    "rider_forearm_r",
+    "rider_hand_r",
+    "rider_thigh_l",
+    "rider_shin_l",
+    "rider_foot_l",
+    "rider_thigh_r",
+    "rider_shin_r",
+    "rider_foot_r",
+    "tail1",
+    "tail2",
+    "tail3",
+    "tail4",
+    "tail5",
+    "thigh_l",
+    "shin_l",
+    "cannon_hind_l",
+    "pastern_hind_l",
+    "hoof_hind_l",
+    "thigh_r",
+    "shin_r",
+    "cannon_hind_r",
+    "pastern_hind_r",
+    "hoof_hind_r"
+  ]
+}

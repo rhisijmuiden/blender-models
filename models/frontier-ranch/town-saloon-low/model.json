@@ -1,0 +1,35 @@
+{
+  "name": "Saloon, low detail",
+  "description": "Light version for the distance: saloon with false front, swing doors, boardwalk under a shingled roof and a painted sign.",
+  "tags": [
+    "town",
+    "western",
+    "building",
+    "saloon",
+    "false front",
+    "bar"
+  ],
+  "project": "Longhorn Legacy",
+  "script": "scripts/frontier-ranch/town.py",
+  "triangles": 3294,
+  "texture": 512,
+  "materials": [
+    "Frontier",
+    "Glass",
+    "Sign"
+  ],
+  "size_metres": {
+    "x": 9.84,
+    "y": 7.45,
+    "z": 14.5
+  },
+  "shared_sheet": "The material Frontier carries the same texture sheet in all buildings, wagon, fence and camp models of this collection: a game may replace it by one shared material.",
+  "vertex_colour": "soft shadow, dust and the tone of every board; multiply it into the base colour",
+  "door": {
+    "x": 0,
+    "z": 4.4,
+    "height": 0.34,
+    "width": 1.7
+  },
+  "leaves": "leaf-l and leaf-r swing about y; rotation 0 is a little ajar"
+}

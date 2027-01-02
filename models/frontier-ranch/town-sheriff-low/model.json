@@ -1,0 +1,33 @@
+{
+  "name": "Sheriff's office, low detail",
+  "description": "Light version for the distance: sheriff's office with barred windows, notice board, boardwalk and sign.",
+  "tags": [
+    "town",
+    "western",
+    "building",
+    "sheriff",
+    "jail",
+    "office"
+  ],
+  "project": "Longhorn Legacy",
+  "script": "scripts/frontier-ranch/town.py",
+  "triangles": 2082,
+  "texture": 512,
+  "materials": [
+    "Frontier",
+    "Glass",
+    "Sign"
+  ],
+  "size_metres": {
+    "x": 6.54,
+    "y": 5.29,
+    "z": 9.69
+  },
+  "shared_sheet": "The material Frontier carries the same texture sheet in all buildings, wagon, fence and camp models of this collection: a game may replace it by one shared material.",
+  "vertex_colour": "soft shadow, dust and the tone of every board; multiply it into the base colour",
+  "door": {
+    "x": 0.875,
+    "z": 2.4,
+    "height": 0.32
+  }
+}

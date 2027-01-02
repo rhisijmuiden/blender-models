@@ -1,0 +1,42 @@
+{
+  "name": "Ranch house",
+  "description": "Small timber ranch house that leans a little, with porch, field stone chimney, shingle roof, curtains, rain barrel, bench and fire wood.",
+  "tags": [
+    "house",
+    "ranch",
+    "cabin",
+    "western",
+    "building",
+    "porch"
+  ],
+  "project": "Longhorn Legacy",
+  "script": "scripts/frontier-ranch/buildings.py",
+  "triangles": 24339,
+  "texture": 4096,
+  "materials": [
+    "Frontier",
+    "Glass",
+    "Water"
+  ],
+  "size_metres": {
+    "x": 11.22,
+    "y": 6.14,
+    "z": 8.49
+  },
+  "shared_sheet": "The material Frontier carries the same texture sheet in all buildings, wagon, fence and camp models of this collection: a game may replace it by one shared material.",
+  "vertex_colour": "soft shadow, dust and the tone of every board; multiply it into the base colour",
+  "door": {
+    "x": -0.55,
+    "z": 1.65,
+    "height": 0.44
+  },
+  "porch": {
+    "front_z": 3.72,
+    "floor": 0.39
+  },
+  "smoke": [
+    4.88,
+    6.1,
+    -1.1500000000000001
+  ]
+}

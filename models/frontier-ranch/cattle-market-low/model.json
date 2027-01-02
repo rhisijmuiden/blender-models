@@ -1,0 +1,74 @@
+{
+  "name": "Cattle market, low detail",
+  "description": "Light version for the distance: cattle market with four pens, sale ring, covered auction stand with a painted sign, seats and a loading ramp.",
+  "tags": [
+    "town",
+    "western",
+    "building",
+    "market",
+    "cattle",
+    "auction",
+    "pens"
+  ],
+  "project": "Longhorn Legacy",
+  "script": "scripts/frontier-ranch/town.py",
+  "triangles": 5285,
+  "texture": 512,
+  "materials": [
+    "Frontier",
+    "Glass",
+    "Sign",
+    "Water"
+  ],
+  "size_metres": {
+    "x": 23.9,
+    "y": 5.7,
+    "z": 17.47
+  },
+  "shared_sheet": "The material Frontier carries the same texture sheet in all buildings, wagon, fence and camp models of this collection: a game may replace it by one shared material.",
+  "vertex_colour": "soft shadow, dust and the tone of every board; multiply it into the base colour",
+  "pens": [
+    {
+      "x": -8.85,
+      "z": -5.65,
+      "width": 5.7,
+      "depth": 5.9
+    },
+    {
+      "x": -2.95,
+      "z": -5.65,
+      "width": 5.7,
+      "depth": 5.9
+    },
+    {
+      "x": 2.95,
+      "z": -5.65,
+      "width": 5.7,
+      "depth": 5.9
+    },
+    {
+      "x": 8.85,
+      "z": -5.65,
+      "width": 5.7,
+      "depth": 5.9
+    }
+  ],
+  "ring": {
+    "x": -3.45,
+    "z": 4.2,
+    "width": 9.0,
+    "depth": 6.0
+  },
+  "ramp": {
+    "x": 9.9,
+    "z_low": 2.6,
+    "z_high": 8.5,
+    "height": 1.12,
+    "note": "a wagon or cattle car backs up to the high end"
+  },
+  "stand": {
+    "x": -3.5,
+    "z": 0,
+    "floor": 1.0
+  }
+}

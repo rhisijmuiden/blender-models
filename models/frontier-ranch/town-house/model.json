@@ -1,0 +1,33 @@
+{
+  "name": "Town house",
+  "description": "Small painted town house with porch, balustrade and picket fence.",
+  "tags": [
+    "town",
+    "western",
+    "building",
+    "house",
+    "porch",
+    "picket fence"
+  ],
+  "project": "Longhorn Legacy",
+  "script": "scripts/frontier-ranch/town.py",
+  "triangles": 17192,
+  "texture": 4096,
+  "materials": [
+    "Frontier",
+    "Glass",
+    "Water"
+  ],
+  "size_metres": {
+    "x": 7.42,
+    "y": 6.84,
+    "z": 10.75
+  },
+  "shared_sheet": "The material Frontier carries the same texture sheet in all buildings, wagon, fence and camp models of this collection: a game may replace it by one shared material.",
+  "vertex_colour": "soft shadow, dust and the tone of every board; multiply it into the base colour",
+  "door": {
+    "x": 1.35,
+    "z": 2.3,
+    "height": 0.42
+  }
+}

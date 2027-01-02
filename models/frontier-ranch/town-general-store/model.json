@@ -1,0 +1,33 @@
+{
+  "name": "General store",
+  "description": "General store with stepped false front, canvas awning and goods on the boardwalk.",
+  "tags": [
+    "town",
+    "western",
+    "building",
+    "store",
+    "shop",
+    "false front"
+  ],
+  "project": "Longhorn Legacy",
+  "script": "scripts/frontier-ranch/town.py",
+  "triangles": 19428,
+  "texture": 4096,
+  "materials": [
+    "Frontier",
+    "Glass",
+    "Sign"
+  ],
+  "size_metres": {
+    "x": 8.59,
+    "y": 5.74,
+    "z": 12.53
+  },
+  "shared_sheet": "The material Frontier carries the same texture sheet in all buildings, wagon, fence and camp models of this collection: a game may replace it by one shared material.",
+  "vertex_colour": "soft shadow, dust and the tone of every board; multiply it into the base colour",
+  "door": {
+    "x": 0,
+    "z": 3.6,
+    "height": 0.34
+  }
+}

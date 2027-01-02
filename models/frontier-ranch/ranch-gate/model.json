@@ -1,0 +1,39 @@
+{
+  "name": "Ranch entrance gate",
+  "description": "Entrance of two rough poles with a beam, a blank hanging board for the name and a longhorn skull.",
+  "tags": [
+    "gate",
+    "entrance",
+    "ranch",
+    "western",
+    "sign"
+  ],
+  "project": "Longhorn Legacy",
+  "script": "scripts/frontier-ranch/buildings.py",
+  "triangles": 3340,
+  "texture": 4096,
+  "materials": [
+    "Frontier"
+  ],
+  "size_metres": {
+    "x": 6.6,
+    "y": 4.8,
+    "z": 0.9
+  },
+  "shared_sheet": "The material Frontier carries the same texture sheet in all buildings, wagon, fence and camp models of this collection: a game may replace it by one shared material.",
+  "vertex_colour": "soft shadow, dust and the tone of every board; multiply it into the base colour",
+  "passage": {
+    "width": 4.75,
+    "height": 3.04
+  },
+  "board": {
+    "centre": [
+      0,
+      3.32,
+      0.043
+    ],
+    "width": 2.9,
+    "height": 0.53,
+    "note": "blank: the game can write the name of the ranch on it"
+  }
+}

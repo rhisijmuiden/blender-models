@@ -1,0 +1,37 @@
+{
+  "name": "Ranch bunkhouse",
+  "description": "Small bunkhouse for two hands: board and batten walls, porch, stove pipe, fire wood.",
+  "tags": [
+    "bunkhouse",
+    "ranch",
+    "cabin",
+    "western",
+    "building"
+  ],
+  "project": "Longhorn Legacy",
+  "script": "scripts/frontier-ranch/buildings.py",
+  "triangles": 10982,
+  "texture": 4096,
+  "materials": [
+    "Frontier",
+    "Glass",
+    "Water"
+  ],
+  "size_metres": {
+    "x": 5.98,
+    "y": 4.94,
+    "z": 5.63
+  },
+  "shared_sheet": "The material Frontier carries the same texture sheet in all buildings, wagon, fence and camp models of this collection: a game may replace it by one shared material.",
+  "vertex_colour": "soft shadow, dust and the tone of every board; multiply it into the base colour",
+  "door": {
+    "x": -1.0,
+    "z": 1.9,
+    "height": 0.32
+  },
+  "smoke": [
+    1.35,
+    4.9,
+    -0.55
+  ]
+}

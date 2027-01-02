@@ -1,0 +1,28 @@
+{
+  "name": "Camp tent",
+  "description": "Canvas ridge tent on poles with lines and pegs, one flap open, bed and crate inside.",
+  "tags": [
+    "camp",
+    "western",
+    "trail",
+    "outdoor",
+    "tent",
+    "canvas"
+  ],
+  "project": "Longhorn Legacy",
+  "script": "scripts/frontier-ranch/camp.py",
+  "triangles": 3816,
+  "texture": 2048,
+  "materials": [
+    "Frontier",
+    "Glass"
+  ],
+  "size_metres": {
+    "x": 2.9,
+    "y": 2.18,
+    "z": 5.73
+  },
+  "shared_sheet": "The material Frontier carries the same texture sheet in all buildings, wagon, fence and camp models of this collection: a game may replace it by one shared material.",
+  "vertex_colour": "soft shadow, dust and the tone of every board; multiply it into the base colour",
+  "entrance": "-Y in Blender, +z in glb"
+}

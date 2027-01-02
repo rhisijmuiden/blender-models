@@ -1,0 +1,36 @@
+{
+  "name": "Livery stable, low detail",
+  "description": "Light version for the distance: livery stable with stepped false front, sliding doors, hay loft and sign.",
+  "tags": [
+    "town",
+    "western",
+    "building",
+    "stable",
+    "livery",
+    "barn"
+  ],
+  "project": "Longhorn Legacy",
+  "script": "scripts/frontier-ranch/town.py",
+  "triangles": 2653,
+  "texture": 512,
+  "materials": [
+    "Frontier",
+    "Glass",
+    "Sign",
+    "Water"
+  ],
+  "size_metres": {
+    "x": 9.39,
+    "y": 7.5,
+    "z": 14.3
+  },
+  "shared_sheet": "The material Frontier carries the same texture sheet in all buildings, wagon, fence and camp models of this collection: a game may replace it by one shared material.",
+  "vertex_colour": "soft shadow, dust and the tone of every board; multiply it into the base colour",
+  "door": {
+    "x": 0,
+    "z": 5.9,
+    "width": 3.1,
+    "height": 3.05
+  },
+  "leaves": "leaf-l and leaf-r slide along x: move them 1.68 m to the middle to close; loft-door turns about y"
+}

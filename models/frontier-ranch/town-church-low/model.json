@@ -1,0 +1,34 @@
+{
+  "name": "Church, low detail",
+  "description": "Light version for the distance: small white church with a belfry, shingled steeple and pointed windows.",
+  "tags": [
+    "town",
+    "western",
+    "building",
+    "church",
+    "chapel",
+    "steeple"
+  ],
+  "project": "Longhorn Legacy",
+  "script": "scripts/frontier-ranch/town.py",
+  "triangles": 2864,
+  "texture": 512,
+  "materials": [
+    "Frontier",
+    "Glass"
+  ],
+  "size_metres": {
+    "x": 8.64,
+    "y": 14.61,
+    "z": 13.22
+  },
+  "shared_sheet": "The material Frontier carries the same texture sheet in all buildings, wagon, fence and camp models of this collection: a game may replace it by one shared material.",
+  "vertex_colour": "soft shadow, dust and the tone of every board; multiply it into the base colour",
+  "door": {
+    "x": 0,
+    "z": 5.45,
+    "height": 0.48,
+    "width": 1.55
+  },
+  "ridge": 7.0
+}

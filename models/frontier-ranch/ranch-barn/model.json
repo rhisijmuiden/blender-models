@@ -1,0 +1,35 @@
+{
+  "name": "Ranch barn",
+  "description": "Weathered barn of upright boards with open doors, hay loft with hoist, stalls and hay; light falls through the gaps.",
+  "tags": [
+    "barn",
+    "ranch",
+    "farm",
+    "hay loft",
+    "western",
+    "building"
+  ],
+  "project": "Longhorn Legacy",
+  "script": "scripts/frontier-ranch/buildings.py",
+  "triangles": 27740,
+  "texture": 4096,
+  "materials": [
+    "Frontier",
+    "Water"
+  ],
+  "size_metres": {
+    "x": 10.49,
+    "y": 7.36,
+    "z": 14.22
+  },
+  "shared_sheet": "The material Frontier carries the same texture sheet in all buildings, wagon, fence and camp models of this collection: a game may replace it by one shared material.",
+  "vertex_colour": "soft shadow, dust and the tone of every board; multiply it into the base colour",
+  "door": {
+    "x": 0,
+    "z": 6.0,
+    "width": 3.5,
+    "height": 3.05
+  },
+  "loft_height": 3.5,
+  "leaves": "leaf-l, leaf-r and loft-door turn about y at their own origin; they stand open, rotation 0 is the open position"
+}

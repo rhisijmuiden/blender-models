@@ -1,0 +1,34 @@
+{
+  "name": "Campfire",
+  "description": "Ring of stones with charred logs, kettle on a tripod and spare wood. The flames belong in the game.",
+  "tags": [
+    "camp",
+    "western",
+    "trail",
+    "outdoor",
+    "fire",
+    "kettle",
+    "tripod"
+  ],
+  "project": "Longhorn Legacy",
+  "script": "scripts/frontier-ranch/camp.py",
+  "triangles": 3256,
+  "texture": 2048,
+  "materials": [
+    "Frontier"
+  ],
+  "size_metres": {
+    "x": 1.95,
+    "y": 1.57,
+    "z": 1.36
+  },
+  "shared_sheet": "The material Frontier carries the same texture sheet in all buildings, wagon, fence and camp models of this collection: a game may replace it by one shared material.",
+  "vertex_colour": "soft shadow, dust and the tone of every board; multiply it into the base colour",
+  "fire": "empty object \"fire\": middle of the flames, 12 cm above the ground",
+  "fire_position": [
+    0,
+    0.12,
+    0
+  ],
+  "fire_radius": 0.28
+}

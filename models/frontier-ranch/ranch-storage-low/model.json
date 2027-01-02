@@ -1,0 +1,31 @@
+{
+  "name": "Ranch storage shed, low detail",
+  "description": "Light version for the distance: storage shed with a shingled lean-to roof, double door that stands ajar, barrels, crates and a spare wheel.",
+  "tags": [
+    "shed",
+    "storage",
+    "ranch",
+    "western",
+    "building"
+  ],
+  "project": "Longhorn Legacy",
+  "script": "scripts/frontier-ranch/buildings.py",
+  "triangles": 1190,
+  "texture": 512,
+  "materials": [
+    "Frontier",
+    "Glass"
+  ],
+  "size_metres": {
+    "x": 5.24,
+    "y": 3.01,
+    "z": 4.13
+  },
+  "shared_sheet": "The material Frontier carries the same texture sheet in all buildings, wagon, fence and camp models of this collection: a game may replace it by one shared material.",
+  "vertex_colour": "soft shadow, dust and the tone of every board; multiply it into the base colour",
+  "door": {
+    "x": -0.55,
+    "z": 1.5,
+    "height": 0.18
+  }
+}

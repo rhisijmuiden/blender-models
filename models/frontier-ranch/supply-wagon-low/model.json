@@ -1,0 +1,71 @@
+{
+  "name": "Supply wagon, low detail",
+  "description": "Light version for the distance: supply wagon of a cattle drive with loaded bed, low canvas, water barrel and a chuck box with its table down; tongue for two horses, four wheels that turn.",
+  "tags": [
+    "wagon",
+    "chuck wagon",
+    "supply",
+    "western",
+    "ranch",
+    "vehicle"
+  ],
+  "project": "Longhorn Legacy",
+  "script": "scripts/frontier-ranch/wagon.py",
+  "triangles": 4112,
+  "texture": 512,
+  "materials": [
+    "Frontier",
+    "Glass"
+  ],
+  "size_metres": {
+    "x": 2.18,
+    "y": 2.25,
+    "z": 7.21
+  },
+  "shared_sheet": "The material Frontier carries the same texture sheet in all buildings, wagon, fence and camp models of this collection: a game may replace it by one shared material.",
+  "vertex_colour": "soft shadow, dust and the tone of every board; multiply it into the base colour",
+  "wheels": {
+    "wheel-front-l": {
+      "radius": 0.54,
+      "axle": [
+        0.8,
+        0.54,
+        1.18
+      ]
+    },
+    "wheel-front-r": {
+      "radius": 0.54,
+      "axle": [
+        -0.8,
+        0.54,
+        1.18
+      ]
+    },
+    "wheel-back-l": {
+      "radius": 0.67,
+      "axle": [
+        0.8,
+        0.67,
+        -1.04
+      ]
+    },
+    "wheel-back-r": {
+      "radius": 0.67,
+      "axle": [
+        -0.8,
+        0.67,
+        -1.04
+      ]
+    }
+  },
+  "wheel_axis": "x",
+  "wheel_note": "the wheels turn about their own x axis; positions in glb axes, +z is the front",
+  "horses": {
+    "x": [
+      -0.55,
+      0.55
+    ],
+    "z": 3.25,
+    "note": "middle of each horse; the pole runs between them, trace hooks at z 2.2, neck yoke at z 4.34 and height 0.70"
+  }
+}
